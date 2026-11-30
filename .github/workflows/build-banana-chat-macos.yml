@@ -14,7 +14,7 @@ permissions:
 jobs:
   build-macos:
     name: Build & Publish Banana-Chat.dmg (macOS Universal)
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     defaults:
       run:
         working-directory: banana-chat/desktop-shell
