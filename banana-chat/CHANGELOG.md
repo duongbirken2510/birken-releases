@@ -13,8 +13,14 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 - **Hub Kết nối Kênh 2 nhánh rõ ràng (`ZaloAccountsView.vue`, `FacebookPagesSettings.vue`, `facebook-page-routes.ts`, `facebook-sync-service.ts`, `facebook-scope.ts`)**:
   - Chia rõ **Kết nối Zalo** và **Kết nối Facebook / Fanpage** (gồm **Tab 1: Fanpage Bán Hàng 24/7** qua Meta Graph API và **Tab 2: Facebook Cá Nhân** qua nhân FMess).
   - Bổ sung kiểm tra Token trực tiếp & tự điền Tên/ID/Avatar Page 1-Click (`/api/v1/facebook/pages/inspect-token`), đồng bộ tin nhắn lịch sử ngay sau khi kết nối (`/api/v1/facebook/pages/:id/sync-history`), phân quyền nhân viên Sale phụ trách theo từng Fanpage (`FacebookPageAccess`), đếm ngược cửa sổ phản hồi 24h chuẩn Meta và tự động phát hiện SĐT Việt Nam trong tin nhắn để hợp nhất hồ sơ KH chung với Zalo (`/api/v1/facebook/conversations/:id/link-phone`).
-- **Tích hợp Nhân FMess (Messenger Cá nhân mã hóa E2EE & Nghe gọi thoại/video WebRTC) vào `Banana-Chat.exe` (`desktop/src-tauri/src/fmess_bridge.rs`, `main.rs`, `facebook-personal-bridge-routes.ts`)**:
+- **Đăng nhập Facebook 1-Chạm & Chọn Fanpage Hàng Loạt chuẩn SapoChat / Pancake (`facebook-oauth-routes.ts`, `FacebookPagesSettings.vue`)**:
+  - Hỗ trợ cả **Facebook Login for Business (`config_id`)** lẫn OAuth tiêu chuẩn, tự động nâng cấp lên **Page Access Token vĩnh viễn** mã hóa AES-256-GCM (không lộ token thô ra trình duyệt), tự động kích hoạt `subscribed_apps` và đăng ký Webhook cấp App (`POST /{appId}/subscriptions`).
+  - Hoạt động mượt song song trên cả trình duyệt Web (`postMessage`) và ứng dụng máy tính `Banana-Chat.exe` (`pollId` tự bắt phiên đăng nhập ngoài).
+- **Đồng bộ trải nghiệm cuộn hội thoại & tải lịch sử sâu chuẩn Zalo (`FacebookChatView.vue`, `facebook-sync-service.ts`)**:
+  - Cột trái cuộn vô tận (`100 hội thoại/trang`), cột giữa lăn chuột lên đỉnh tự động tải thêm `50 tin/lần` kèm pill nhân vật Banana Chat, giữ nguyên tọa độ dòng đang đọc (`0px jump`), vạch chia ngày và tự động móc tiếp lịch sử xa hơn từ Meta Graph API (`/api/v1/facebook/conversations/:id/fetch-older`).
+- **Tích hợp Nhân FMess (Messenger Cá nhân mã hóa E2EE & Nghe gọi thoại/video WebRTC) + Chống đen màn hình WebView2 trên `Banana-Chat.exe` (`desktop/src-tauri/src/fmess_bridge.rs`, `main.rs`, `facebook-personal-bridge-routes.ts`)**:
   - Mở cửa sổ Messenger Cá nhân tinh gọn qua khay hệ thống Windows, phím tắt **`Alt+M`** hoặc nút bấm trong CRM: đăng nhập trực tiếp phiên chuẩn `facebook.com/messages` (0% checkpoint, giải mã 100% E2EE, hỗ trợ cửa sổ gọi thoại/video WebRTC `gkx 16078`), báo chuông + Popup góc màn hình và đồng bộ 2 chiều lịch sử tin nhắn về `/facebook`.
+  - Bổ sung `--disable-features=CalculateNativeWinOcclusion` và bộ lọc BOM UTF-8 giúp cửa sổ `Banana-Chat.exe` luôn hiển thị sắc nét ngay cả khi treo dưới khay hệ thống nhiều ngày qua chế độ ngủ của Windows.
 
 ---
 
