@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-11-30T03:08:52.558Z",
+  "updatedAt": "2026-11-30T03:50:28.814Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -131,12 +131,13 @@
       "releaseDate": "2026-11-30",
       "tag": "cauca-v1.0.0",
       "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/cauca-v1.0.0/Dai-Hoi-Cau-Ca-3D-Setup-v1.0.0.exe",
+      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/cauca-v1.0.0/Dai-Hoi-Cau-Ca-3D-Android-v1.0.0.apk",
       "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/cauca-v1.0.0/cauca-patch-v1.0.0.zip",
       "patchSha256": "f69cea05e2bc1085a0e5c8fbfef5aed152ac0f685b1a72890d56664d04d7a842",
       "patchSizeBytes": 27190331,
       "requiresFullInstaller": false,
-      "releaseNotes": "Phiên bản v1.0.0: Bộ cài đặt Windows 1-Click Đại Hội Câu Cá 3D Pro (89.05 MB · Port 4025 · Khúc Sông Uốn Lượn & Vịnh Biển Gành Đá 2.5D/3D · Đấu Cá Đối Kháng 1:1 Kéo/Hụt Realtime · Camera Đạo Diễn Zoom 2.6× · Tủ 16 Nhân Vật + 6 Con Vật 2.5D · 24 Loài Cá Thực Tế · Boss Đại Bạch Tuộc Rạn 2.5D & VietQR SePay 99K).",
-      "updatedAt": "2026-11-30T03:08:52.558Z"
+      "releaseNotes": "Phiên bản v1.0.0: Đại Hội Câu Cá 3D Pro cho Windows 1-Click (.EXE 89.05 MB · Port 4025) & Điện thoại Android độc lập (.APK 17.24 MB · 0đ Server) — Khúc Sông Uốn Lượn & Vịnh Biển Gành Đá 2.5D/3D, Đấu Cá Đối Kháng 1:1 Kéo/Hụt Realtime, Camera Đạo Diễn Zoom 2.6×, Tủ 16 Nhân Vật + 6 Con Vật 2.5D, 24 Loài Cá Thực Tế, Boss Đại Bạch Tuộc Rạn 2.5D & VietQR SePay 99K.",
+      "updatedAt": "2026-11-30T03:50:28.814Z"
     }
   },
   "ai-livestream": {
@@ -253,11 +254,12 @@
     "releaseDate": "2026-11-30",
     "tag": "cauca-v1.0.0",
     "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/cauca-v1.0.0/Dai-Hoi-Cau-Ca-3D-Setup-v1.0.0.exe",
+    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/cauca-v1.0.0/Dai-Hoi-Cau-Ca-3D-Android-v1.0.0.apk",
     "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/cauca-v1.0.0/cauca-patch-v1.0.0.zip",
     "patchSha256": "f69cea05e2bc1085a0e5c8fbfef5aed152ac0f685b1a72890d56664d04d7a842",
     "patchSizeBytes": 27190331,
     "requiresFullInstaller": false,
-    "releaseNotes": "Phiên bản v1.0.0: Bộ cài đặt Windows 1-Click Đại Hội Câu Cá 3D Pro (89.05 MB · Port 4025 · Khúc Sông Uốn Lượn & Vịnh Biển Gành Đá 2.5D/3D · Đấu Cá Đối Kháng 1:1 Kéo/Hụt Realtime · Camera Đạo Diễn Zoom 2.6× · Tủ 16 Nhân Vật + 6 Con Vật 2.5D · 24 Loài Cá Thực Tế · Boss Đại Bạch Tuộc Rạn 2.5D & VietQR SePay 99K).",
-    "updatedAt": "2026-11-30T03:08:52.558Z"
+    "releaseNotes": "Phiên bản v1.0.0: Đại Hội Câu Cá 3D Pro cho Windows 1-Click (.EXE 89.05 MB · Port 4025) & Điện thoại Android độc lập (.APK 17.24 MB · 0đ Server) — Khúc Sông Uốn Lượn & Vịnh Biển Gành Đá 2.5D/3D, Đấu Cá Đối Kháng 1:1 Kéo/Hụt Realtime, Camera Đạo Diễn Zoom 2.6×, Tủ 16 Nhân Vật + 6 Con Vật 2.5D, 24 Loài Cá Thực Tế, Boss Đại Bạch Tuộc Rạn 2.5D & VietQR SePay 99K.",
+    "updatedAt": "2026-11-30T03:50:28.814Z"
   }
 }
