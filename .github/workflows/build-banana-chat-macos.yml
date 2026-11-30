@@ -1,0 +1,54 @@
+name: Build Banana Chat macOS Universal (.dmg)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'banana-chat/desktop-shell/**'
+      - '.github/workflows/build-banana-chat-macos.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build-macos:
+    name: Build & Publish Banana-Chat.dmg (macOS Universal)
+    runs-on: macos-latest
+    defaults:
+      run:
+        working-directory: banana-chat/desktop-shell
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust stable + Apple Silicon & Intel targets
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+
+      - name: Rust Cargo cache
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: banana-chat/desktop-shell/src-tauri -> target
+
+      - name: Install Tauri CLI v2
+        run: npm install --no-save @tauri-apps/cli@^2.5.0
+
+      - name: Build Universal macOS App Bundle (.app)
+        run: npx tauri build --target universal-apple-darwin --bundles app
+
+      - name: Ad-hoc sign & package Universal Banana-Chat.dmg
+        run: |
+          APP_PATH="src-tauri/target/universal-apple-darwin/release/bundle/macos/Banana Chat.app"
+          codesign --force --deep --sign - "$APP_PATH"
+          STAGE_DIR="$(mktemp -d)"
+          cp -R "$APP_PATH" "$STAGE_DIR/Banana Chat.app"
+          ln -s /Applications "$STAGE_DIR/Applications"
+          hdiutil create -volname "Banana Chat" -srcfolder "$STAGE_DIR" -ov -format UDZO "Banana-Chat.dmg"
+          ls -lh "Banana-Chat.dmg"
+
+      - name: Upload Banana-Chat.dmg to banana-chat-latest release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload banana-chat-latest "Banana-Chat.dmg" --clobber

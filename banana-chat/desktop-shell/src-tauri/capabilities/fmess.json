@@ -1,0 +1,20 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "fmess-bridge",
+  "description": "Least-privilege bridge capabilities for embedded Personal Messenger (FMess E2EE & WebRTC)",
+  "windows": ["fmess", "popup-*"],
+  "remote": {
+    "urls": [
+      "https://www.facebook.com/*",
+      "https://web.facebook.com/*",
+      "https://*.facebook.com/*",
+      "https://www.messenger.com/*",
+      "https://*.messenger.com/*"
+    ]
+  },
+  "permissions": [
+    "allow-sync-personal-fb-account",
+    "allow-sync-personal-fb-messages",
+    "allow-open-external-link"
+  ]
+}

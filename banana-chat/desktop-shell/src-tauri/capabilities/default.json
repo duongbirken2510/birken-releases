@@ -1,0 +1,40 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Default capabilities for Banana Chat Desktop Cockpit",
+  "windows": ["main", "toast"],
+  "remote": {
+    "urls": [
+      "http://localhost:7776",
+      "http://localhost:7776/*",
+      "http://127.0.0.1:7776",
+      "http://127.0.0.1:7776/*",
+      "http://192.168.*:*",
+      "http://192.168.*:*/*",
+      "http://10.*:*",
+      "http://10.*:*/*",
+      "https://chat.deta.vn",
+      "https://chat.deta.vn/*",
+      "https://*.deta.vn",
+      "https://*.deta.vn/*"
+    ]
+  },
+  "permissions": [
+    "core:default",
+    "allow-sync-unread-badge",
+    "allow-notify-incoming-message",
+    "allow-dismiss-toast",
+    "allow-activate-from-toast",
+    "allow-open-external-link",
+    "allow-get-desktop-prefs",
+    "allow-set-desktop-prefs",
+    "allow-set-server-url",
+    "allow-open-server-picker",
+    "allow-connect-to-server",
+    "allow-open-personal-messenger",
+    "allow-send-personal-messenger-reply",
+    "global-shortcut:allow-register",
+    "global-shortcut:allow-unregister",
+    "global-shortcut:allow-is-registered"
+  ]
+}

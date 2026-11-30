@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-sync-personal-fb-messages"
+description = "Enables the sync_personal_fb_messages command without any pre-configured scope."
+commands.allow = ["sync_personal_fb_messages"]
+
+[[permission]]
+identifier = "deny-sync-personal-fb-messages"
+description = "Denies the sync_personal_fb_messages command without any pre-configured scope."
+commands.deny = ["sync_personal_fb_messages"]

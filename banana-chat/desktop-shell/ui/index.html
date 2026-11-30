@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Banana Chat Cockpit — Chọn Máy Chủ</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(620px 380px at 50% 38%, rgba(16, 185, 129, 0.16) 0%, rgba(250, 204, 21, 0.06) 45%, transparent 74%),
+        #0e0e16;
+      color: #f3f3fb;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+      overflow: hidden;
+    }
+    .card {
+      width: 468px;
+      max-width: calc(100vw - 32px);
+      background: #181822;
+      border: 1px solid #36364c;
+      border-radius: 18px;
+      padding: 32px 28px 26px;
+      text-align: center;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.62);
+    }
+    .logo-stage {
+      position: relative;
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .mascot-img {
+      width: 106px;
+      height: 106px;
+      object-fit: contain;
+      filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.55));
+    }
+    .app-icon-badge {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 36px;
+      height: 36px;
+      object-fit: contain;
+      filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.55));
+    }
+    h1 {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 5px;
+      color: #ffffff;
+      letter-spacing: 0.03em;
+    }
+    .subtitle {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #facc15;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      margin-bottom: 18px;
+    }
+    .desc {
+      font-size: 13px;
+      color: #c0c0da;
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+    .server-input-group {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .server-input {
+      flex: 1;
+      height: 42px;
+      padding: 0 13px;
+      background: #0e0e16;
+      border: 1px solid #36364c;
+      border-radius: 10px;
+      color: #f3f3fb;
+      font-size: 13.5px;
+      font-family: ui-monospace, Consolas, monospace;
+      outline: none;
+      user-select: text;
+      -webkit-user-select: text;
+    }
+    .server-input:focus {
+      border-color: #10b981;
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 0 18px;
+      height: 42px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: filter 0.15s ease, transform 0.1s ease;
+    }
+    .btn:hover { filter: brightness(1.06); }
+    .btn:active { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.6; cursor: wait; }
+    .btn-secondary {
+      margin-top: 8px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #e2e8f0;
+      border-radius: 8px;
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-secondary:hover { background: rgba(255, 255, 255, 0.13); }
+    .preset-label {
+      font-size: 11.5px;
+      color: #9a9ab6;
+      margin-bottom: 8px;
+    }
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .preset-chip {
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #6ee7b7;
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .preset-chip:hover { background: rgba(16, 185, 129, 0.24); }
+    .spinner {
+      width: 28px;
+      height: 28px;
+      border: 3px solid #36364c;
+      border-top-color: #10b981;
+      border-radius: 50%;
+      margin: 4px auto 12px;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .error-msg {
+      color: #fca5a5;
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.28);
+      border-radius: 9px;
+      padding: 9px 12px;
+      font-size: 12.5px;
+      line-height: 1.45;
+      margin-top: 10px;
+      display: none;
+    }
+    .hint {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      font-size: 11.5px;
+      color: #9a9ab6;
+      line-height: 1.6;
+    }
+    .kbd {
+      background: #0e0e16;
+      border: 1px solid #36364c;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-family: monospace;
+      color: #facc15;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo-stage">
+      <img src="banana-mascot.png" alt="Banana Chat Mascot" class="mascot-img" />
+      <img src="banana-bubble.png" alt="Banana Chat Icon" class="app-icon-badge" />
+    </div>
+    <h1>BANANA CHAT</h1>
+    <div class="subtitle">Multi-Channel Chat CRM Cockpit</div>
+
+    <!-- Chế độ 1: Chọn / Nhập địa chỉ máy chủ (Lần đầu mở HOẶC bấm "Đổi máy chủ") -->
+    <div id="picker-box" style="display:none;">
+      <p class="desc">Nhập địa chỉ máy chủ Banana Chat của bạn (chỉ cần thiết lập 1 lần đầu, các lần sau tự động vào thẳng):</p>
+      <div class="server-input-group">
+        <input
+          id="server-url"
+          class="server-input"
+          type="text"
+          value="https://chat.deta.vn"
+          placeholder="https://chat.deta.vn hoặc http://localhost:7776"
+        />
+        <button id="connect-btn" type="button" class="btn">Lưu &amp; Kết nối</button>
+      </div>
+      <div class="preset-label">Chọn nhanh máy chủ mẫu:</div>
+      <div class="preset-row">
+        <button id="preset-deta" type="button" class="preset-chip">🌐 chat.deta.vn</button>
+        <button id="preset-local" type="button" class="preset-chip">⚡ Local (:7776)</button>
+      </div>
+      <div id="picker-error" class="error-msg"></div>
+    </div>
+
+    <!-- Chế độ 2: Đang tự động kết nối tới máy chủ đã lưu -->
+    <div id="connecting-box" style="display:none;">
+      <div class="spinner"></div>
+      <p id="status-text" class="desc">Đang kết nối tới máy chủ...</p>
+      <div id="offline-msg" class="error-msg" style="margin-bottom:10px;"></div>
+      <button id="switch-picker-btn" type="button" class="btn-secondary">🌐 Đổi máy chủ khác</button>
+    </div>
+
+    <div class="hint">
+      Bật/ẩn nhanh: <span class="kbd">Alt + Z</span> • Chuột phải vào icon cạnh đồng hồ để <b>Đổi máy chủ</b> hoặc <b>Tắt/Bật chuông</b>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "banana_chat_server_url";
+      const DEFAULT_SUGGESTION = "https://chat.deta.vn";
+      let retryTimer = null;
+      let activeBaseUrl = "";
+
+      const inputEl = document.getElementById("server-url");
+      const connectBtn = document.getElementById("connect-btn");
+      const presetDetaBtn = document.getElementById("preset-deta");
+      const presetLocalBtn = document.getElementById("preset-local");
+      const switchPickerBtn = document.getElementById("switch-picker-btn");
+      const pickerBox = document.getElementById("picker-box");
+      const connectingBox = document.getElementById("connecting-box");
+      const pickerErrorBox = document.getElementById("picker-error");
+      const statusTextEl = document.getElementById("status-text");
+      const offlineMsgBox = document.getElementById("offline-msg");
+
+      function normalizeInputUrl(raw) {
+        let s = (raw || "").trim();
+        if (!s) return "";
+        if (!/^https?:\/\//i.test(s)) {
+          const isLocal = /^(localhost|127\.0\.0\.1|192\.168\.|10\.|172\.(1[6-9]|2\d|3[01])\.)/i.test(s);
+          s = (isLocal ? "http://" : "https://") + s;
+        }
+        try {
+          const u = new URL(s);
+          return u.origin;
+        } catch (e) {
+          return "";
+        }
+      }
+
+      function isLocalLoopback(urlStr) {
+        return /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i.test(urlStr || "");
+      }
+
+      async function invokeTauri(cmd, args) {
+        const internals = window.__TAURI_INTERNALS__;
+        if (internals && typeof internals.invoke === "function") {
+          return await internals.invoke(cmd, args || {});
+        }
+        throw new Error("TAURI_IPC_UNAVAILABLE");
+      }
+
+      function showPickerError(msg) {
+        if (!msg) {
+          pickerErrorBox.style.display = "none";
+          pickerErrorBox.textContent = "";
+        } else {
+          pickerErrorBox.textContent = msg;
+          pickerErrorBox.style.display = "block";
+        }
+      }
+
+      function switchToPickerMode() {
+        if (retryTimer) {
+          clearTimeout(retryTimer);
+          retryTimer = null;
+        }
+        connectingBox.style.display = "none";
+        pickerBox.style.display = "block";
+        if (activeBaseUrl) inputEl.value = activeBaseUrl;
+        showPickerError("");
+        setTimeout(function () {
+          inputEl.focus();
+          inputEl.select();
+        }, 40);
+      }
+
+      async function performNavigateToServer(normalized) {
+        localStorage.setItem(STORAGE_KEY, normalized);
+        activeBaseUrl = normalized;
+        try {
+          // Điều hướng trực tiếp từ nhân Rust (lưu %APPDATA%/vn.banana.chat.crm/desktop-prefs.json + cập nhật menu khay hệ thống)
+          await invokeTauri("connect_to_server", { serverUrl: normalized });
+        } catch (err) {
+          // Dự phòng điều hướng trực tiếp qua WebView nếu lệnh mới chưa khớp
+          try {
+            await invokeTauri("set_server_url", { serverUrl: normalized });
+          } catch (_) {}
+          window.location.assign(normalized + "/chat");
+        }
+      }
+
+      async function saveAndConnect() {
+        const raw = inputEl.value;
+        const normalized = normalizeInputUrl(raw);
+        if (!normalized) {
+          showPickerError("Địa chỉ không hợp lệ. Ví dụ đúng: https://chat.deta.vn hoặc http://localhost:7776");
+          return;
+        }
+        showPickerError("");
+        connectBtn.disabled = true;
+        connectBtn.textContent = "Đang kết nối...";
+
+        try {
+          if (isLocalLoopback(normalized)) {
+            const controller = new AbortController();
+            const timeout = setTimeout(function () { controller.abort(); }, 3000);
+            await fetch(normalized + "/health", {
+              mode: "no-cors",
+              cache: "no-store",
+              signal: controller.signal
+            });
+            clearTimeout(timeout);
+          }
+          await performNavigateToServer(normalized);
+        } catch (e) {
+          showPickerError("Máy chủ nội bộ " + normalized + " hiện chưa chạy. Hãy khởi động backend hoặc chọn https://chat.deta.vn.");
+          connectBtn.disabled = false;
+          connectBtn.textContent = "Lưu & Kết nối";
+        }
+      }
+
+      async function autoConnectSavedServer(base) {
+        activeBaseUrl = base;
+        pickerBox.style.display = "none";
+        connectingBox.style.display = "block";
+        statusTextEl.textContent = "Đang vào bàn trực " + base + "...";
+        offlineMsgBox.style.display = "none";
+
+        if (!isLocalLoopback(base)) {
+          await performNavigateToServer(base);
+          return;
+        }
+
+        try {
+          const controller = new AbortController();
+          const timeout = setTimeout(function () { controller.abort(); }, 3500);
+          await fetch(base + "/health", {
+            mode: "no-cors",
+            cache: "no-store",
+            signal: controller.signal
+          });
+          clearTimeout(timeout);
+          await performNavigateToServer(base);
+        } catch (e) {
+          offlineMsgBox.textContent = "Chưa phản hồi từ " + base + " — đang tự thử lại sau 3 giây...";
+          offlineMsgBox.style.display = "block";
+          if (retryTimer) clearTimeout(retryTimer);
+          retryTimer = setTimeout(function () { autoConnectSavedServer(base); }, 3000);
+        }
+      }
+
+      // Gắn sự kiện chuẩn DOM (không dùng inline onclick="" để tương thích 100% CSP Tauri v2)
+      connectBtn.addEventListener("click", function () {
+        saveAndConnect();
+      });
+
+      inputEl.addEventListener("keydown", function (ev) {
+        if (ev.key === "Enter") {
+          ev.preventDefault();
+          saveAndConnect();
+        }
+      });
+
+      presetDetaBtn.addEventListener("click", function () {
+        inputEl.value = "https://chat.deta.vn";
+        saveAndConnect();
+      });
+
+      presetLocalBtn.addEventListener("click", function () {
+        inputEl.value = "http://localhost:7776";
+        saveAndConnect();
+      });
+
+      switchPickerBtn.addEventListener("click", function () {
+        switchToPickerMode();
+      });
+
+      (async function boot() {
+        const params = new URLSearchParams(window.location.search);
+        const forcePick = params.get("pick") === "1";
+
+        let savedRustUrl = "";
+        try {
+          const prefs = await invokeTauri("get_desktop_prefs", {});
+          savedRustUrl = prefs && typeof prefs.serverUrl === "string" ? prefs.serverUrl.trim() : "";
+        } catch (_) {}
+
+        const savedLocalUrl = localStorage.getItem(STORAGE_KEY) || "";
+        const savedUrl = normalizeInputUrl(savedRustUrl || savedLocalUrl);
+
+        inputEl.value = savedUrl || DEFAULT_SUGGESTION;
+
+        if (forcePick || !savedUrl) {
+          activeBaseUrl = savedUrl || DEFAULT_SUGGESTION;
+          switchToPickerMode();
+        } else {
+          await autoConnectSavedServer(savedUrl);
+        }
+      })();
+    })();
+  </script>
+</body>
+</html>

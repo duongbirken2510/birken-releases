@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSHighResolutionCapable</key>
+  <true/>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Banana Chat cần quyền Micro để thực hiện cuộc gọi thoại và gửi tin nhắn thoại với khách hàng.</string>
+  <key>NSCameraUsageDescription</key>
+  <string>Banana Chat cần quyền Camera để thực hiện cuộc gọi Video và chụp ảnh gửi khách hàng.</string>
+</dict>
+</plist>
