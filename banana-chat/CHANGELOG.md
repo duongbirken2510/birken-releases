@@ -4,6 +4,20 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.2.0] - 2026-11-30
+
+### Added — Tích Hợp Kênh Chat Facebook & Fanpage Đa Nguồn (Cách A: Tách Biệt Tuyệt Đối Khỏi Zalo) + Nhân FMess E2EE & Nghe Gọi Trên `Banana-Chat.exe`
+- **Tách biệt hoàn toàn 2 không gian làm việc `Chat Zalo` (`/chat`) và `Chat Facebook` (`/facebook`) theo Cách A (`DefaultLayout.vue`, `MobileLayout.vue`, `FacebookChatView.vue`, `chat-routes.ts`)**:
+  - Thanh điều hướng Máy tính tách rõ 2 tab độc lập **`Chat Zalo`** và **`Chat Facebook`**, mỗi kênh có huy hiệu đếm tin chưa đọc riêng biệt (`/api/v1/conversations/channel-unread`); trên Điện thoại bổ sung thanh gạt nhanh **`Zalo | FB`** kèm cử chỉ vuốt sang phải quay lại danh sách hội thoại.
+  - Bấm vào thông báo Windows Toast, Web Notification hoặc Web Push màn hình khóa iPhone/Android sẽ tự động nhảy chính xác vào `/chat/:convId` (Zalo) hoặc `/facebook/:convId` (Facebook/Fanpage).
+- **Hub Kết nối Kênh 2 nhánh rõ ràng (`ZaloAccountsView.vue`, `FacebookPagesSettings.vue`, `facebook-page-routes.ts`, `facebook-sync-service.ts`, `facebook-scope.ts`)**:
+  - Chia rõ **Kết nối Zalo** và **Kết nối Facebook / Fanpage** (gồm **Tab 1: Fanpage Bán Hàng 24/7** qua Meta Graph API và **Tab 2: Facebook Cá Nhân** qua nhân FMess).
+  - Bổ sung kiểm tra Token trực tiếp & tự điền Tên/ID/Avatar Page 1-Click (`/api/v1/facebook/pages/inspect-token`), đồng bộ tin nhắn lịch sử ngay sau khi kết nối (`/api/v1/facebook/pages/:id/sync-history`), phân quyền nhân viên Sale phụ trách theo từng Fanpage (`FacebookPageAccess`), đếm ngược cửa sổ phản hồi 24h chuẩn Meta và tự động phát hiện SĐT Việt Nam trong tin nhắn để hợp nhất hồ sơ KH chung với Zalo (`/api/v1/facebook/conversations/:id/link-phone`).
+- **Tích hợp Nhân FMess (Messenger Cá nhân mã hóa E2EE & Nghe gọi thoại/video WebRTC) vào `Banana-Chat.exe` (`desktop/src-tauri/src/fmess_bridge.rs`, `main.rs`, `facebook-personal-bridge-routes.ts`)**:
+  - Mở cửa sổ Messenger Cá nhân tinh gọn qua khay hệ thống Windows, phím tắt **`Alt+M`** hoặc nút bấm trong CRM: đăng nhập trực tiếp phiên chuẩn `facebook.com/messages` (0% checkpoint, giải mã 100% E2EE, hỗ trợ cửa sổ gọi thoại/video WebRTC `gkx 16078`), báo chuông + Popup góc màn hình và đồng bộ 2 chiều lịch sử tin nhắn về `/facebook`.
+
+---
+
 ## [1.1.8] - 2026-11-27
 
 ### Fixed & Added — Avatar Thật & Giải Mã 12 Loại JSON Trên Thông Báo + Tối Ưu Toàn Diện Chat Điện Thoại (Vuốt Quay Lại Kiểu Zalo, Đệm Tai Thỏ iPhone & Nút Tắt Mẫu Tin Nhắn)
