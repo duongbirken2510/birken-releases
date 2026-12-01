@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-01T19:45:05.956Z",
+  "updatedAt": "2026-12-01T21:15:15.154Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -205,17 +205,21 @@
       "appName": "Đại Sứ Việt Nam Pro",
       "tier": "PRO_199K",
       "price": 199000,
-      "latestVersion": "1.0.1",
+      "latestVersion": "1.0.2",
       "releaseDate": "2026-12-01",
-      "tag": "daisuvn-v1.0.1",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.1/Dai-Su-Viet-Nam-Setup-v1.0.1.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.1/Dai-Su-Viet-Nam-Setup-v1.0.1.exe",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.1/daisuvn-patch-v1.0.1.zip",
-      "patchSha256": "a5bc48379387fd915007e0ef98c14a7e7394e75ea431764555761f528f72450a",
-      "patchSizeBytes": 155330718,
+      "tag": "daisuvn-v1.0.2",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.2/Dai-Su-Viet-Nam-Setup-v1.0.2.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.2/Dai-Su-Viet-Nam-Setup-v1.0.2.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.2/Dai-Su-Viet-Nam-v1.0.2-macOS.zip",
+      "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.2/Dai-Su-Viet-Nam-v1.0.2-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.2/Dai-Su-Viet-Nam-Android-v1.0.2.apk",
+      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.2/Dai-Su-Viet-Nam-Android-v1.0.2.apk",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.2/daisuvn-patch-v1.0.2.zip",
+      "patchSha256": "bce28d40c29636ba28a09b9b92b0852aa7a57f2abaa81ca420ffae677fb24164",
+      "patchSizeBytes": 155553424,
       "requiresFullInstaller": false,
-      "releaseNotes": "Phiên bản v1.0.1 (Port 4030 · Bản Quyền Trọn Đời 199K · Windows .EXE 1-Click): Bộ sưu tập 102 Video Đại Sứ AI Google Flow (34 Tỉnh × 3 Cấp Nam/Nữ/Hoàng Hậu), Bộ đếm phiếu Odometer nhảy số, 6 Linh Vật 3D Alpha, Chiếu Chỉ Lụa Kem Vàng Kim Khách Quý, Điện Rồng Phượng Đăng Quang Vô Địch 1080×1920 và 143 câu thoại AI MC 0ms.",
-      "updatedAt": "2026-12-01T19:45:05.956Z"
+      "releaseNotes": "Phiên bản v1.0.2 Đa Nền Tảng (Port 4030 · Bản Quyền Trọn Đời 199K): Ra mắt trọn bộ Windows (.EXE 1-Click) + macOS Apple Silicon & Intel (.ZIP quyền Unix 0755) + Điện thoại Android độc lập (.APK không cần PC, tặng 12h dùng thử, chuẩn an toàn chính sách TikTok LIVE), cùng 102 Video Đại Sứ AI Google Flow, Bộ đếm Odometer nhảy số & 6 Linh Vật 3D Alpha.",
+      "updatedAt": "2026-12-01T21:15:15.154Z"
     }
   },
   "ai-livestream": {
@@ -406,16 +410,20 @@
     "appName": "Đại Sứ Việt Nam Pro",
     "tier": "PRO_199K",
     "price": 199000,
-    "latestVersion": "1.0.1",
+    "latestVersion": "1.0.2",
     "releaseDate": "2026-12-01",
-    "tag": "daisuvn-v1.0.1",
-    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.1/Dai-Su-Viet-Nam-Setup-v1.0.1.exe",
-    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.1/Dai-Su-Viet-Nam-Setup-v1.0.1.exe",
-    "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.1/daisuvn-patch-v1.0.1.zip",
-    "patchSha256": "a5bc48379387fd915007e0ef98c14a7e7394e75ea431764555761f528f72450a",
-    "patchSizeBytes": 155330718,
+    "tag": "daisuvn-v1.0.2",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.2/Dai-Su-Viet-Nam-Setup-v1.0.2.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.2/Dai-Su-Viet-Nam-Setup-v1.0.2.exe",
+    "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.2/Dai-Su-Viet-Nam-v1.0.2-macOS.zip",
+    "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.2/Dai-Su-Viet-Nam-v1.0.2-macOS.zip",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.2/Dai-Su-Viet-Nam-Android-v1.0.2.apk",
+    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.2/Dai-Su-Viet-Nam-Android-v1.0.2.apk",
+    "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.2/daisuvn-patch-v1.0.2.zip",
+    "patchSha256": "bce28d40c29636ba28a09b9b92b0852aa7a57f2abaa81ca420ffae677fb24164",
+    "patchSizeBytes": 155553424,
     "requiresFullInstaller": false,
-    "releaseNotes": "Phiên bản v1.0.1 (Port 4030 · Bản Quyền Trọn Đời 199K · Windows .EXE 1-Click): Bộ sưu tập 102 Video Đại Sứ AI Google Flow (34 Tỉnh × 3 Cấp Nam/Nữ/Hoàng Hậu), Bộ đếm phiếu Odometer nhảy số, 6 Linh Vật 3D Alpha, Chiếu Chỉ Lụa Kem Vàng Kim Khách Quý, Điện Rồng Phượng Đăng Quang Vô Địch 1080×1920 và 143 câu thoại AI MC 0ms.",
-    "updatedAt": "2026-12-01T19:45:05.956Z"
+    "releaseNotes": "Phiên bản v1.0.2 Đa Nền Tảng (Port 4030 · Bản Quyền Trọn Đời 199K): Ra mắt trọn bộ Windows (.EXE 1-Click) + macOS Apple Silicon & Intel (.ZIP quyền Unix 0755) + Điện thoại Android độc lập (.APK không cần PC, tặng 12h dùng thử, chuẩn an toàn chính sách TikTok LIVE), cùng 102 Video Đại Sứ AI Google Flow, Bộ đếm Odometer nhảy số & 6 Linh Vật 3D Alpha.",
+    "updatedAt": "2026-12-01T21:15:15.154Z"
   }
 }
