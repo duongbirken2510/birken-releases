@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-01T00:41:44.348Z",
+  "updatedAt": "2026-12-01T00:44:55.841Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -163,18 +163,20 @@
       "appName": "MC Lém Lỉnh Pro",
       "tier": "PRO_99K",
       "latestVersion": "1.0.0",
-      "releaseDate": "2026-11-30",
+      "releaseDate": "2026-12-01",
       "tag": "aihost-v1.0.0",
       "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.0/MC-Lem-Linh-Pro-Setup-v1.0.0.exe",
       "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.0/MC-Lem-Linh-Pro-Setup-v1.0.0.exe",
       "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.0/MC-Lem-Linh-Pro-v1.0.0-macOS.zip",
       "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.0/MC-Lem-Linh-Pro-v1.0.0-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.0/MC-Lem-Linh-Pro-Android-v1.0.0.apk",
+      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.0/MC-Lem-Linh-Pro-Android-v1.0.0.apk",
       "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.0/aihost-patch-v1.0.0.zip",
       "patchSha256": "c9d0fb5a51eca814f6459753ffd860054d3ece9f39e1354dd139173599b718f1",
       "patchSizeBytes": 6748425,
       "requiresFullInstaller": false,
-      "releaseNotes": "Phiên bản v1.0.0: Sân Khấu AI Host Trò Chuyện Hài Hước & Hỏi Xoáy Đáp Xoay 9:16 (Port 4027 · 4 Nhân Vật 2.5D · 162 Câu Hỏi Mồi Kích Thích · Vòng 200 Tim & Hoa Hồng VIP · Đấu Nối AI Groq/Gemini 0.3s + Khiên Lọc An Toàn 6 Lớp · Windows .EXE & macOS .ZIP 0755).",
-      "updatedAt": "2026-11-30T18:59:04.499Z"
+      "releaseNotes": "Phiên bản v1.0.0: Sân Khấu AI Host Trò Chuyện Hài Hước & Hỏi Xoáy Đáp Xoay 9:16 cho Windows (.EXE), macOS (.ZIP 0755) & Điện thoại Android độc lập (.APK 7.22 MB · 0đ Server) — 4 Nhân Vật 2.5D, 162 Câu Hỏi Mồi Kích Thích, Vòng 200 Tim & Hoa Hồng VIP, Đấu Nối AI Groq/Gemini 0.3s + Khiên Lọc An Toàn 6 Lớp.",
+      "updatedAt": "2026-12-01T00:44:55.841Z"
     },
     "live-printer": {
       "appCode": "live-printer",
@@ -340,18 +342,20 @@
     "appName": "MC Lém Lỉnh Pro",
     "tier": "PRO_99K",
     "latestVersion": "1.0.0",
-    "releaseDate": "2026-11-30",
+    "releaseDate": "2026-12-01",
     "tag": "aihost-v1.0.0",
     "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.0/MC-Lem-Linh-Pro-Setup-v1.0.0.exe",
     "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.0/MC-Lem-Linh-Pro-Setup-v1.0.0.exe",
     "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.0/MC-Lem-Linh-Pro-v1.0.0-macOS.zip",
     "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.0/MC-Lem-Linh-Pro-v1.0.0-macOS.zip",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.0/MC-Lem-Linh-Pro-Android-v1.0.0.apk",
+    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.0/MC-Lem-Linh-Pro-Android-v1.0.0.apk",
     "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.0/aihost-patch-v1.0.0.zip",
     "patchSha256": "c9d0fb5a51eca814f6459753ffd860054d3ece9f39e1354dd139173599b718f1",
     "patchSizeBytes": 6748425,
     "requiresFullInstaller": false,
-    "releaseNotes": "Phiên bản v1.0.0: Sân Khấu AI Host Trò Chuyện Hài Hước & Hỏi Xoáy Đáp Xoay 9:16 (Port 4027 · 4 Nhân Vật 2.5D · 162 Câu Hỏi Mồi Kích Thích · Vòng 200 Tim & Hoa Hồng VIP · Đấu Nối AI Groq/Gemini 0.3s + Khiên Lọc An Toàn 6 Lớp · Windows .EXE & macOS .ZIP 0755).",
-    "updatedAt": "2026-11-30T18:59:04.499Z"
+    "releaseNotes": "Phiên bản v1.0.0: Sân Khấu AI Host Trò Chuyện Hài Hước & Hỏi Xoáy Đáp Xoay 9:16 cho Windows (.EXE), macOS (.ZIP 0755) & Điện thoại Android độc lập (.APK 7.22 MB · 0đ Server) — 4 Nhân Vật 2.5D, 162 Câu Hỏi Mồi Kích Thích, Vòng 200 Tim & Hoa Hồng VIP, Đấu Nối AI Groq/Gemini 0.3s + Khiên Lọc An Toàn 6 Lớp.",
+    "updatedAt": "2026-12-01T00:44:55.841Z"
   },
   "live-printer": {
     "appCode": "live-printer",
