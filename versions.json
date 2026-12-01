@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-01T21:15:15.154Z",
+  "updatedAt": "2026-12-01T21:22:29.201Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -38,15 +38,17 @@
       "appCode": "live-dua-xe",
       "appName": "Đấu Trường Tay Đua Tri Thức 3D Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.1",
+      "latestVersion": "1.0.2",
       "releaseDate": "2026-12-01",
-      "tag": "duaxe-v1.0.1",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.1/Dau-Truong-Tay-Dua-3D-Setup-v1.0.1.exe",
+      "tag": "duaxe-v1.0.2",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Setup-v1.0.2.exe",
       "patchUrl": "",
       "requiresFullInstaller": true,
-      "releaseNotes": "Phiên bản v1.0.1 (Windows .EXE & Android .APK độc lập): Ra mắt bản điện thoại Android phát trực tiếp không cần PC (60 phút trải nghiệm TRIAL1H chống chỉnh giờ, cổng an toàn QR 2 bước, tràn viền 9:16), Icon 3D Royal Squircle, Cây cối & Rào chắn F1 3D, Port Guard 4022 và System Tray Guardian v2.",
-      "updatedAt": "2026-12-01T05:14:41.474Z",
-      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.1/Dau-Truong-Tay-Dua-3D-Android-v1.0.1.apk"
+      "releaseNotes": "Phiên bản v1.0.2 (Windows .EXE & Android .APK độc lập): Dàn 16 Siêu Xe 3D Sơn Candy Clearcoat & Mâm Phanh Gốm Đỏ, Xếp Xe Đốt Bánh Vạch Xuất Phát 14s (5 Đèn Đỏ F1), 4 Chế Độ Thời Tiết Động (Nắng, Hoàng Hôn, Đêm Xenon, Mưa Bão F1), 6 Góc Máy Điện Ảnh, Bay Xoay 360° Chọn Lọc, Huy Hiệu Thả Tim Tăng Tốc và Sân Khấu Đại Lễ Vinh Danh Grand Prix 3D.",
+      "updatedAt": "2026-12-01T21:22:29.201Z",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Android-v1.0.2.apk",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Setup-v1.0.2.exe",
+      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Android-v1.0.2.apk"
     },
     "live-trang-nguyen": {
       "appCode": "live-trang-nguyen",
@@ -257,15 +259,17 @@
     "appCode": "live-dua-xe",
     "appName": "Đấu Trường Tay Đua Tri Thức 3D Pro",
     "tier": "PRO_99K",
-    "latestVersion": "1.0.1",
+    "latestVersion": "1.0.2",
     "releaseDate": "2026-12-01",
-    "tag": "duaxe-v1.0.1",
-    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.1/Dau-Truong-Tay-Dua-3D-Setup-v1.0.1.exe",
+    "tag": "duaxe-v1.0.2",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Setup-v1.0.2.exe",
     "patchUrl": "",
     "requiresFullInstaller": true,
-    "releaseNotes": "Phiên bản v1.0.1 (Windows .EXE & Android .APK độc lập): Ra mắt bản điện thoại Android phát trực tiếp không cần PC (60 phút trải nghiệm TRIAL1H chống chỉnh giờ, cổng an toàn QR 2 bước, tràn viền 9:16), Icon 3D Royal Squircle, Cây cối & Rào chắn F1 3D, Port Guard 4022 và System Tray Guardian v2.",
-    "updatedAt": "2026-12-01T05:14:41.474Z",
-    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.1/Dau-Truong-Tay-Dua-3D-Android-v1.0.1.apk"
+    "releaseNotes": "Phiên bản v1.0.2 (Windows .EXE & Android .APK độc lập): Dàn 16 Siêu Xe 3D Sơn Candy Clearcoat & Mâm Phanh Gốm Đỏ, Xếp Xe Đốt Bánh Vạch Xuất Phát 14s (5 Đèn Đỏ F1), 4 Chế Độ Thời Tiết Động (Nắng, Hoàng Hôn, Đêm Xenon, Mưa Bão F1), 6 Góc Máy Điện Ảnh, Bay Xoay 360° Chọn Lọc, Huy Hiệu Thả Tim Tăng Tốc và Sân Khấu Đại Lễ Vinh Danh Grand Prix 3D.",
+    "updatedAt": "2026-12-01T21:22:29.201Z",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Android-v1.0.2.apk",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Setup-v1.0.2.exe",
+    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Android-v1.0.2.apk"
   },
   "live-trang-nguyen": {
     "appCode": "live-trang-nguyen",
