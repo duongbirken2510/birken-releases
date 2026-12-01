@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-01T00:44:55.841Z",
+  "updatedAt": "2026-12-01T04:38:34.668Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -176,7 +176,7 @@
       "patchSizeBytes": 6748425,
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.0.0: Sân Khấu AI Host Trò Chuyện Hài Hước & Hỏi Xoáy Đáp Xoay 9:16 cho Windows (.EXE), macOS (.ZIP 0755) & Điện thoại Android độc lập (.APK 7.22 MB · 0đ Server) — 4 Nhân Vật 2.5D, 162 Câu Hỏi Mồi Kích Thích, Vòng 200 Tim & Hoa Hồng VIP, Đấu Nối AI Groq/Gemini 0.3s + Khiên Lọc An Toàn 6 Lớp.",
-      "updatedAt": "2026-12-01T00:44:55.841Z"
+      "updatedAt": "2026-12-01T04:38:34.668Z"
     },
     "live-printer": {
       "appCode": "live-printer",
@@ -355,7 +355,7 @@
     "patchSizeBytes": 6748425,
     "requiresFullInstaller": false,
     "releaseNotes": "Phiên bản v1.0.0: Sân Khấu AI Host Trò Chuyện Hài Hước & Hỏi Xoáy Đáp Xoay 9:16 cho Windows (.EXE), macOS (.ZIP 0755) & Điện thoại Android độc lập (.APK 7.22 MB · 0đ Server) — 4 Nhân Vật 2.5D, 162 Câu Hỏi Mồi Kích Thích, Vòng 200 Tim & Hoa Hồng VIP, Đấu Nối AI Groq/Gemini 0.3s + Khiên Lọc An Toàn 6 Lớp.",
-    "updatedAt": "2026-12-01T00:44:55.841Z"
+    "updatedAt": "2026-12-01T04:38:34.668Z"
   },
   "live-printer": {
     "appCode": "live-printer",
