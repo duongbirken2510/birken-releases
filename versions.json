@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-01T00:39:54.429Z",
+  "updatedAt": "2026-12-01T00:41:44.348Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -146,16 +146,17 @@
       "appName": "Lẩu Siêu To Khổng Lồ Pro",
       "tier": "PRO_99K",
       "latestVersion": "1.0.0",
-      "releaseDate": "2026-11-30",
+      "releaseDate": "2026-12-01",
       "tag": "lausieuto-v1.0.0",
       "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/lausieuto-v1.0.0/Lau-Sieu-To-Setup-v1.0.0.exe",
+      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/lausieuto-v1.0.0/Lau-Sieu-To-Android-v1.0.0.apk",
       "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/lausieuto-v1.0.0/Lau-Sieu-To-v1.0.0-macOS.zip",
       "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/lausieuto-v1.0.0/lausieuto-patch-v1.0.0.zip",
       "patchSha256": "25873dfcfb5ee264c85a901bf53ccb16fa0866b355ef3b765888d439a9ad3fcb",
       "patchSizeBytes": 13598196,
       "requiresFullInstaller": false,
-      "releaseNotes": "Sân Khấu Đại Hội Bếp Quê 2.5D/3D Mở Thoáng Toàn Cảnh 60FPS, Bà Năm Khuấy Muôi IK & Đập Văng Dép Tổ Ong, Studio Tự Thêm Món & Gán Quà TikTok, Giọng Đọc AI 4 Lớp Chống Cắt Câu.",
-      "updatedAt": "2026-11-30T18:31:31.371Z"
+      "releaseNotes": "Sân Khấu Đại Hội Bếp Quê 2.5D/3D Mở Thoáng Toàn Cảnh 60FPS trên Windows, Android (.APK 0đ Server) & macOS, Bà Năm Khuấy Muôi IK & Đập Văng Dép Tổ Ong, Studio Tự Thêm Món & Gán Quà TikTok.",
+      "updatedAt": "2026-12-01T00:41:44.348Z"
     },
     "mc-ai-talkshow": {
       "appCode": "mc-ai-talkshow",
@@ -322,16 +323,17 @@
     "appName": "Lẩu Siêu To Khổng Lồ Pro",
     "tier": "PRO_99K",
     "latestVersion": "1.0.0",
-    "releaseDate": "2026-11-30",
+    "releaseDate": "2026-12-01",
     "tag": "lausieuto-v1.0.0",
     "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/lausieuto-v1.0.0/Lau-Sieu-To-Setup-v1.0.0.exe",
+    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/lausieuto-v1.0.0/Lau-Sieu-To-Android-v1.0.0.apk",
     "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/lausieuto-v1.0.0/Lau-Sieu-To-v1.0.0-macOS.zip",
     "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/lausieuto-v1.0.0/lausieuto-patch-v1.0.0.zip",
     "patchSha256": "25873dfcfb5ee264c85a901bf53ccb16fa0866b355ef3b765888d439a9ad3fcb",
     "patchSizeBytes": 13598196,
     "requiresFullInstaller": false,
-    "releaseNotes": "Sân Khấu Đại Hội Bếp Quê 2.5D/3D Mở Thoáng Toàn Cảnh 60FPS, Bà Năm Khuấy Muôi IK & Đập Văng Dép Tổ Ong, Studio Tự Thêm Món & Gán Quà TikTok, Giọng Đọc AI 4 Lớp Chống Cắt Câu.",
-    "updatedAt": "2026-11-30T18:31:31.371Z"
+    "releaseNotes": "Sân Khấu Đại Hội Bếp Quê 2.5D/3D Mở Thoáng Toàn Cảnh 60FPS trên Windows, Android (.APK 0đ Server) & macOS, Bà Năm Khuấy Muôi IK & Đập Văng Dép Tổ Ong, Studio Tự Thêm Món & Gán Quà TikTok.",
+    "updatedAt": "2026-12-01T00:41:44.348Z"
   },
   "mc-ai-talkshow": {
     "appCode": "mc-ai-talkshow",
