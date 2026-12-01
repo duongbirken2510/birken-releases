@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-01T05:14:41.474Z",
+  "updatedAt": "2026-12-01T19:27:17.132Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -199,6 +199,22 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.0.0 (Miễn phí Cộng đồng 0đ · Windows .EXE & macOS Apple Silicon M1-M4 / Intel .ZIP): Sân khấu 3D Three.js tối giản 3 chế độ (Hai Máy In Văn Phòng 3D, Tường Ảnh Bảng Gỗ Đèn Vàng, Máy Vẽ Chân Dung Cuộn Lớn), Nền Trong Suốt OBS giữ nguyên bóng đổ 3D, 8 mốc quà đổi khung VIP, 200 Tim mở Mực Cầu Vồng và giọng Chủ Tiệm AI 0ms.",
       "updatedAt": "2026-12-01T00:39:54.429Z"
+    },
+    "dai-su-viet-nam": {
+      "appCode": "dai-su-viet-nam",
+      "appName": "Đại Sứ Việt Nam Pro",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-01",
+      "tag": "daisuvn-v1.0.0",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.0/Dai-Su-Viet-Nam-Setup-v1.0.0.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.0/Dai-Su-Viet-Nam-Setup-v1.0.0.exe",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.0/daisuvn-patch-v1.0.0.zip",
+      "patchSha256": "ae21624124ca13f5edad882760aa4f89bc7f2f5c9ce84a1c9398a36f093dbf8b",
+      "patchSizeBytes": 155330745,
+      "requiresFullInstaller": false,
+      "releaseNotes": "Phiên bản v1.0.0 (Port 4030 · Windows .EXE 1-Click): Bộ sưu tập 102 Video Đại Sứ AI Google Flow (34 Tỉnh × 3 Cấp Nam/Nữ/Hoàng Hậu), Bộ đếm phiếu Odometer nhảy số, 6 Linh Vật 3D Alpha (Mẫu Đơn, Khói Tím, Múa Lân, Kim Cương, Rồng Thần, Vương Miện), Chiếu Chỉ Lụa Kem Vàng Kim Khách Quý, Điện Rồng Phượng Đăng Quang Vô Địch 1080×1920 và 143 câu thoại AI MC 0ms.",
+      "updatedAt": "2026-12-01T19:27:17.132Z"
     }
   },
   "ai-livestream": {
@@ -383,5 +399,21 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Phiên bản v1.0.0 (Miễn phí Cộng đồng 0đ · Windows .EXE & macOS Apple Silicon M1-M4 / Intel .ZIP): Sân khấu 3D Three.js tối giản 3 chế độ (Hai Máy In Văn Phòng 3D, Tường Ảnh Bảng Gỗ Đèn Vàng, Máy Vẽ Chân Dung Cuộn Lớn), Nền Trong Suốt OBS giữ nguyên bóng đổ 3D, 8 mốc quà đổi khung VIP, 200 Tim mở Mực Cầu Vồng và giọng Chủ Tiệm AI 0ms.",
     "updatedAt": "2026-12-01T00:39:54.429Z"
+  },
+  "dai-su-viet-nam": {
+    "appCode": "dai-su-viet-nam",
+    "appName": "Đại Sứ Việt Nam Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-01",
+    "tag": "daisuvn-v1.0.0",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.0/Dai-Su-Viet-Nam-Setup-v1.0.0.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.0/Dai-Su-Viet-Nam-Setup-v1.0.0.exe",
+    "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/daisuvn-v1.0.0/daisuvn-patch-v1.0.0.zip",
+    "patchSha256": "ae21624124ca13f5edad882760aa4f89bc7f2f5c9ce84a1c9398a36f093dbf8b",
+    "patchSizeBytes": 155330745,
+    "requiresFullInstaller": false,
+    "releaseNotes": "Phiên bản v1.0.0 (Port 4030 · Windows .EXE 1-Click): Bộ sưu tập 102 Video Đại Sứ AI Google Flow (34 Tỉnh × 3 Cấp Nam/Nữ/Hoàng Hậu), Bộ đếm phiếu Odometer nhảy số, 6 Linh Vật 3D Alpha (Mẫu Đơn, Khói Tím, Múa Lân, Kim Cương, Rồng Thần, Vương Miện), Chiếu Chỉ Lụa Kem Vàng Kim Khách Quý, Điện Rồng Phượng Đăng Quang Vô Địch 1080×1920 và 143 câu thoại AI MC 0ms.",
+    "updatedAt": "2026-12-01T19:27:17.132Z"
   }
 }
