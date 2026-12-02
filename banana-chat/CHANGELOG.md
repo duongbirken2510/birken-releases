@@ -4,6 +4,16 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.2.4] - 2026-12-02
+
+### Improved — Tích Hợp Chính Thức Khung `AI Chăm Sóc` & `Kho CRM` Bản Gọn + Đưa Nút `🤖 AI Trực` Lên Thanh Top Navbar
+- **Đồng nhất `warehouse-crm-widget.js` đa miền vào kho mã nguồn chính (`frontend/public/assets/warehouse-crm-widget.js`, `frontend/index.html`, `DefaultLayout.vue`)**:
+  - Đưa nút điều khiển **`🤖 AI Trực (X/Y)`** vào khe riêng **`#banana-topnav-ai-slot`** ngay trên thanh **Top Navbar màu tối** (cạnh ô Tìm kiếm), chấm dứt hoàn toàn tình trạng nút nổi góc dưới trái che khuất dòng hội thoại cuối cùng trong danh sách.
+  - Chuẩn hóa khung **`🤖 AI Chăm sóc`** siêu gọn 4 dòng ở cột phải (Tab `CRM`) kèm xác nhận an toàn khi bấm `🚀 Gửi luôn` trong hội thoại Nhóm, hộp thoại **`🛒 Chốt đơn nhanh`** và khả năng chèn báo giá/nháp trực tiếp vào cả ô soạn tin **Zalo** lẫn **Facebook**.
+  - Tự động nhận diện song song giao thức kết nối của cả hai hệ thống (`*.stepwell.vn` → Banana-OS `kimngan.stepwell.vn` + `warehouse.stepwell.vn`, và `*.deta.vn` → Javis AI `ai.deta.vn` + `kho.deta.vn` + đăng nhập một chạm SSO), loại bỏ hoàn toàn việc phải gắn đè `index.html` thủ công gây lệch mã hash khi nâng cấp phiên bản.
+
+---
+
 ## [1.2.3] - 2026-12-02
 
 ### Added — Nâng Cấp Gửi Hàng Loạt Zalo Lên 3 Chế Độ Đối Tượng Rõ Ràng (`Chỉ Cá Nhân` · `Chỉ Nhóm Zalo` · `Cả Cá Nhân & Nhóm`) + Bảng Tích Chọn Từng Nhóm
