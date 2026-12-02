@@ -4,6 +4,19 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.4] - 2026-12-03
+
+### Fixed — Khắc Phục Triệt Để Lỗi `"Duplicated"` Khi Gửi Chiến Dịch Nhiều Ảnh / Video Zalo & Sửa Hiển Thị Lịch Sử Tin Nhắn Trong Khung Chat WhatsApp
+- **Sửa lỗi khung giữa không hiển thị danh sách tin nhắn khi mở hội thoại WhatsApp (`WhatsAppChatView.vue`)**:
+  - Đồng bộ `openConversation()` và `loadOlderMessages()` gọi đúng `GET /api/v1/conversations/:id/messages` (song song với `GET /api/v1/conversations/:id` và tự động đánh dấu đã đọc `mark-read`), hiển thị đầy đủ toàn bộ lịch sử tin nhắn đã nhận & đã gửi trong khung chat `/whatsapp`.
+- **Cổng điều phối mili-giây tăng dần `acquireDistinctZaloUploadTick` theo từng nick Zalo (`zalo-reliable-send.ts`, `chat-routes.ts`)**:
+  - Xử lý dứt điểm xung đột `let clientId = Date.now()` bên trong thư viện lõi `zca-js` (`uploadAttachment.js`) khi tải đợt 3 ảnh song song (`Promise.all`), đảm bảo mỗi lệnh `uploadAttachment` luôn nhận một mốc `Date.now()` riêng biệt tuyệt đối (cách nhau tối thiểu `18ms`) trong khi các luồng truyền tải HTTP lên CDN Zalo vẫn chạy song song tốc độ cao.
+  - Bổ sung cơ chế tự động nhận diện mã `"Duplicated"` ngoại lai (ví dụ khi nhân viên bấm gửi ảnh tay trên cùng nick đúng mili-giây chiến dịch đang chạy) để tự nghỉ lệch nhịp và tải lại ngay thay vì đánh trượt khách hàng.
+- **Đồng bộ gửi Video gốc không trùng `clientId` (`video-processor.ts`)**:
+  - Gộp `[videoPath, thumbPath]` vào chung một lần gọi `api.uploadAttachment` để `zca-js` tự tăng `clientId++` cho video và ảnh thu nhỏ, loại bỏ hoàn toàn nguy cơ lỗi `"Duplicated"` khi gửi video.
+
+---
+
 ## [1.3.3] - 2026-12-03
 
 ### Added & Fixed — Gắn AI Trực Đa Kênh Cho WhatsApp, Bổ Sung WhatsApp Vào `API & Webhook` (`send-by-phone`), Khóa Cứng Hồ Sơ Facebook Theo UID & Cập Nhật App Máy Tính 1-Click
