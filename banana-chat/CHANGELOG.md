@@ -4,6 +4,19 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.2.3] - 2026-12-02
+
+### Added — Nâng Cấp Gửi Hàng Loạt Zalo Lên 3 Chế Độ Đối Tượng Rõ Ràng (`Chỉ Cá Nhân` · `Chỉ Nhóm Zalo` · `Cả Cá Nhân & Nhóm`) + Bảng Tích Chọn Từng Nhóm
+- **Tách bạch 3 chế độ chọn đối tượng trong tạo chiến dịch gửi hàng loạt (`BroadcastView.vue`, `broadcast-service.ts`, `broadcast-routes.ts`, `20261202123000_broadcast_target_mode_and_groups`)**:
+  - **`👤 Chỉ khách cá nhân`**: Chỉ gửi đến danh sách bạn bè / khách hàng 1-1 theo bộ lọc Nhãn Zalo, Tag CRM, Trạng thái, Giới tính.
+  - **`👥 Chỉ Nhóm Zalo`**: Cho phép tạo chiến dịch **chỉ đăng tin/bộ ảnh vào các nhóm sỉ, đại lý, CTV được tích chọn**, tách biệt hoàn toàn khỏi bạn bè 1-1 và tránh 100% rủi ro gửi nhầm vào nhóm nội bộ/gia đình.
+  - **`🌐 Cả cá nhân & Nhóm`**: Gửi kết hợp cả tệp khách cá nhân lẫn danh sách nhóm Zalo được chỉ định.
+- **Bảng tìm kiếm, đồng bộ trực tiếp & kiểm tra quyền chat Nhóm Zalo (`GET /api/v1/broadcast/groups`)**:
+  - Bổ sung nút **`Đồng bộ nhóm từ Zalo`** kéo trực tiếp toàn bộ nhóm đang tham gia qua Zalo SDK (kể cả nhóm mới tham gia chưa từng phát sinh tin nhắn trên CRM), kèm ô tìm nhanh theo từ khóa tên nhóm (VD: *"Sỉ"*, *"Đại lý"*) và nút **`+ Chọn các nhóm đang lọc`** 1-chạm.
+  - Tự động nhận diện các nhóm cộng đồng khóa quyền nhắn tin của thành viên (`lockSendMsg` khi tài khoản không phải Trưởng/Phó nhóm) để gắn nhãn **`🔒 Khóa chat`** và loại trừ tự động.
+
+---
+
 ## [1.2.2] - 2026-12-02
 
 ### Fixed & Added — Khắc Phục Triệt Để Lỗi Gửi Hàng Loạt Text + Bộ Ảnh Zalo & Bổ Sung Hộp "Phạm Vi Xem" Đa Fanpage Chuẩn Zalo Cho Facebook
