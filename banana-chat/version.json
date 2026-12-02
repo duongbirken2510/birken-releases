@@ -1,7 +1,7 @@
 {
-  "latest": "1.2.4",
-  "version": "1.2.4",
-  "publishedAt": "2026-12-02T06:29:47.178Z",
-  "releaseUrl": "https://github.com/duongbirken2510/birken-releases/releases/tag/banana-chat-latest",
-  "releaseNotes": "Banana Chat v1.2.4"
+    "publishedAt":  "2026-12-02T09:33:05.927Z",
+    "releaseUrl":  "https://github.com/duongbirken2510/birken-releases/releases/tag/banana-chat-latest",
+    "releaseNotes":  "Banana Chat v1.2.5 — Tắt thông báo từng hội thoại đồng bộ 2 chiều Zalo \u0026 Lọc Nhóm theo Tag Zalo điện thoại khi Gửi hàng loạt",
+    "version":  "1.2.5",
+    "latest":  "1.2.5"
 }
