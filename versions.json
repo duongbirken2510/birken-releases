@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-01T21:22:29.201Z",
+  "updatedAt": "2026-12-02T06:39:01.135Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -38,17 +38,18 @@
       "appCode": "live-dua-xe",
       "appName": "Đấu Trường Tay Đua Tri Thức 3D Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.2",
-      "releaseDate": "2026-12-01",
-      "tag": "duaxe-v1.0.2",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Setup-v1.0.2.exe",
+      "latestVersion": "2.0.0",
+      "releaseDate": "2026-12-02",
+      "tag": "duaxe-v2.0.0",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.0/Dau-Truong-Tay-Dua-3D-Setup-v2.0.0.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.0/Dau-Truong-Tay-Dua-3D-Setup-v2.0.0.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.0/Dau-Truong-Tay-Dua-3D-v2.0.0-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.0/Dau-Truong-Tay-Dua-3D-Android-v2.0.0.apk",
+      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.0/Dau-Truong-Tay-Dua-3D-Android-v2.0.0.apk",
       "patchUrl": "",
       "requiresFullInstaller": true,
-      "releaseNotes": "Phiên bản v1.0.2 (Windows .EXE & Android .APK độc lập): Dàn 16 Siêu Xe 3D Sơn Candy Clearcoat & Mâm Phanh Gốm Đỏ, Xếp Xe Đốt Bánh Vạch Xuất Phát 14s (5 Đèn Đỏ F1), 4 Chế Độ Thời Tiết Động (Nắng, Hoàng Hôn, Đêm Xenon, Mưa Bão F1), 6 Góc Máy Điện Ảnh, Bay Xoay 360° Chọn Lọc, Huy Hiệu Thả Tim Tăng Tốc và Sân Khấu Đại Lễ Vinh Danh Grand Prix 3D.",
-      "updatedAt": "2026-12-01T21:22:29.201Z",
-      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Android-v1.0.2.apk",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Setup-v1.0.2.exe",
-      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Android-v1.0.2.apk"
+      "releaseNotes": "Phiên bản lớn v2.0.0 (Windows .EXE, macOS .ZIP & Android .APK độc lập): Bộ sưu tập 16 Siêu Xe 3D thực tế & Hệ thống Lên Đời Siêu Xe 4 Hạng (mở khóa công bằng qua câu đúng hoặc quà tặng), Chặng đua đường dài 20 câu x 4 Bản đồ cao tốc 3D riêng biệt, Vạch xuất phát 14s tách riêng phổ biến luật, Thẻ Vàng Mở Hàng Nhanh Nhất, Sự kiện Soán Ngôi Top 1 kèm Camera 3D vượt mặt, và Cấp xe chạy thử 60s cho khách mới vào xem.",
+      "updatedAt": "2026-12-02T06:39:01.135Z"
     },
     "live-trang-nguyen": {
       "appCode": "live-trang-nguyen",
@@ -222,6 +223,23 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.0.2 Đa Nền Tảng (Port 4030 · Bản Quyền Trọn Đời 199K): Ra mắt trọn bộ Windows (.EXE 1-Click) + macOS Apple Silicon & Intel (.ZIP quyền Unix 0755) + Điện thoại Android độc lập (.APK không cần PC, tặng 12h dùng thử, chuẩn an toàn chính sách TikTok LIVE), cùng 102 Video Đại Sứ AI Google Flow, Bộ đếm Odometer nhảy số & 6 Linh Vật 3D Alpha.",
       "updatedAt": "2026-12-01T21:15:15.154Z"
+    },
+    "dua-xe-tri-thuc": {
+      "appCode": "dua-xe-tri-thuc",
+      "appName": "Đấu Trường Tay Đua Tri Thức 3D Pro",
+      "tier": "PRO_99K",
+      "latestVersion": "2.0.0",
+      "releaseDate": "2026-12-02",
+      "tag": "duaxe-v2.0.0",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.0/Dau-Truong-Tay-Dua-3D-Setup-v2.0.0.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.0/Dau-Truong-Tay-Dua-3D-Setup-v2.0.0.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.0/Dau-Truong-Tay-Dua-3D-v2.0.0-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.0/Dau-Truong-Tay-Dua-3D-Android-v2.0.0.apk",
+      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.0/Dau-Truong-Tay-Dua-3D-Android-v2.0.0.apk",
+      "patchUrl": "",
+      "requiresFullInstaller": true,
+      "releaseNotes": "Phiên bản lớn v2.0.0 (Windows .EXE, macOS .ZIP & Android .APK độc lập): Bộ sưu tập 16 Siêu Xe 3D thực tế & Hệ thống Lên Đời Siêu Xe 4 Hạng (mở khóa công bằng qua câu đúng hoặc quà tặng), Chặng đua đường dài 20 câu x 4 Bản đồ cao tốc 3D riêng biệt, Vạch xuất phát 14s tách riêng phổ biến luật, Thẻ Vàng Mở Hàng Nhanh Nhất, Sự kiện Soán Ngôi Top 1 kèm Camera 3D vượt mặt, và Cấp xe chạy thử 60s cho khách mới vào xem.",
+      "updatedAt": "2026-12-02T06:39:01.135Z"
     }
   },
   "ai-livestream": {
@@ -259,17 +277,18 @@
     "appCode": "live-dua-xe",
     "appName": "Đấu Trường Tay Đua Tri Thức 3D Pro",
     "tier": "PRO_99K",
-    "latestVersion": "1.0.2",
-    "releaseDate": "2026-12-01",
-    "tag": "duaxe-v1.0.2",
-    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Setup-v1.0.2.exe",
+    "latestVersion": "2.0.0",
+    "releaseDate": "2026-12-02",
+    "tag": "duaxe-v2.0.0",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.0/Dau-Truong-Tay-Dua-3D-Setup-v2.0.0.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.0/Dau-Truong-Tay-Dua-3D-Setup-v2.0.0.exe",
+    "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.0/Dau-Truong-Tay-Dua-3D-v2.0.0-macOS.zip",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.0/Dau-Truong-Tay-Dua-3D-Android-v2.0.0.apk",
+    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.0/Dau-Truong-Tay-Dua-3D-Android-v2.0.0.apk",
     "patchUrl": "",
     "requiresFullInstaller": true,
-    "releaseNotes": "Phiên bản v1.0.2 (Windows .EXE & Android .APK độc lập): Dàn 16 Siêu Xe 3D Sơn Candy Clearcoat & Mâm Phanh Gốm Đỏ, Xếp Xe Đốt Bánh Vạch Xuất Phát 14s (5 Đèn Đỏ F1), 4 Chế Độ Thời Tiết Động (Nắng, Hoàng Hôn, Đêm Xenon, Mưa Bão F1), 6 Góc Máy Điện Ảnh, Bay Xoay 360° Chọn Lọc, Huy Hiệu Thả Tim Tăng Tốc và Sân Khấu Đại Lễ Vinh Danh Grand Prix 3D.",
-    "updatedAt": "2026-12-01T21:22:29.201Z",
-    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Android-v1.0.2.apk",
-    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Setup-v1.0.2.exe",
-    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v1.0.2/Dau-Truong-Tay-Dua-3D-Android-v1.0.2.apk"
+    "releaseNotes": "Phiên bản lớn v2.0.0 (Windows .EXE, macOS .ZIP & Android .APK độc lập): Bộ sưu tập 16 Siêu Xe 3D thực tế & Hệ thống Lên Đời Siêu Xe 4 Hạng (mở khóa công bằng qua câu đúng hoặc quà tặng), Chặng đua đường dài 20 câu x 4 Bản đồ cao tốc 3D riêng biệt, Vạch xuất phát 14s tách riêng phổ biến luật, Thẻ Vàng Mở Hàng Nhanh Nhất, Sự kiện Soán Ngôi Top 1 kèm Camera 3D vượt mặt, và Cấp xe chạy thử 60s cho khách mới vào xem.",
+    "updatedAt": "2026-12-02T06:39:01.135Z"
   },
   "live-trang-nguyen": {
     "appCode": "live-trang-nguyen",
