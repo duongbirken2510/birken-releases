@@ -1,7 +1,1 @@
-{
-    "publishedAt":  "2026-12-02T09:33:05.927Z",
-    "releaseUrl":  "https://github.com/duongbirken2510/birken-releases/releases/tag/banana-chat-latest",
-    "releaseNotes":  "Banana Chat v1.2.5 — Tắt thông báo từng hội thoại đồng bộ 2 chiều Zalo \u0026 Lọc Nhóm theo Tag Zalo điện thoại khi Gửi hàng loạt",
-    "version":  "1.2.5",
-    "latest":  "1.2.5"
-}
+{"publishedAt":"2026-12-02T14:41:08.985Z","releaseUrl":"https://github.com/duongbirken2510/birken-releases/releases/tag/banana-chat-latest","releaseNotes":"Banana Chat v1.3.0 — Kết nối đa tài khoản WhatsApp cá nhân (Zalo - WhatsApp - Facebook) \u0026 Sửa triệt để lỗi thông báo làm mất chuột trên App máy tính","version":"1.3.0","latest":"1.3.0"}
