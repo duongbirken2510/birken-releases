@@ -1,9 +1,7 @@
 {
-    "name":  "Banana Chat",
-    "latest":  "1.2.1",
-    "publishedAt":  "2026-11-30T09:26:56.430Z",
-    "releaseUrl":  "https://github.com/duongbirken2510/birken-releases/releases/tag/banana-chat-latest",
-    "desktopDownloadUrl":  "https://github.com/duongbirken2510/birken-releases/releases/download/banana-chat-latest/Banana-Chat.exe",
-    "macosDownloadUrl":  "https://github.com/duongbirken2510/birken-releases/releases/download/banana-chat-latest/Banana-Chat.dmg",
-    "releaseNotes":  "Ra mắt Banana Chat cho macOS Universal (.dmg hỗ trợ Apple Silicon M1–M4 \u0026 Intel) và tự động nhận diện Windows / macOS trên Web."
+  "latest": "1.2.2",
+  "version": "1.2.2",
+  "publishedAt": "2026-12-02T04:32:26.325Z",
+  "releaseUrl": "https://github.com/duongbirken2510/birken-releases/releases/tag/banana-chat-latest",
+  "releaseNotes": "Banana Chat v1.2.2"
 }
