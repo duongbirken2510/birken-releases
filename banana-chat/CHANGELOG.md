@@ -4,6 +4,19 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.1] - 2026-12-02
+
+### Improved — Sửa Hiển Thị Avatar Khách Facebook, Thanh 3 Kênh 2 Hàng Trên Mobile & Đồng Bộ Lịch Sử Tin Nhắn Cũ WhatsApp
+- **Sửa triệt để lỗi gộp nhầm SĐT hotline nội bộ & vỡ ảnh avatar trên kênh Facebook (`facebook-sync-service.ts`, `FacebookChatView.vue`, `facebook-personal-bridge-routes.ts`)**:
+  - Tự động tách riêng các hội thoại khách Facebook cá nhân bị gắn nhầm vào SĐT hotline nội bộ công ty, khôi phục đúng tên thật và ảnh đại diện thật của từng khách hàng; đồng thời chặn vĩnh viễn việc tự động gộp khách vào SĐT của nick Zalo/WhatsApp nội bộ.
+  - Tự động sao lưu (mirror) ảnh đại diện khách hàng từ Facebook CDN (`fbcdn.net`) và WhatsApp vào kho tệp nội bộ (`/files/...`) để không bao giờ hết hạn chữ ký ảnh, kết hợp dọn sạch URL `graph.facebook.com/.../picture` lỗi 400 cũ và gắn `@error` tự động rơi về vòng tròn chữ cái.
+- **Tối ưu giao diện Mobile 2 hàng rõ ràng (`MobileLayout.vue`, `MobileChatView.vue`, `WhatsAppChatView.vue`, `FacebookChatView.vue`)**:
+  - Tách riêng **Hàng 1** (Logo + nút tiện ích thoáng rộng) và **Hàng 2** (Thanh chuyển nhanh 3 kênh **`Zalo` – `WhatsApp` – `Facebook`** cỡ lớn dễ bấm kèm huy hiệu tin chưa đọc), đồng thời tự thu gọn Hàng 2 khi mở khung chat chi tiết để nhường tối đa không gian cho bàn phím ảo.
+- **Đồng bộ tin nhắn cũ & ảnh đại diện khách hàng WhatsApp (`whatsapp-listener-factory.ts`, `whatsapp-routes.ts`, `WhatsAppChatView.vue`)**:
+  - Tự động nhập danh sách hội thoại & tin nhắn gần đây từ điện thoại qua gói `messaging-history.set` ngay khi liên kết số mới (không gây nổ chuông làm phiền), kèm nút **`🔄 Đồng bộ tin cũ`** gọi `fetchMessageHistory` kéo thêm 50 tin nhắn lịch sử sâu hơn theo yêu cầu.
+
+---
+
 ## [1.3.0] - 2026-12-02
 
 ### Added — Kết Nối Đa Tài Khoản WhatsApp Cá Nhân (`@whiskeysockets/baileys@7.0.0`) & Chuẩn Hóa 3 Kênh `Zalo – WhatsApp – Facebook`
