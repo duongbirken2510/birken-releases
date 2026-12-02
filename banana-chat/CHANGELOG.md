@@ -4,6 +4,20 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.3] - 2026-12-03
+
+### Added & Fixed — Gắn AI Trực Đa Kênh Cho WhatsApp, Bổ Sung WhatsApp Vào `API & Webhook` (`send-by-phone`), Khóa Cứng Hồ Sơ Facebook Theo UID & Cập Nhật App Máy Tính 1-Click
+- **Tích hợp đầy đủ các số WhatsApp vào `🤖 Bảng Điều Khiển AI Trực — Chăm Sóc Đa Kênh` (`warehouse-crm-widget.js`, `zalochat-bridge`, `chat-routes.ts`)**:
+  - Đọc và đồng bộ tự động toàn bộ số WhatsApp đã kết nối lên hộp thoại **`🤖 AI Trực`** trên thanh menu trên cùng (theo đúng thứ tự **`Zalo` · `WhatsApp` · `Facebook`**), kèm thanh lọc nhanh 4 tab kênh, hỗ trợ chọn **Brain (Bộ não)**, **Nhân sự AI**, **Tự động gửi / Chỉ tạo nháp**, gửi ảnh sản phẩm SKU qua `/upload-image`, chống giẫm chân khi nhân viên đang chat và tự động lên đơn sang Kho CRM.
+- **Nâng cấp `API & Webhook` & cổng gửi tin theo SĐT `POST /api/public/messages/send-by-phone` hỗ trợ WhatsApp (`ApiSettingsView.vue`, `api-integration-routes.ts`, `public-api-routes.ts`, `20261202234500_api_integration_whatsapp_support`)**:
+  - Cho phép chọn **Số WhatsApp mặc định (`[WhatsApp] ...`)** hoặc **Nick Zalo (`[Zalo] ...`)** cho từng Website / Kho trong `API & Webhook`.
+  - Khi gọi `send-by-phone` bằng API Key gắn với số WhatsApp (hoặc truyền `"channel": "whatsapp"`), hệ thống tự chuẩn hóa SĐT VN/quốc tế sang `@s.whatsapp.net`, tự tạo Hồ sơ Khách hàng + Hội thoại trên `/whatsapp` nếu khách mới đặt hàng lần đầu, gửi tin qua bộ điều tiết an toàn `WhatsAppSendBudget` và ghi log đầy đủ.
+- **Khóa cứng thư mục Cookie riêng theo từng mã UID Facebook Cá nhân & Nút Cập Nhật Tự Động App Máy Tính 1-Click (`fmess_bridge.rs`, `main.rs`, `SystemUpdatePage.vue`, `FacebookPagesSettings.vue`)**:
+  - Lưu cố định bảng ánh xạ `UID Facebook ↔ Thư mục hồ sơ riêng (uid-<UID>)` vào `fb-profiles-map.json` trên ổ cứng máy tính, khắc phục triệt để việc mở lại nick **Thắm Nguyễn** bị hiện phiên của **Duong Phan** (tự động cấp thư mục sạch riêng khi phát hiện hồ sơ cũ bị đổi chủ).
+  - Bổ sung khung kiểm tra **Phiên bản Ứng dụng Máy Tính (`Banana-Chat.exe` / `.dmg`)** tách biệt rõ với phiên bản Docker trên Server cùng nút **`⚡ Cập nhật App Máy Tính 1-Click`** ngay trong trang `Phiên bản & Cập nhật`.
+
+---
+
 ## [1.3.2] - 2026-12-02
 
 ### Improved — Tinh Gọn Thanh Menu PC, Đồng Bộ Giao Diện Mobile 3 Kênh, Nút Xoay Vòng Đồng Bộ & AI Agent Cho WhatsApp, Và Đa Hồ Sơ Facebook Cá Nhân
