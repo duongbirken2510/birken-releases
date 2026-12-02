@@ -4,6 +4,18 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.2.2] - 2026-12-02
+
+### Fixed & Added — Khắc Phục Triệt Để Lỗi Gửi Hàng Loạt Text + Bộ Ảnh Zalo & Bổ Sung Hộp "Phạm Vi Xem" Đa Fanpage Chuẩn Zalo Cho Facebook
+- **Khắc phục triệt để lỗi gửi hàng loạt Text kèm nhiều ảnh trên Zalo bị thiếu ảnh hoặc mất chữ (`zalo-reliable-send.ts`, `zalo-listener-factory.ts`, `broadcast-service.ts`, `birthday-cron.ts`, `sequence-queue.ts`, `BroadcastView.vue`)**:
+  - **Chấm dứt lỗi "Chỉ nhận chữ, mất sạch ảnh"**: Thay thế cơ chế đẩy đồng thời 14 ảnh không giới hạn (`Promise.all` `nretry=0`) bằng bộ tải phân tầng **Staged Pre-Upload** (tải trước toàn bộ ảnh theo từng đợt 3 file/lần kèm tự động thử lại 3 lần khi đứt kết nối `fetch failed` **trước khi** phát tin nhắn chữ; nếu khách chặn tin nhắn sẽ báo lỗi sạch ngay từ đầu, không bao giờ gửi lọt nửa tin). Với 1 ảnh lẻ, tự động đính kèm chữ trực tiếp vào gói ảnh (`desc`) trong 1 lần gửi nguyên tử.
+  - **Chấm dứt lỗi "Chỉ nhận 14 ảnh, mất sạch chữ" (Zalo chặn ngầm chống spam)**: Bổ sung cơ chế biến thiên vi điểm Unicode vô hình tại ranh giới từ (`diversifyZaloBulkText` — hiển thị giống hệt 100% với mắt người nhưng mỗi khách mang mã băm riêng biệt), giãn nhịp an toàn có độ trễ ngẫu nhiên tự nhiên, tự động nghỉ giải lao 75 giây sau mỗi 12 khách liên tiếp trên từng nick và **xác thực phản hồi WebSocket `selfListen` thật** (`waitForZaloSelfTextEcho`) để tự động nghỉ hạ nhiệt & gửi bù chữ nếu bị Zalo nuốt ngầm.
+- **Đồng bộ Hộp `PHẠM VI XEM` (Tích chọn đa Fanpage) & Bộ lọc phân loại hội thoại chuẩn Zalo trong `Chat Facebook` (`FacebookChatView.vue`, `chat-routes.ts`)**:
+  - Bổ sung hộp **`PHẠM VI XEM`** đồng nhất giao diện với `Chat Zalo`: cho phép tích chọn xem gộp **nhiều Fanpage / kênh Facebook cùng lúc** (hoặc bấm `Chỉ xem` 1 trang, tự lưu nhớ cấu hình theo trình duyệt) kèm thanh cảnh báo cam khi có tin chưa đọc ở các Fanpage nằm ngoài phạm vi đang lọc (`outOfScopeUnread`).
+  - Nâng cấp trọn bộ lọc phân loại hội thoại gồm 4 ô chỉ số trực quan (**`Chưa đọc`**, **`Đã đọc`**, **`Chưa rep`**, **`Còn 24h`** — cho phép kết hợp `Đã đọc + Chưa rep` để rà khách đã xem nhưng quên phản hồi), 4 tab phân vùng (**`Tất Cả / Fanpage / Cá nhân / Ưu tiên`**), thanh lọc nhanh theo **Nhãn KH**, đổi chiều sắp xếp (**`Mới nhất lên trên / Chưa đọc lên trên`**) và menu chuột phải trên từng hội thoại (**Đánh dấu đã đọc/chưa đọc**, **Chuyển vào tab Ưu tiên**).
+
+---
+
 ## [1.2.1] - 2026-11-30
 
 ### Added — Ứng Dụng Máy Tính Cho macOS (`Banana-Chat.dmg` Universal) & Tự Động Nhận Diện Hệ Điều Hành Trên Web
