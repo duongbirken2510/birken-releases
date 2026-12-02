@@ -4,6 +4,23 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.0] - 2026-12-02
+
+### Added — Kết Nối Đa Tài Khoản WhatsApp Cá Nhân (`@whiskeysockets/baileys@7.0.0`) & Chuẩn Hóa 3 Kênh `Zalo – WhatsApp – Facebook`
+- **Tách riêng kênh `WhatsApp` độc lập theo thứ tự `Zalo – WhatsApp – Facebook` (`DefaultLayout.vue`, `WhatsAppChatView.vue`, `WhatsAppAccountsSettings.vue`, `use-channel-unread.ts`)**:
+  - Tinh gọn nhãn thanh điều hướng trên cùng thành **`Zalo`**, **`WhatsApp`** (huy hiệu xanh `#25D366` đếm tin chưa đọc độc lập) và **`Facebook`**, tối ưu không gian cho cả màn hình Laptop 1366px.
+  - Bổ sung trang **`Cài đặt → Kết nối WhatsApp`** (`/settings/channels/whatsapp`) hỗ trợ liên kết không giới hạn số WhatsApp cá nhân & quốc tế (`+84`, `+1`, `+61`, `+86`...) bằng **2 phương thức**: **Quét mã QR trực tiếp** hoặc **Nhập mã ghép nối 8 ký tự trên điện thoại** (tiện lợi khi điện thoại ở xa), kèm cấu hình Proxy HTTP/SOCKS5 riêng cho từng số, chế độ Riêng tư và phân quyền nhân viên phụ trách.
+  - Xây dựng bàn làm việc **`/whatsapp`** 3 cột đồng bộ với Zalo & Facebook: bộ lọc **Phạm vi xem** đa số WhatsApp, mở hội thoại mới theo SĐT quốc tế/VN, 4 thẻ lọc nhanh (`Chưa đọc / Đã đọc / Chưa rep / Nhóm`), chat nhóm `@g.us`, trích dẫn trả lời (`Quote`), gửi nhận Ảnh / Video / Tin nhắn thoại / PDF, tích xanh `✓✓` đã nhận/đã xem thời gian thực, tắt thông báo từng hội thoại (`🔕`) và kết nối trực tiếp cột phải `Hồ sơ KH` + `AI Chăm sóc` + `Kho CRM` + cầu Public API/Webhook cho **Banana-OS & Javis AI**.
+- **7 chốt an toàn vận hành & chống khóa SIM WhatsApp (`modules/whatsapp/*`, `20261202210000_whatsapp_multi_account_phase21`)**:
+  - Chạy chế độ nền `markOnlineOnConnect: false` giúp **điện thoại chính vẫn đổ chuông thông báo bình thường 100%**, lưu khóa mã hóa đầu cuối Signal bằng `AES-256-GCM` trực tiếp trong PostgreSQL có phân tách RLS đa tổ chức, tự động quy đổi định danh `@lid ↔ @s.whatsapp.net` để hợp nhất khách hàng theo SĐT, và tích hợp bộ điều tiết `WhatsAppSendBudget` (giãn cách tối thiểu `3 giây + jitter`, trần `300 tin/ngày/số`, tối đa `5 số lạ/ngày`, khóa cứng gửi chiến dịch hàng loạt cho số lạ).
+
+### Fixed — Khắc Phục Triệt Để Lỗi Thông Báo Tin Nhắn Mới Làm Mất Chuột & Ngắt Gõ Phím Trên App Máy Tính (`Banana-Chat.exe` / `.dmg`)
+- **Bảo vệ 2 lớp chống cướp tiêu điểm bàn phím/chuột (`use-desktop-notifications.ts`, `desktop/src-tauri/src/main.rs`, `tauri.conf.json`)**:
+  - **Lớp Web (có hiệu lực ngay lập tức không cần cài lại App)**: Khi nhân viên đang gõ phím trực tiếp trong cửa sổ `Banana-Chat.exe` (`document.hasFocus() === true`), hệ thống tự động chỉ phát chuông báo nhẹ và cập nhật huy hiệu tin mới mà không bật cửa sổ Toast ngoài góc màn hình gây giật mất con trỏ chuột.
+  - **Lớp Native Windows/macOS (`v1.3.0`)**: Cấu hình cửa sổ `"toast"` sang `"focusable": false` kết hợp cờ Win32 `WS_EX_NOACTIVATE | WS_EX_TOOLWINDOW | WS_EX_TOPMOST` + `ShowWindow(SW_SHOWNOACTIVATE)` để thông báo góc màn hình không bao giờ chiếm quyền điều khiển bàn phím của ứng dụng đang mở.
+
+---
+
 ## [1.2.5] - 2026-12-02
 
 ### Added — Tắt Thông Báo Từng Hội Thoại Đa Kênh Đồng Bộ 2 Chiều Zalo (`🔕`) & Lọc Nhóm Theo Tag Zalo Điện Thoại Khi Gửi Hàng Loạt
