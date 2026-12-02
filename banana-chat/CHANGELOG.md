@@ -4,6 +4,21 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.2] - 2026-12-02
+
+### Improved — Tinh Gọn Thanh Menu PC, Đồng Bộ Giao Diện Mobile 3 Kênh, Nút Xoay Vòng Đồng Bộ & AI Agent Cho WhatsApp, Và Đa Hồ Sơ Facebook Cá Nhân
+- **Tinh gọn thanh điều hướng trên PC (`DefaultLayout.vue`)**:
+  - Đưa mục **`Marketing`** lên ngay sau **`Facebook`** (thứ tự chuẩn trên PC: `Dashboard` · `Zalo` · `WhatsApp` · `Facebook` · `Marketing` · `Khách hàng ▾` · `Báo cáo ▾` · `Cài đặt ▾`), đồng thời gộp 4 nút **`Bạn bè`**, **`Khách hàng`**, **`Lịch hẹn`**, **`Kho ảnh`** thành một menu thả xuống **`Khách hàng ▾`** gọn thoáng.
+- **Nút xoay vòng đồng bộ tin nhắn cũ & gắn AI quản lý trên WhatsApp (`whatsapp-routes.ts`, `ai-agent-service.ts`, `ai-auto-reply-service.ts`, `AiAgentsPage.vue`, `public-api-routes.ts`)**:
+  - Bổ sung nút xoay vòng **`🔄 Đồng bộ`** (`POST /api/v1/whatsapp/accounts/:id/sync-history`) trên cả danh sách hội thoại `/whatsapp` và từng thẻ số đã kết nối tại `/settings/channels/whatsapp`, kéo ngay toàn bộ nhóm `@g.us`, 50 tin nhắn cũ hơn của các cuộc trò chuyện đang mở và ảnh đại diện khách hàng.
+  - Nâng cấp **`Cài đặt → AI Agents`** (`/settings/crm/ai-agents`) và bộ tự động trả lời (`triggerAutoReply`) hỗ trợ gắn Agent AI riêng cho từng số **WhatsApp** (bên cạnh Zalo) với đầy đủ chế độ `Auto / Draft / Hybrid`, khung giờ làm việc, thư viện kiến thức PDF/DOCX, tự nhường quyền 30 phút khi nhân viên chat và kiểm soát hạn mức an toàn `WhatsAppSendBudget`; đồng thời bổ sung `GET /api/public/accounts` cho cầu nối **Javis AI / Banana-OS** (`🤖 AI Trực`).
+- **Sửa lỗi mở WhatsApp trên điện thoại & đồng bộ giao diện Mobile Zalo – WhatsApp – Facebook (`router/index.ts`, `WhatsAppChatView.vue`, `FacebookChatView.vue`)**:
+  - Gỡ chốt chặn điều hướng cũ khiến thao tác chạm vào **`WhatsApp`** trên điện thoại bị đẩy ngược về `/chat`, đồng thời đồng bộ thanh trượt ngang chọn tài khoản (`[👥 Tất cả] [Nick 1] [Nick 2] [🔄]`) của **WhatsApp** và **Facebook** giống hệt **Zalo Mobile** (ẩn khung `PHẠM VI XEM` & 4 ô thống kê cồng kềnh của máy tính).
+- **Hỗ trợ đăng nhập song song nhiều tài khoản Facebook Cá nhân độc lập trên Desktop App (`fmess_bridge.rs`, `main.rs`, `FacebookPagesSettings.vue`)**:
+  - Bổ sung cơ chế tách hồ sơ WebView độc lập (`slot-1`, `slot-2`, `slot-3`... với thư mục lưu trữ Cookie & khóa E2EE riêng biệt) trong **`Banana-Chat.exe` / `.dmg`**, cho phép thêm và chạy đồng thời nhiều nick Facebook cá nhân ngay trên cùng 1 máy tính (hoặc từ nhiều máy nhân viên) mà không bị đăng xuất chồng chéo.
+
+---
+
 ## [1.3.1] - 2026-12-02
 
 ### Improved — Sửa Hiển Thị Avatar Khách Facebook, Thanh 3 Kênh 2 Hàng Trên Mobile & Đồng Bộ Lịch Sử Tin Nhắn Cũ WhatsApp
