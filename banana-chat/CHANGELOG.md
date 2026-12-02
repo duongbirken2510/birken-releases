@@ -4,6 +4,18 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.2.5] - 2026-12-02
+
+### Added — Tắt Thông Báo Từng Hội Thoại Đa Kênh Đồng Bộ 2 Chiều Zalo (`🔕`) & Lọc Nhóm Theo Tag Zalo Điện Thoại Khi Gửi Hàng Loạt
+- **Tắt/Bật thông báo theo từng hội thoại cá nhân & nhóm trên cả Zalo lẫn Facebook (`mute-service.ts`, `chat-routes.ts`, `emit-chat.ts`, `web-push-service.ts`, `ConversationList.vue`, `conversation-context-menu.vue`, `MessageThread.vue`, `FacebookChatView.vue`, `use-desktop-notifications.ts`)**:
+  - Hỗ trợ đầy đủ 4 mốc thời gian chuẩn Zalo (**`Trong 1 giờ`**, **`Trong 4 giờ`**, **`Cho đến 8:00 sáng`**, **`Cho đến khi mở lại`**) kèm nút **`🔔 Bật lại thông báo`** tại cả **Menu chuột phải** cột danh sách hội thoại lẫn **Menu `⋮` góc trên bên phải** khung chat.
+  - **Đồng bộ 2 chiều với Zalo điện thoại (`zca-js` `setMute` / `getMute`)**: Khi nhân viên tắt/bật thông báo trên Banana Chat, lệnh được đẩy trực tiếp sang Zalo thật; ngược lại khi tài khoản Zalo kết nối hoặc đồng bộ định kỳ, hệ thống tự động kéo danh sách nhóm/hội thoại đã tắt tiếng sẵn trên điện thoại về CRM.
+  - **Chặn triệt để mọi kênh làm phiền nhưng vẫn giữ tin nhắn realtime**: Tự động tắt hoàn toàn tiếng chuông trình duyệt, Popup thông báo máy tính (`Banana-Chat.exe` / `.dmg`) và thông báo đẩy màn hình khóa (**Web Push**); đồng thời đổi huy hiệu chưa đọc của nhóm tắt tiếng sang màu xám trung tính và **loại trừ khỏi con số đỏ `99+` trên thanh Topbar** để nhân viên tập trung tuyệt đối vào khách hàng thật.
+- **Đồng bộ & lọc Nhóm Zalo theo Tag Phân loại điện thoại khi Gửi hàng loạt (`broadcast-service.ts`, `BroadcastView.vue`, `chat-routes.ts`)**:
+  - Nối dữ liệu nhãn Phân loại Zalo đồng bộ từ điện thoại (`zalo_labels.conversations[]`) trực tiếp vào danh sách **Nhóm Zalo** trên cả cột hội thoại lẫn hộp chọn Nhóm của màn **Gửi hàng loạt**, kèm thanh chip **`📱 Tag Zalo ĐT`** cho phép lọc và tích chọn toàn bộ nhóm thuộc cùng 1 tệp (VD: *Nhóm Sỉ*, *Đại lý*, *CTV*) chỉ bằng 1 cú nhấp chuột.
+
+---
+
 ## [1.2.4] - 2026-12-02
 
 ### Improved — Tích Hợp Chính Thức Khung `AI Chăm Sóc` & `Kho CRM` Bản Gọn + Đưa Nút `🤖 AI Trực` Lên Thanh Top Navbar
