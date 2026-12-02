@@ -1,7 +1,7 @@
 {
-    "publishedAt":  "2026-12-02T17:00:13.851Z",
+    "publishedAt":  "2026-12-02T17:35:04.848Z",
     "releaseUrl":  "https://github.com/duongbirken2510/birken-releases/releases/tag/banana-chat-latest",
-    "releaseNotes":  "Banana Chat v1.3.3 — Đồng bộ các số WhatsApp vào Bảng Điều Khiển AI Trực Đa Kênh, bổ sung chọn số WhatsApp trong API \u0026 Webhook (send-by-phone), tách cứng thư mục Cookie riêng theo từng UID Facebook Cá nhân và thêm nút Cập nhật tự động App Máy Tính 1-Click",
-    "version":  "1.3.3",
-    "latest":  "1.3.3"
+    "releaseNotes":  "Banana Chat v1.3.4 — Khắc phục triệt để lỗi Duplicated (trùng clientId mili-giây trong zca-js) khi gửi chiến dịch nhiều ảnh / video Zalo \u0026 sửa hiển thị lịch sử tin nhắn trong khung chat WhatsApp",
+    "version":  "1.3.4",
+    "latest":  "1.3.4"
 }
