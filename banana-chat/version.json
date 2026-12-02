@@ -1,7 +1,7 @@
 {
-    "publishedAt":  "2026-12-02T15:22:17.879Z",
+    "publishedAt":  "2026-12-02T15:58:09.891Z",
     "releaseUrl":  "https://github.com/duongbirken2510/birken-releases/releases/tag/banana-chat-latest",
-    "releaseNotes":  "Banana Chat v1.3.1 — Sửa hiển thị avatar khách Facebook, thanh 3 kênh 2 hàng trên Mobile (Zalo - WhatsApp - Facebook) \u0026 Đồng bộ tin nhắn cũ WhatsApp",
+    "releaseNotes":  "Banana Chat v1.3.2 — Tinh gọn menu PC (gộp Khách hàng ▾, đưa Marketing sau Facebook), đồng bộ giao diện Mobile 3 kênh, nút xoay vòng đồng bộ \u0026 AI Agent trên WhatsApp, và đa hồ sơ Facebook cá nhân độc lập",
     "version":  "1.3.2",
-    "latest":  "1.3.1"
+    "latest":  "1.3.2"
 }
