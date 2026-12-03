@@ -1,7 +1,7 @@
 {
     "publishedAt":  "2026-12-03T02:46:38.081Z",
     "releaseUrl":  "https://github.com/duongbirken2510/birken-releases/releases/tag/banana-chat-latest",
-    "releaseNotes":  "Banana Chat v1.3.5 — Dịch trực tiếp 2 chiều ngay trong khung chat (WhatsApp \u0026 Facebook), thống nhất thanh tiện ích soạn thảo \u0026 click link chuẩn Zalo, xem trực tiếp file video MP4 trên Zalo \u0026 sửa triệt để lỗi tự mở Chrome khi xem định vị trên MacBook",
-    "version":  "1.3.5",
+    "releaseNotes":  "Tinh gon dau cot danh sach 3 kenh Zalo/WhatsApp/Facebook + Chien dich ben vung tu chay tiep sau restart \u0026 bang danh sach khach hang realtime.",
+    "version":  "1.3.8",
     "latest":  "1.3.5"
 }
