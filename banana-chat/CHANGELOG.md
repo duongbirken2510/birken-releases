@@ -4,6 +4,38 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.8] - 2026-12-03
+
+### Added & Fixed — Chiến Dịch Bền Vững Tự Chạy Tiếp Sau Restart & Bảng Danh Sách Khách Hàng Realtime
+- **Lưu trạng thái từng khách hàng xuống PostgreSQL (`broadcast_recipients`, migration `20261203152000_broadcast_recipients_realtime`)**:
+  - Chụp cố định toàn bộ danh sách mục tiêu (thứ tự `#1..#N`, SĐT, nick gửi) ngay lúc khởi chạy và cập nhật trạng thái (`pending` → `sending` → `sent` | `failed`) ngay sau từng khách, loại bỏ hoàn toàn nguy cơ gửi trùng hoặc mất tiến độ do chỉ lưu mỗi 20 tin trước đây.
+- **Tự động chạy tiếp khi máy chủ khởi động lại & gỡ kẹt zombie (`broadcast-service.ts`, `broadcast-routes.ts`, `app.ts`)**:
+  - Khi máy chủ restart giữa chừng lúc chiến dịch đang `running`, hệ thống tự chờ tài khoản Zalo kết nối lại rồi nối tiếp đúng các khách còn `pending` (kèm đối chiếu lịch sử tin nhắn đã gửi để không gửi trùng cả các chiến dịch cũ tạo trước bản `v1.3.8`).
+  - Xử lý graceful shutdown (`SIGTERM`/`SIGINT`) giữ nguyên trạng thái `running` sạch sẽ và bổ sung fallback DB cho nút `Tạm dừng` / `Dừng lại` để không bao giờ kẹt trạng thái zombie.
+- **Giao diện danh sách khách hàng realtime trong Chi tiết chiến dịch (`BroadcastDetailView.vue`)**:
+  - Hiển thị **thanh trạng thái nhịp gửi trực tiếp** kèm đếm ngược từng giây (đang gửi tới ai, đang giãn nhịp an toàn hay đang nghỉ 75s chống chặn tin nhắn Zalo sau mỗi 12 khách).
+  - Bảng danh sách khách hàng cập nhật trực tiếp qua Socket.IO delta (`broadcast:recipient-update`, tự duy trì token qua `createAppSocket`), có 5 chip lọc trạng thái (`Tất cả / Đang gửi / Thành công / Đang chờ / Gửi lỗi`), tìm kiếm nhanh, phân trang 50 dòng/trang, công tắc **Theo dõi đang gửi**, nút **Gửi lại** từng khách lỗi và **Gửi lại tất cả lỗi**.
+
+---
+
+## [1.3.7] - 2026-12-03
+
+### Improved — Tinh gọn đầu cột hội thoại & 4 chip lọc 1 dòng đồng bộ cả 3 kênh (Zalo, WhatsApp, Facebook)
+- **Bỏ hàng nhãn `PHẠM VI XEM` dư thừa** trên cả 3 kênh, nén thanh chọn phạm vi xuống **1 dòng `36px`** gọn gàng (`Tất cả · ● N online ▾`, tự ẩn `0 offline` và chỉ hiện chấm đỏ `● N lỗi` khi có tài khoản mất kết nối).
+- **Chuyển nút `🔒 Riêng tư` trên Zalo vào bên trong cửa sổ Quản lý thư mục / phạm vi (`FolderManagePopup.vue`)**; thanh chọn phạm vi chỉ hiển thị ký hiệu mở khóa nhỏ `🔓` khi đang bật chế độ riêng tư.
+- **Đưa nút thao tác nhanh (`36×36px`) lên hàng 1 cùng thanh chọn phạm vi** (`💬+` trên Zalo, `🔄` & `💬+` trên WhatsApp, `📞` & `🔄` trên Facebook), giải phóng **hàng 2 Tìm kiếm rộng `100%`**.
+- **Nén 4 thẻ lọc nhanh thành 1 hàng chip ngang `28px`** (`Chưa đọc`, `Chưa rep`, `Đình trệ`, `Sẵn sàng` / `Còn 24h`) đồng nhất trên cả Zalo, WhatsApp và Facebook, mở rộng không gian hiển thị danh sách hội thoại.
+
+---
+
+## [1.3.6] - 2026-12-03
+
+### Fixed - Sửa lỗi dịch báo "Máy chủ lỗi" do cổng dịch miễn phí Google bị chặn 429
+- Bộ dịch dự phòng không cần API key nay chạy nhiều tầng: Google GTX (2 client, tự nghỉ 2 phút khi bị 429) → MyMemory (tự chia đoạn dài), thay vì chỉ 1 cổng.
+- Khi mọi cổng miễn phí quá tải, trả thông báo rõ ràng hướng dẫn nhập API key tại Cài đặt → API & Webhook → Cấu hình AI (mã 422 thay vì 500).
+
+---
+
 ## [1.3.5] - 2026-12-03
 
 ### Added & Fixed — Dịch Trực Tiếp 2 Chiều Trên Hội Thoại, Thống Nhất Thanh Tiện Ích & Click Link 3 Kênh, Xem Trực Tiếp File Video MP4 Trên Zalo & Khắc Phục Lỗi Tự Mở Chrome Khi Xem Định Vị Trên MacBook
