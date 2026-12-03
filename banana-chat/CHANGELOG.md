@@ -4,6 +4,22 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.5] - 2026-12-03
+
+### Added & Fixed — Dịch Trực Tiếp 2 Chiều Trên Hội Thoại, Thống Nhất Thanh Tiện Ích & Click Link 3 Kênh, Xem Trực Tiếp File Video MP4 Trên Zalo & Khắc Phục Lỗi Tự Mở Chrome Khi Xem Định Vị Trên MacBook
+- **Dịch trực tiếp 2 chiều ngay trong khung chat cho WhatsApp & Facebook (`ai-translate-service.ts`, `ai-routes.ts`, `whatsapp-listener-factory.ts`, `UnifiedChannelComposer.vue`, `20261203091500_conversation_live_translation`)**:
+  - **Chiều nhận tin (Ngoại ngữ → Tiếng Việt)**: Công tắc **`🌐 Tự dịch`** ngay trên đầu cuộc trò chuyện tự động dịch mọi tin nhắn ngoại ngữ của khách sang Tiếng Việt ngay dưới bong bóng chat và lưu cố định vào Database (`Message.metadata.translations`, chỉ dịch 1 lần duy nhất, mở lại hiện tức thì `0ms`), kèm nút **`🌐 Dịch`** 1 chạm trên từng tin nhắn lẻ.
+  - **Chiều soạn tin (Tiếng Việt → Ngôn ngữ khách, phím tắt `Alt + T`)**: Cụm nút **`🌐 Dịch`** + chọn ngôn ngữ đích (`Auto theo khách / EN / ZH / LO / KM / TH / ES / FR / JA / KO / RU / DE / AR`) dịch câu tiếng Việt đang gõ sang văn phong thương mại quốc tế kèm dòng nghĩa kiểm chứng và nút **`↺ Hoàn tác Tiếng Việt`**.
+- **Thống nhất thanh công cụ soạn thảo, Click Link & Lightbox ảnh/video chuẩn Zalo cho WhatsApp & Facebook (`UnifiedChannelComposer.vue`, `ChannelMediaLightbox.vue`, `channel-msg-format.ts`, `media-routes.ts`, `Avatar.vue`)**:
+  - Đồng bộ Avatar tài khoản đang gửi góc trái ô nhập (kèm huy hiệu `Z` / `W` / `F`), Emoji, Gửi ảnh + **`Ctrl+V` dán ảnh chụp màn hình từ Clipboard**, Gửi tệp, **Chèn trực tiếp từ Kho Media CRM** sang WhatsApp/Facebook, Định dạng chữ WhatsApp (`*Đậm*`, `_Nghiêng_`, `~Gạch~`), Tạo nhắc hẹn khách hàng và Mẫu tin nhắn nhanh (`/`).
+  - Bật nhận diện click mở link URL (`https://...`), lăn chuột phóng to ảnh trong Lightbox và phát Video Popup trực tiếp trên cả WhatsApp & Facebook.
+- **Nâng cấp xem trực tiếp Video & tệp `.mp4 / .mov / .webm` trên Zalo (`message-bubble.vue`)**:
+  - Bổ sung nút **`▶ Xem`** mở thẳng Popup phát video cho các file `.mp4 / .mov / .webm` gửi dưới dạng đính kèm tệp và loại trừ hoàn toàn việc nhận nhầm link video Zalo CDN là ảnh tĩnh.
+- **Khắc phục triệt để lỗi tự động nhảy ra cửa sổ Chrome khi mở hội thoại có tin nhắn Định vị trên MacBook (`special-message-renderer.vue`, `desktop/src-tauri/src/main.rs`)**:
+  - Chuyển sang hiển thị bản đồ lưới Tile `<img>` định tâm chính xác theo tọa độ kèm ghim đỏ trên ứng dụng Desktop (không dùng `<iframe>` gây kích hoạt sự kiện redirect `maps/embed` của `WKWebView` macOS), đồng thời bổ sung danh sách trắng subframe embed trong nhân Rust Tauri (`v1.3.5`).
+
+---
+
 ## [1.3.4] - 2026-12-03
 
 ### Fixed — Khắc Phục Triệt Để Lỗi `"Duplicated"` Khi Gửi Chiến Dịch Nhiều Ảnh / Video Zalo & Sửa Hiển Thị Lịch Sử Tin Nhắn Trong Khung Chat WhatsApp
