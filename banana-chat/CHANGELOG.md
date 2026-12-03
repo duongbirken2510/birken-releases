@@ -4,6 +4,13 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.9] - 2026-12-03
+
+### Fixed — Giữ nguyên lựa chọn `groupIds = []` khi khôi phục chiến dịch cũ
+- Sửa điều kiện backfill danh sách người nhận (`broadcast-service.ts`) giữ nguyên mảng rỗng `[]` khi chiến dịch cũ lưu `targetMode = 'both'` nhưng không chọn nhóm Zalo nào, tránh tự động gom thêm danh sách nhóm ngoài ý muốn.
+
+---
+
 ## [1.3.8] - 2026-12-03
 
 ### Added & Fixed — Chiến Dịch Bền Vững Tự Chạy Tiếp Sau Restart & Bảng Danh Sách Khách Hàng Realtime
