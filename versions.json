@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-04T10:11:15.633Z",
+  "updatedAt": "2026-12-04T10:13:59.945Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -301,6 +301,34 @@
       "requiresFullInstaller": true,
       "releaseNotes": "Phiên bản v1.0.3 (Windows .EXE & Android .APK độc lập): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser, chống gộp Bảng Vàng 100%).",
       "updatedAt": "2026-12-04T10:10:04.700Z"
+    },
+    "pho-co-ba-3d": {
+      "appCode": "pho-co-ba-3d",
+      "appName": "Quán Phở Đêm Cô Ba 3D",
+      "tier": "FREE_0D",
+      "latestVersion": "2.0.1",
+      "releaseDate": "2026-12-04",
+      "tag": "phocoba-v2.0.1",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/phocoba-v2.0.1/Pho-Co-Ba-3D-Setup-v2.0.1.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/phocoba-v2.0.1/Pho-Co-Ba-3D-Setup-v2.0.1.exe",
+      "patchUrl": "",
+      "requiresFullInstaller": true,
+      "releaseNotes": "Phiên bản v2.0.1 (Miễn phí 0đ · Windows 1-Click .EXE): Khắc phục triệt để lỗi mất tên & ảnh đại diện người xem trên TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser) trên cả kết nối trực tiếp lẫn TikFinity Bridge.",
+      "updatedAt": "2026-12-04T10:13:59.945Z"
+    },
+    "live-pho": {
+      "appCode": "live-pho",
+      "appName": "Quán Phở Đêm Cô Ba 3D",
+      "tier": "FREE_0D",
+      "latestVersion": "2.0.1",
+      "releaseDate": "2026-12-04",
+      "tag": "phocoba-v2.0.1",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/phocoba-v2.0.1/Pho-Co-Ba-3D-Setup-v2.0.1.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/phocoba-v2.0.1/Pho-Co-Ba-3D-Setup-v2.0.1.exe",
+      "patchUrl": "",
+      "requiresFullInstaller": true,
+      "releaseNotes": "Phiên bản v2.0.1 (Miễn phí 0đ · Windows 1-Click .EXE): Khắc phục triệt để lỗi mất tên & ảnh đại diện người xem trên TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser) trên cả kết nối trực tiếp lẫn TikFinity Bridge.",
+      "updatedAt": "2026-12-04T10:13:59.945Z"
     }
   },
   "ai-livestream": {
@@ -587,5 +615,33 @@
     "requiresFullInstaller": true,
     "releaseNotes": "Phiên bản v1.0.3 (Windows .EXE & Android .APK độc lập): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser, chống gộp Bảng Vàng 100%).",
     "updatedAt": "2026-12-04T10:10:04.700Z"
+  },
+  "pho-co-ba-3d": {
+    "appCode": "pho-co-ba-3d",
+    "appName": "Quán Phở Đêm Cô Ba 3D",
+    "tier": "FREE_0D",
+    "latestVersion": "2.0.1",
+    "releaseDate": "2026-12-04",
+    "tag": "phocoba-v2.0.1",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/phocoba-v2.0.1/Pho-Co-Ba-3D-Setup-v2.0.1.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/phocoba-v2.0.1/Pho-Co-Ba-3D-Setup-v2.0.1.exe",
+    "patchUrl": "",
+    "requiresFullInstaller": true,
+    "releaseNotes": "Phiên bản v2.0.1 (Miễn phí 0đ · Windows 1-Click .EXE): Khắc phục triệt để lỗi mất tên & ảnh đại diện người xem trên TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser) trên cả kết nối trực tiếp lẫn TikFinity Bridge.",
+    "updatedAt": "2026-12-04T10:13:59.945Z"
+  },
+  "live-pho": {
+    "appCode": "live-pho",
+    "appName": "Quán Phở Đêm Cô Ba 3D",
+    "tier": "FREE_0D",
+    "latestVersion": "2.0.1",
+    "releaseDate": "2026-12-04",
+    "tag": "phocoba-v2.0.1",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/phocoba-v2.0.1/Pho-Co-Ba-3D-Setup-v2.0.1.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/phocoba-v2.0.1/Pho-Co-Ba-3D-Setup-v2.0.1.exe",
+    "patchUrl": "",
+    "requiresFullInstaller": true,
+    "releaseNotes": "Phiên bản v2.0.1 (Miễn phí 0đ · Windows 1-Click .EXE): Khắc phục triệt để lỗi mất tên & ảnh đại diện người xem trên TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser) trên cả kết nối trực tiếp lẫn TikFinity Bridge.",
+    "updatedAt": "2026-12-04T10:13:59.945Z"
   }
 }
