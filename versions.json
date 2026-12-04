@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-04T07:45:21.987Z",
+  "updatedAt": "2026-12-04T08:47:21.820Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -245,19 +245,19 @@
       "appCode": "vua-tu-vung",
       "appName": "Vua Từ Vựng Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.0",
+      "latestVersion": "1.0.1",
       "releaseDate": "2026-12-04",
-      "tag": "vuatuvung-v1.0.0",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.0/Vua-Tu-Vung-Setup-v1.0.0.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.0/Vua-Tu-Vung-Setup-v1.0.0.exe",
-      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.0/Vua-Tu-Vung-v1.0.0-macOS.zip",
-      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.0/Vua-Tu-Vung-Android-v1.0.0.apk",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.0/vuatuvung-patch-v1.0.0.zip",
-      "patchSha256": "191520159df4c2093d00c90398c636a0f3deff7b6600692c2b5d83c165fc6760",
-      "patchSizeBytes": 56486591,
+      "tag": "vuatuvung-v1.0.1",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.1/Vua-Tu-Vung-Setup-v1.0.1.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.1/Vua-Tu-Vung-Setup-v1.0.1.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.1/Vua-Tu-Vung-v1.0.1-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.1/Vua-Tu-Vung-Android-v1.0.1.apk",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.1/vuatuvung-patch-v1.0.1.zip",
+      "patchSha256": "5508d19d63a8888de12f8b0ef42d651983a1583a487b62b66f90484ca61762eb",
+      "patchSizeBytes": 67282103,
       "requiresFullInstaller": false,
-      "releaseNotes": "Phiên bản thương mại v1.0.0 (Windows .EXE + macOS .ZIP quyền Unix 0755 + Android .APK độc lập): Kho 1.289 từ vựng song ngữ Việt ⇄ Anh (CEFR A1–C1), Sân khấu 9:16 Sapphire 3D & Hoàng Gia Ban Đêm, phát âm bản xứ 0ms, hơn 90 lời dẫn AI MC đa dạng & cập nhật nóng 1-Click OTA.",
-      "updatedAt": "2026-12-04T07:45:21.987Z"
+      "releaseNotes": "Phiên bản v1.0.1: Sửa triệt để định danh & ảnh đại diện khán giả chuẩn Protobuf v3 (tách đủ từng người chơi trên TOP CAO THỦ & VỪA ĐOÁN ĐÚNG), ô phím Xanh Sapphire 3D đánh số thứ tự chống cháy sáng, phóng đại chữ 66px cho màn hình điện thoại nhỏ, bổ sung nút Bật Bảng Vinh Danh Top 3 và chào khách mới nhanh 2.2s.",
+      "updatedAt": "2026-12-04T08:47:21.820Z"
     }
   },
   "ai-livestream": {
