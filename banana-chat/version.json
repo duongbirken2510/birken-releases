@@ -1,12 +1,12 @@
 {
     "name":  "Banana Chat",
-    "serverVersion":  "1.3.13",
-    "version":  "1.3.13",
+    "serverVersion":  "1.3.14",
+    "version":  "1.3.14",
     "desktopVersion":  "1.3.6",
-    "latest":  "1.3.13",
-    "publishedAt":  "2026-12-04T05:46:45.014Z",
+    "latest":  "1.3.14",
+    "publishedAt":  "2026-12-04T07:22:27.348Z",
     "releaseUrl":  "https://github.com/duongbirken2510/birken-releases/releases/tag/banana-chat-latest",
     "desktopDownloadUrl":  "https://github.com/duongbirken2510/birken-releases/releases/download/banana-chat-latest/Banana-Chat.exe",
     "macosDownloadUrl":  "https://github.com/duongbirken2510/birken-releases/releases/download/banana-chat-latest/Banana-Chat.dmg",
-    "releaseNotes":  "Sua cap nhat 1-Click \u0026 Popup tu tat tren Desktop (v1.3.6), tach phien ban Server/Desktop, toi gian o soan tin 1 hang \u0026 header WhatsApp/Facebook tren dien thoai (v1.3.13)."
+    "releaseNotes":  "Thay hang chip tag bi khuat bang nut loc Nhan xo danh sach doc co o tim nhanh tren Zalo, WhatsApp va Facebook (v1.3.14)."
 }
