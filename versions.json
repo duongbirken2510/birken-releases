@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-04T10:20:35.335Z",
+  "updatedAt": "2026-12-04T10:20:51.630Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -81,15 +81,17 @@
     },
     "live-ban-do": {
       "appCode": "live-ban-do",
-      "appName": "Việt Nam Đất Nước Ta Ơi",
-      "tier": "FREE",
-      "latestVersion": "1.0.0",
-      "releaseDate": "2026-11-23",
-      "tag": "bando-v1.0.0",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/bando-v1.0.0/Viet-Nam-Dat-Nuoc-Ta-Oi-Setup-v1.0.exe",
+      "appName": "Thắp Sáng Bản Đồ Việt Nam",
+      "tier": "FREE_0D",
+      "latestVersion": "1.0.1",
+      "releaseDate": "2026-12-04",
+      "tag": "bando-v1.0.1",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/bando-v1.0.1/Viet-Nam-Dat-Nuoc-Ta-Oi-Setup-v1.0.1.exe",
       "patchUrl": "",
       "requiresFullInstaller": true,
-      "releaseNotes": "Phiên bản v1.0.0: Bộ cài đặt Windows 1-Click (.EXE · Port 4012)."
+      "releaseNotes": "Phiên bản v1.0.1 (Miễn phí 0đ · Port 4012 · Windows .EXE): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy, count/total Like & RoomUser).",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/bando-v1.0.1/Viet-Nam-Dat-Nuoc-Ta-Oi-Setup-v1.0.1.exe",
+      "updatedAt": "2026-12-04T10:20:51.630Z"
     },
     "live-worldmap-3d": {
       "appCode": "live-worldmap-3d",
@@ -433,15 +435,17 @@
   },
   "live-ban-do": {
     "appCode": "live-ban-do",
-    "appName": "Việt Nam Đất Nước Ta Ơi",
-    "tier": "FREE",
-    "latestVersion": "1.0.0",
-    "releaseDate": "2026-11-23",
-    "tag": "bando-v1.0.0",
-    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/bando-v1.0.0/Viet-Nam-Dat-Nuoc-Ta-Oi-Setup-v1.0.exe",
+    "appName": "Thắp Sáng Bản Đồ Việt Nam",
+    "tier": "FREE_0D",
+    "latestVersion": "1.0.1",
+    "releaseDate": "2026-12-04",
+    "tag": "bando-v1.0.1",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/bando-v1.0.1/Viet-Nam-Dat-Nuoc-Ta-Oi-Setup-v1.0.1.exe",
     "patchUrl": "",
     "requiresFullInstaller": true,
-    "releaseNotes": "Phiên bản v1.0.0: Bộ cài đặt Windows 1-Click (.EXE · Port 4012)."
+    "releaseNotes": "Phiên bản v1.0.1 (Miễn phí 0đ · Port 4012 · Windows .EXE): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy, count/total Like & RoomUser).",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/bando-v1.0.1/Viet-Nam-Dat-Nuoc-Ta-Oi-Setup-v1.0.1.exe",
+    "updatedAt": "2026-12-04T10:20:51.630Z"
   },
   "live-worldmap-3d": {
     "appCode": "live-worldmap-3d",
