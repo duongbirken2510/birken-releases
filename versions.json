@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-04T11:40:01.197Z",
+  "updatedAt": "2026-12-04T11:41:13.103Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -25,15 +25,16 @@
       "appCode": "live-chu-viet",
       "appName": "Kỳ Tài Chữ Việt Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.4",
+      "latestVersion": "1.0.5",
       "releaseDate": "2026-12-04",
-      "tag": "chuviet-v1.0.4",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.4/Ky-Tai-Chu-Viet-Setup-v1.0.4.exe",
-      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.4/Ky-Tai-Chu-Viet-Android-v1.0.4.apk",
+      "tag": "chuviet-v1.0.5",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.5/Ky-Tai-Chu-Viet-Setup-v1.0.5.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.5/Ky-Tai-Chu-Viet-v1.0.5-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.5/Ky-Tai-Chu-Viet-Android-v1.0.5.apk",
       "patchUrl": "",
       "requiresFullInstaller": true,
-      "releaseNotes": "Phiên bản v1.0.4: Gia cố an toàn chính sách TikTok LIVE (Cảnh báo khi bấm nút Giả lập, khiên lọc Nickname OCR chống cổng game bài & SĐT, nhãn minh bạch MC AI, giãn nhịp thoại 40s & Cẩm nang lên sóng bền kênh).",
-      "updatedAt": "2026-12-04T11:22:48.101Z"
+      "releaseNotes": "Phiên bản v1.0.5: Phát hành đồng bộ trọn bộ 3 nền tảng Windows (.EXE 1-Click), macOS Apple Silicon M1–M4 & Intel (.ZIP cấp sẵn quyền 0755) và Android (.APK độc lập) kèm bộ giải mã Protobuf v3 & chuẩn an toàn kênh TikTok LIVE.",
+      "updatedAt": "2026-12-04T11:41:13.103Z"
     },
     "live-dua-xe": {
       "appCode": "live-dua-xe",
@@ -397,15 +398,16 @@
     "appCode": "live-chu-viet",
     "appName": "Kỳ Tài Chữ Việt Pro",
     "tier": "PRO_99K",
-    "latestVersion": "1.0.4",
+    "latestVersion": "1.0.5",
     "releaseDate": "2026-12-04",
-    "tag": "chuviet-v1.0.4",
-    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.4/Ky-Tai-Chu-Viet-Setup-v1.0.4.exe",
-    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.4/Ky-Tai-Chu-Viet-Android-v1.0.4.apk",
+    "tag": "chuviet-v1.0.5",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.5/Ky-Tai-Chu-Viet-Setup-v1.0.5.exe",
+    "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.5/Ky-Tai-Chu-Viet-v1.0.5-macOS.zip",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.5/Ky-Tai-Chu-Viet-Android-v1.0.5.apk",
     "patchUrl": "",
     "requiresFullInstaller": true,
-    "releaseNotes": "Phiên bản v1.0.4: Gia cố an toàn chính sách TikTok LIVE (Cảnh báo khi bấm nút Giả lập, khiên lọc Nickname OCR chống cổng game bài & SĐT, nhãn minh bạch MC AI, giãn nhịp thoại 40s & Cẩm nang lên sóng bền kênh).",
-    "updatedAt": "2026-12-04T11:22:48.101Z"
+    "releaseNotes": "Phiên bản v1.0.5: Phát hành đồng bộ trọn bộ 3 nền tảng Windows (.EXE 1-Click), macOS Apple Silicon M1–M4 & Intel (.ZIP cấp sẵn quyền 0755) và Android (.APK độc lập) kèm bộ giải mã Protobuf v3 & chuẩn an toàn kênh TikTok LIVE.",
+    "updatedAt": "2026-12-04T11:41:13.103Z"
   },
   "live-dua-xe": {
     "appCode": "live-dua-xe",
