@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-04T09:01:31.055Z",
+  "updatedAt": "2026-12-04T09:32:05.675Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -24,15 +24,15 @@
       "appCode": "live-chu-viet",
       "appName": "Kỳ Tài Chữ Việt Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.2",
-      "releaseDate": "2026-12-01",
-      "tag": "chuviet-v1.0.2",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.2/Ky-Tai-Chu-Viet-Setup-v1.0.2.exe",
-      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.2/Ky-Tai-Chu-Viet-Android-v1.0.2.apk",
+      "latestVersion": "1.0.3",
+      "releaseDate": "2026-12-04",
+      "tag": "chuviet-v1.0.3",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Setup-v1.0.3.exe",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Android-v1.0.3.apk",
       "patchUrl": "",
       "requiresFullInstaller": true,
-      "releaseNotes": "Phiên bản v1.0.2 (Windows & Android độc lập): Bổ sung bản cài đặt Android (.APK) phát trực tiếp trên 1 điện thoại (60 phút trải nghiệm TRIAL1H chống chỉnh giờ, cổng an toàn QR 2 bước), Icon 3D Ấn Ngọc & Ô Chữ Vàng và Port Guard.",
-      "updatedAt": "2026-12-01T04:54:06.508Z"
+      "releaseNotes": "Phiên bản v1.0.3: Nâng cấp bộ giải mã TikTok LIVE Protobuf v3 tự thích ứng (tên, avatar proxy, mắt xem, tim, quà combo) và chống gộp người chơi 2 lớp cho cả Windows .EXE & Android .APK.",
+      "updatedAt": "2026-12-04T09:32:05.675Z"
     },
     "live-dua-xe": {
       "appCode": "live-dua-xe",
@@ -301,15 +301,15 @@
     "appCode": "live-chu-viet",
     "appName": "Kỳ Tài Chữ Việt Pro",
     "tier": "PRO_99K",
-    "latestVersion": "1.0.2",
-    "releaseDate": "2026-12-01",
-    "tag": "chuviet-v1.0.2",
-    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.2/Ky-Tai-Chu-Viet-Setup-v1.0.2.exe",
-    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.2/Ky-Tai-Chu-Viet-Android-v1.0.2.apk",
+    "latestVersion": "1.0.3",
+    "releaseDate": "2026-12-04",
+    "tag": "chuviet-v1.0.3",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Setup-v1.0.3.exe",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Android-v1.0.3.apk",
     "patchUrl": "",
     "requiresFullInstaller": true,
-    "releaseNotes": "Phiên bản v1.0.2 (Windows & Android độc lập): Bổ sung bản cài đặt Android (.APK) phát trực tiếp trên 1 điện thoại (60 phút trải nghiệm TRIAL1H chống chỉnh giờ, cổng an toàn QR 2 bước), Icon 3D Ấn Ngọc & Ô Chữ Vàng và Port Guard.",
-    "updatedAt": "2026-12-01T04:54:06.508Z"
+    "releaseNotes": "Phiên bản v1.0.3: Nâng cấp bộ giải mã TikTok LIVE Protobuf v3 tự thích ứng (tên, avatar proxy, mắt xem, tim, quà combo) và chống gộp người chơi 2 lớp cho cả Windows .EXE & Android .APK.",
+    "updatedAt": "2026-12-04T09:32:05.675Z"
   },
   "live-dua-xe": {
     "appCode": "live-dua-xe",
