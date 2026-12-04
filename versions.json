@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-04T10:09:48.948Z",
+  "updatedAt": "2026-12-04T10:10:04.700Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -28,11 +28,13 @@
       "releaseDate": "2026-12-04",
       "tag": "chuviet-v1.0.3",
       "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Setup-v1.0.3.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Setup-v1.0.3.exe",
       "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Android-v1.0.3.apk",
+      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Android-v1.0.3.apk",
       "patchUrl": "",
       "requiresFullInstaller": true,
-      "releaseNotes": "Phiên bản v1.0.3: Nâng cấp bộ giải mã TikTok LIVE Protobuf v3 tự thích ứng (tên, avatar proxy, mắt xem, tim, quà combo) và chống gộp người chơi 2 lớp cho cả Windows .EXE & Android .APK.",
-      "updatedAt": "2026-12-04T09:32:05.675Z"
+      "releaseNotes": "Phiên bản v1.0.3 (Windows .EXE & Android .APK độc lập): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser, chống gộp Bảng Vàng 100%).",
+      "updatedAt": "2026-12-04T10:10:04.700Z"
     },
     "live-dua-xe": {
       "appCode": "live-dua-xe",
@@ -282,6 +284,22 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.0.1 (Port 4032 · Windows .EXE + macOS .ZIP 0755 + Android .APK độc lập): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser, chống gộp hành khách) cho khoang tàu 52 ghế & Sổ Hộ Chiếu 24 Điểm Đến.",
       "updatedAt": "2026-12-04T10:03:27.040Z"
+    },
+    "ky-tai-chu-viet": {
+      "appCode": "ky-tai-chu-viet",
+      "appName": "Kỳ Tài Chữ Việt Pro",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.3",
+      "releaseDate": "2026-12-04",
+      "tag": "chuviet-v1.0.3",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Setup-v1.0.3.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Setup-v1.0.3.exe",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Android-v1.0.3.apk",
+      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Android-v1.0.3.apk",
+      "patchUrl": "",
+      "requiresFullInstaller": true,
+      "releaseNotes": "Phiên bản v1.0.3 (Windows .EXE & Android .APK độc lập): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser, chống gộp Bảng Vàng 100%).",
+      "updatedAt": "2026-12-04T10:10:04.700Z"
     }
   },
   "ai-livestream": {
@@ -309,11 +327,13 @@
     "releaseDate": "2026-12-04",
     "tag": "chuviet-v1.0.3",
     "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Setup-v1.0.3.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Setup-v1.0.3.exe",
     "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Android-v1.0.3.apk",
+    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Android-v1.0.3.apk",
     "patchUrl": "",
     "requiresFullInstaller": true,
-    "releaseNotes": "Phiên bản v1.0.3: Nâng cấp bộ giải mã TikTok LIVE Protobuf v3 tự thích ứng (tên, avatar proxy, mắt xem, tim, quà combo) và chống gộp người chơi 2 lớp cho cả Windows .EXE & Android .APK.",
-    "updatedAt": "2026-12-04T09:32:05.675Z"
+    "releaseNotes": "Phiên bản v1.0.3 (Windows .EXE & Android .APK độc lập): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser, chống gộp Bảng Vàng 100%).",
+    "updatedAt": "2026-12-04T10:10:04.700Z"
   },
   "live-dua-xe": {
     "appCode": "live-dua-xe",
@@ -549,5 +569,21 @@
     "updatedAt": "2026-12-04T10:09:48.948Z",
     "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/Vua-Tu-Vung-v1.0.2-macOS.zip",
     "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/Vua-Tu-Vung-Android-v1.0.2.apk"
+  },
+  "ky-tai-chu-viet": {
+    "appCode": "ky-tai-chu-viet",
+    "appName": "Kỳ Tài Chữ Việt Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.3",
+    "releaseDate": "2026-12-04",
+    "tag": "chuviet-v1.0.3",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Setup-v1.0.3.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Setup-v1.0.3.exe",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Android-v1.0.3.apk",
+    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Android-v1.0.3.apk",
+    "patchUrl": "",
+    "requiresFullInstaller": true,
+    "releaseNotes": "Phiên bản v1.0.3 (Windows .EXE & Android .APK độc lập): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser, chống gộp Bảng Vàng 100%).",
+    "updatedAt": "2026-12-04T10:10:04.700Z"
   }
 }
