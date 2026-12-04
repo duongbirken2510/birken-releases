@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-04T11:41:13.103Z",
+  "updatedAt": "2026-12-04T11:44:03.597Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -307,17 +307,16 @@
       "appCode": "ky-tai-chu-viet",
       "appName": "Kỳ Tài Chữ Việt Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.3",
+      "latestVersion": "1.0.5",
       "releaseDate": "2026-12-04",
-      "tag": "chuviet-v1.0.3",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Setup-v1.0.3.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Setup-v1.0.3.exe",
-      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Android-v1.0.3.apk",
-      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Android-v1.0.3.apk",
+      "tag": "chuviet-v1.0.5",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.5/Ky-Tai-Chu-Viet-Setup-v1.0.5.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.5/Ky-Tai-Chu-Viet-v1.0.5-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.5/Ky-Tai-Chu-Viet-Android-v1.0.5.apk",
       "patchUrl": "",
       "requiresFullInstaller": true,
-      "releaseNotes": "Phiên bản v1.0.3 (Windows .EXE & Android .APK độc lập): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser, chống gộp Bảng Vàng 100%).",
-      "updatedAt": "2026-12-04T10:10:04.700Z"
+      "releaseNotes": "Phiên bản v1.0.5: Phát hành đồng bộ trọn bộ 3 nền tảng Windows (.EXE 1-Click), macOS Apple Silicon M1–M4 & Intel (.ZIP cấp sẵn quyền 0755) và Android (.APK độc lập) kèm bộ giải mã Protobuf v3 & chuẩn an toàn kênh TikTok LIVE.",
+      "updatedAt": "2026-12-04T11:41:13.103Z"
     },
     "pho-co-ba-3d": {
       "appCode": "pho-co-ba-3d",
@@ -664,17 +663,16 @@
     "appCode": "ky-tai-chu-viet",
     "appName": "Kỳ Tài Chữ Việt Pro",
     "tier": "PRO_99K",
-    "latestVersion": "1.0.3",
+    "latestVersion": "1.0.5",
     "releaseDate": "2026-12-04",
-    "tag": "chuviet-v1.0.3",
-    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Setup-v1.0.3.exe",
-    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Setup-v1.0.3.exe",
-    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Android-v1.0.3.apk",
-    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.3/Ky-Tai-Chu-Viet-Android-v1.0.3.apk",
+    "tag": "chuviet-v1.0.5",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.5/Ky-Tai-Chu-Viet-Setup-v1.0.5.exe",
+    "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.5/Ky-Tai-Chu-Viet-v1.0.5-macOS.zip",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chuviet-v1.0.5/Ky-Tai-Chu-Viet-Android-v1.0.5.apk",
     "patchUrl": "",
     "requiresFullInstaller": true,
-    "releaseNotes": "Phiên bản v1.0.3 (Windows .EXE & Android .APK độc lập): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser, chống gộp Bảng Vàng 100%).",
-    "updatedAt": "2026-12-04T10:10:04.700Z"
+    "releaseNotes": "Phiên bản v1.0.5: Phát hành đồng bộ trọn bộ 3 nền tảng Windows (.EXE 1-Click), macOS Apple Silicon M1–M4 & Intel (.ZIP cấp sẵn quyền 0755) và Android (.APK độc lập) kèm bộ giải mã Protobuf v3 & chuẩn an toàn kênh TikTok LIVE.",
+    "updatedAt": "2026-12-04T11:41:13.103Z"
   },
   "pho-co-ba-3d": {
     "appCode": "pho-co-ba-3d",
