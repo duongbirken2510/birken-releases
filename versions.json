@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-04T10:19:28.419Z",
+  "updatedAt": "2026-12-04T10:20:35.335Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -129,15 +129,17 @@
       "appCode": "hoa-si-duong-pho",
       "appName": "Hoạ Sĩ Đường Phố Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.0",
-      "releaseDate": "2026-11-30",
-      "tag": "hoasi-v1.0.0",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/hoasi-v1.0.0/Hoa-Si-Duong-Pho-Setup-v1.0.0.exe",
-      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/hoasi-v1.0.0/Hoa-Si-Duong-Pho-Android-v1.0.0.apk",
+      "latestVersion": "1.0.1",
+      "releaseDate": "2026-12-04",
+      "tag": "hoasi-v1.0.1",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/hoasi-v1.0.1/Hoa-Si-Duong-Pho-Setup-v1.0.1.exe",
+      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/hoasi-v1.0.1/Hoa-Si-Duong-Pho-Android-v1.0.1.apk",
       "patchUrl": "",
       "requiresFullInstaller": true,
-      "releaseNotes": "Phiên bản v1.0.0: Sân khấu Ký Hoạ Avatar Trực Tiếp 9:16 (4 lớp nét chì - màu nước - chuốt rõ mặt HD 95%), 6 danh thắng Việt Nam & Paris, hỗ trợ cả Windows 1-Click (.EXE) và Điện thoại Android (.APK độc lập 0đ Server).",
-      "updatedAt": "2026-11-30T01:20:09.025Z"
+      "releaseNotes": "Phiên bản v1.0.1 (Port 4026 · Windows .EXE & Android .APK độc lập): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser, chống gộp khách ký hoạ).",
+      "updatedAt": "2026-12-04T10:20:35.335Z",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/hoasi-v1.0.1/Hoa-Si-Duong-Pho-Setup-v1.0.1.exe",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/hoasi-v1.0.1/Hoa-Si-Duong-Pho-Android-v1.0.1.apk"
     },
     "dai-hoi-cau-ca-3d": {
       "appCode": "dai-hoi-cau-ca-3d",
@@ -687,5 +689,21 @@
     "requiresFullInstaller": true,
     "releaseNotes": "Phiên bản v1.0.1 (Miễn phí 0đ · Windows .EXE): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy, count/total Like & RoomUser).",
     "updatedAt": "2026-12-04T10:19:28.419Z"
+  },
+  "hoa-si-duong-pho": {
+    "appCode": "hoa-si-duong-pho",
+    "appName": "Hoạ Sĩ Đường Phố Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.1",
+    "releaseDate": "2026-12-04",
+    "tag": "hoasi-v1.0.1",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/hoasi-v1.0.1/Hoa-Si-Duong-Pho-Setup-v1.0.1.exe",
+    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/hoasi-v1.0.1/Hoa-Si-Duong-Pho-Android-v1.0.1.apk",
+    "patchUrl": "",
+    "requiresFullInstaller": true,
+    "releaseNotes": "Phiên bản v1.0.1 (Port 4026 · Windows .EXE & Android .APK độc lập): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser, chống gộp khách ký hoạ).",
+    "updatedAt": "2026-12-04T10:20:35.335Z",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/hoasi-v1.0.1/Hoa-Si-Duong-Pho-Setup-v1.0.1.exe",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/hoasi-v1.0.1/Hoa-Si-Duong-Pho-Android-v1.0.1.apk"
   }
 }
