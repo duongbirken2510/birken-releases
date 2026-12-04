@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-04T08:47:21.820Z",
+  "updatedAt": "2026-12-04T09:01:31.055Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -258,6 +258,26 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.0.1: Sửa triệt để định danh & ảnh đại diện khán giả chuẩn Protobuf v3 (tách đủ từng người chơi trên TOP CAO THỦ & VỪA ĐOÁN ĐÚNG), ô phím Xanh Sapphire 3D đánh số thứ tự chống cháy sáng, phóng đại chữ 66px cho màn hình điện thoại nhỏ, bổ sung nút Bật Bảng Vinh Danh Top 3 và chào khách mới nhanh 2.2s.",
       "updatedAt": "2026-12-04T08:47:21.820Z"
+    },
+    "live-airport": {
+      "appCode": "live-airport",
+      "appName": "Sân Bay Quốc Tế Pro",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-04",
+      "tag": "airport-v1.0.0",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.0.0/San-Bay-Quoc-Te-Setup-v1.0.0.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.0.0/San-Bay-Quoc-Te-Setup-v1.0.0.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.0.0/San-Bay-Quoc-Te-v1.0.0-macOS.zip",
+      "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.0.0/San-Bay-Quoc-Te-v1.0.0-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.0.0/San-Bay-Quoc-Te-Android-v1.0.0.apk",
+      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.0.0/San-Bay-Quoc-Te-Android-v1.0.0.apk",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.0.0/airport-patch-v1.0.0.zip",
+      "patchSha256": "029b35a60eb3f90d1359f72ea5b6efd154e8beabc606ba6ce695e21747e4442e",
+      "patchSizeBytes": 11070710,
+      "requiresFullInstaller": false,
+      "releaseNotes": "Phiên bản thương mại v1.0.0 (Port 4032 - Windows .EXE + macOS .ZIP quyền Unix 0755 + Android .APK độc lập): Sân khấu Check-in Hàng không 9:16 60 FPS với hoạt ảnh nhân vật đi bộ xếp hàng & leo cầu thang, tàu bay chạy đà cất cánh chuẩn hướng, mặt cắt khoang tàu 46–52 ghế Avatar thật, Sổ Hộ Chiếu 24 Điểm Đến (10 Việt Nam + 14 Quốc tế) và giao diện + giọng Tiếp viên Song ngữ Anh - Việt 0ms.",
+      "updatedAt": "2026-12-04T09:01:31.055Z"
     }
   },
   "ai-livestream": {
@@ -466,5 +486,25 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Phiên bản v1.0.2 Đa Nền Tảng (Port 4030 · Bản Quyền Trọn Đời 199K): Ra mắt trọn bộ Windows (.EXE 1-Click) + macOS Apple Silicon & Intel (.ZIP quyền Unix 0755) + Điện thoại Android độc lập (.APK không cần PC, tặng 12h dùng thử, chuẩn an toàn chính sách TikTok LIVE), cùng 102 Video Đại Sứ AI Google Flow, Bộ đếm Odometer nhảy số & 6 Linh Vật 3D Alpha.",
     "updatedAt": "2026-12-01T21:15:15.154Z"
+  },
+  "live-airport": {
+    "appCode": "live-airport",
+    "appName": "Sân Bay Quốc Tế Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-04",
+    "tag": "airport-v1.0.0",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.0.0/San-Bay-Quoc-Te-Setup-v1.0.0.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.0.0/San-Bay-Quoc-Te-Setup-v1.0.0.exe",
+    "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.0.0/San-Bay-Quoc-Te-v1.0.0-macOS.zip",
+    "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.0.0/San-Bay-Quoc-Te-v1.0.0-macOS.zip",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.0.0/San-Bay-Quoc-Te-Android-v1.0.0.apk",
+    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.0.0/San-Bay-Quoc-Te-Android-v1.0.0.apk",
+    "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.0.0/airport-patch-v1.0.0.zip",
+    "patchSha256": "029b35a60eb3f90d1359f72ea5b6efd154e8beabc606ba6ce695e21747e4442e",
+    "patchSizeBytes": 11070710,
+    "requiresFullInstaller": false,
+    "releaseNotes": "Phiên bản thương mại v1.0.0 (Port 4032 - Windows .EXE + macOS .ZIP quyền Unix 0755 + Android .APK độc lập): Sân khấu Check-in Hàng không 9:16 60 FPS với hoạt ảnh nhân vật đi bộ xếp hàng & leo cầu thang, tàu bay chạy đà cất cánh chuẩn hướng, mặt cắt khoang tàu 46–52 ghế Avatar thật, Sổ Hộ Chiếu 24 Điểm Đến (10 Việt Nam + 14 Quốc tế) và giao diện + giọng Tiếp viên Song ngữ Anh - Việt 0ms.",
+    "updatedAt": "2026-12-04T09:01:31.055Z"
   }
 }
