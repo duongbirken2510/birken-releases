@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-04T10:22:08.393Z",
+  "updatedAt": "2026-12-04T10:22:40.087Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -57,15 +57,17 @@
     },
     "live-trang-nguyen": {
       "appCode": "live-trang-nguyen",
-      "appName": "Ai Là Trạng Nguyên",
-      "tier": "FREE",
-      "latestVersion": "1.0.0",
-      "releaseDate": "2026-11-23",
-      "tag": "trangnguyen-v1.0.0",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trangnguyen-v1.0.0/Ai-La-Trang-Nguyen-Setup-v1.0.exe",
+      "appName": "Trường Thi Trạng Nguyên",
+      "tier": "FREE_0D",
+      "latestVersion": "1.0.1",
+      "releaseDate": "2026-12-04",
+      "tag": "trangnguyen-v1.0.1",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trangnguyen-v1.0.1/Ai-La-Trang-Nguyen-Setup-v1.0.1.exe",
       "patchUrl": "",
       "requiresFullInstaller": true,
-      "releaseNotes": "Phiên bản v1.0.0: Bộ cài đặt Windows 1-Click (.EXE · Port 3007 · Miễn Phí 0đ)."
+      "releaseNotes": "Phiên bản v1.0.1 (Miễn phí 0đ · Port 3007 · Windows .EXE): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy, count/total Like & RoomUser).",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trangnguyen-v1.0.1/Ai-La-Trang-Nguyen-Setup-v1.0.1.exe",
+      "updatedAt": "2026-12-04T10:22:40.087Z"
     },
     "live-class": {
       "appCode": "live-class",
@@ -413,15 +415,17 @@
   },
   "live-trang-nguyen": {
     "appCode": "live-trang-nguyen",
-    "appName": "Ai Là Trạng Nguyên",
-    "tier": "FREE",
-    "latestVersion": "1.0.0",
-    "releaseDate": "2026-11-23",
-    "tag": "trangnguyen-v1.0.0",
-    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trangnguyen-v1.0.0/Ai-La-Trang-Nguyen-Setup-v1.0.exe",
+    "appName": "Trường Thi Trạng Nguyên",
+    "tier": "FREE_0D",
+    "latestVersion": "1.0.1",
+    "releaseDate": "2026-12-04",
+    "tag": "trangnguyen-v1.0.1",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trangnguyen-v1.0.1/Ai-La-Trang-Nguyen-Setup-v1.0.1.exe",
     "patchUrl": "",
     "requiresFullInstaller": true,
-    "releaseNotes": "Phiên bản v1.0.0: Bộ cài đặt Windows 1-Click (.EXE · Port 3007 · Miễn Phí 0đ)."
+    "releaseNotes": "Phiên bản v1.0.1 (Miễn phí 0đ · Port 3007 · Windows .EXE): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy, count/total Like & RoomUser).",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trangnguyen-v1.0.1/Ai-La-Trang-Nguyen-Setup-v1.0.1.exe",
+    "updatedAt": "2026-12-04T10:22:40.087Z"
   },
   "live-class": {
     "appCode": "live-class",
