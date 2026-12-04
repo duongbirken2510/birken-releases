@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-04T10:08:38.977Z",
+  "updatedAt": "2026-12-04T10:09:48.948Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -247,19 +247,21 @@
       "appCode": "vua-tu-vung",
       "appName": "Vua Từ Vựng Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.1",
+      "latestVersion": "1.0.2",
       "releaseDate": "2026-12-04",
-      "tag": "vuatuvung-v1.0.1",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.1/Vua-Tu-Vung-Setup-v1.0.1.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.1/Vua-Tu-Vung-Setup-v1.0.1.exe",
-      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.1/Vua-Tu-Vung-v1.0.1-macOS.zip",
-      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.1/Vua-Tu-Vung-Android-v1.0.1.apk",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.1/vuatuvung-patch-v1.0.1.zip",
-      "patchSha256": "5508d19d63a8888de12f8b0ef42d651983a1583a487b62b66f90484ca61762eb",
-      "patchSizeBytes": 67282103,
+      "tag": "vuatuvung-v1.0.2",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/Vua-Tu-Vung-Setup-v1.0.2.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/Vua-Tu-Vung-Setup-v1.0.2.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/Vua-Tu-Vung-v1.0.2-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/Vua-Tu-Vung-Android-v1.0.2.apk",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/vuatuvung-patch-v1.0.2.zip",
+      "patchSha256": "05b8e134372e486aea2a1963b1afb9bcdeb9864a1c69468b94dbcddbb4d69b14",
+      "patchSizeBytes": 71412179,
       "requiresFullInstaller": false,
-      "releaseNotes": "Phiên bản v1.0.1: Sửa triệt để định danh & ảnh đại diện khán giả chuẩn Protobuf v3 (tách đủ từng người chơi trên TOP CAO THỦ & VỪA ĐOÁN ĐÚNG), ô phím Xanh Sapphire 3D đánh số thứ tự chống cháy sáng, phóng đại chữ 66px cho màn hình điện thoại nhỏ, bổ sung nút Bật Bảng Vinh Danh Top 3 và chào khách mới nhanh 2.2s.",
-      "updatedAt": "2026-12-04T08:47:21.820Z"
+      "releaseNotes": "Phiên bản v1.0.2 (Windows .EXE, macOS .ZIP 0755 & Android .APK độc lập): Đồng bộ trọn vẹn 100% chuẩn Protobuf v3 mới nhất (displayId/idStr/secUid, avatarThumb.urlList + /api/avatar-proxy, đếm chuẩn multi-tap count/total Like, total RoomUser & combo Gift) cho kho 1.289 từ vựng.",
+      "updatedAt": "2026-12-04T10:09:48.948Z",
+      "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/Vua-Tu-Vung-v1.0.2-macOS.zip",
+      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/Vua-Tu-Vung-Android-v1.0.2.apk"
     },
     "live-airport": {
       "appCode": "live-airport",
@@ -527,5 +529,25 @@
     "releaseNotes": "Phiên bản v2.0.1 (Windows .EXE, macOS .ZIP 0755 & Android .APK độc lập): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy chống chặn CORS ảnh đại diện 3D, chuẩn hóa count/total Like & RoomUser) trên 16 Siêu Xe 4 Hạng.",
     "updatedAt": "2026-12-04T10:08:38.977Z",
     "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaxe-v2.0.1/Dau-Truong-Tay-Dua-3D-v2.0.1-macOS.zip"
+  },
+  "vua-tu-vung": {
+    "appCode": "vua-tu-vung",
+    "appName": "Vua Từ Vựng Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.2",
+    "releaseDate": "2026-12-04",
+    "tag": "vuatuvung-v1.0.2",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/Vua-Tu-Vung-Setup-v1.0.2.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/Vua-Tu-Vung-Setup-v1.0.2.exe",
+    "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/Vua-Tu-Vung-v1.0.2-macOS.zip",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/Vua-Tu-Vung-Android-v1.0.2.apk",
+    "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/vuatuvung-patch-v1.0.2.zip",
+    "patchSha256": "05b8e134372e486aea2a1963b1afb9bcdeb9864a1c69468b94dbcddbb4d69b14",
+    "patchSizeBytes": 71412179,
+    "requiresFullInstaller": false,
+    "releaseNotes": "Phiên bản v1.0.2 (Windows .EXE, macOS .ZIP 0755 & Android .APK độc lập): Đồng bộ trọn vẹn 100% chuẩn Protobuf v3 mới nhất (displayId/idStr/secUid, avatarThumb.urlList + /api/avatar-proxy, đếm chuẩn multi-tap count/total Like, total RoomUser & combo Gift) cho kho 1.289 từ vựng.",
+    "updatedAt": "2026-12-04T10:09:48.948Z",
+    "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/Vua-Tu-Vung-v1.0.2-macOS.zip",
+    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.2/Vua-Tu-Vung-Android-v1.0.2.apk"
   }
 }
