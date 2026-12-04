@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-04T14:21:04.836Z",
+  "updatedAt": "2026-12-04T16:52:40.289Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -295,11 +295,11 @@
       "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.2.0/San-Bay-Quoc-Te-Android-v1.2.0.apk",
       "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.2.0/San-Bay-Quoc-Te-Android-v1.2.0.apk",
       "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.2.0/airport-patch-v1.2.0.zip",
-      "patchSha256": "11da276c26775d29a4fadf5f0bf7ab99438b97b9fa455b2c31616b1e4950174e",
-      "patchSizeBytes": 26276325,
+      "patchSha256": "b1ebad23b040eab8a0b4bcdb1976c3fdb9e2ad562dc20aa6a6c30e53f864297c",
+      "patchSizeBytes": 26115237,
       "requiresFullInstaller": false,
-      "releaseNotes": "Bản nâng cấp lớn v1.2.0 (Port 4032 - Windows .EXE + macOS .ZIP quyền Unix 0755 + Android .APK độc lập): 24/24 Tranh Panorama Thành phố bán hiện thực (1280x720 WebP) & Cửa sổ sân bay 3 lớp đèn đường băng, Hoạt cảnh 4 pha Tay đóng mộc cán gỗ xuống bàn & Phóng vút thẻ Boarding Pass kèm sao lấp lánh ✦, Âm thanh Foley vật lý 48kHz + Mạch lọc Loa trần PA nhà ga (534 khóa MP3 0ms) & Nhạc Lounge Guitar mộc, Chào đón khách mới vào phòng LIVE + Hướng dẫn chơi 4 bước tự xoay & Cỡ tàu bay co giãn thông minh 22 -> 34 -> 46 ghế.",
-      "updatedAt": "2026-12-04T13:35:52.769Z"
+      "releaseNotes": "Phiên bản v1.2.0: Bảo mật Runtime AES-256-GCM chống dịch ngược, khởi động nhanh 0.2s, xác thực hạn mức dùng thử Ed25519 trực tuyến và chuẩn TikTok Protobuf v3.",
+      "updatedAt": "2026-12-04T16:52:40.289Z"
     },
     "ky-tai-chu-viet": {
       "appCode": "ky-tai-chu-viet",
@@ -613,11 +613,11 @@
     "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.2.0/San-Bay-Quoc-Te-Android-v1.2.0.apk",
     "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.2.0/San-Bay-Quoc-Te-Android-v1.2.0.apk",
     "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/airport-v1.2.0/airport-patch-v1.2.0.zip",
-    "patchSha256": "11da276c26775d29a4fadf5f0bf7ab99438b97b9fa455b2c31616b1e4950174e",
-    "patchSizeBytes": 26276325,
+    "patchSha256": "b1ebad23b040eab8a0b4bcdb1976c3fdb9e2ad562dc20aa6a6c30e53f864297c",
+    "patchSizeBytes": 26115237,
     "requiresFullInstaller": false,
-    "releaseNotes": "Bản nâng cấp lớn v1.2.0 (Port 4032 - Windows .EXE + macOS .ZIP quyền Unix 0755 + Android .APK độc lập): 24/24 Tranh Panorama Thành phố bán hiện thực (1280x720 WebP) & Cửa sổ sân bay 3 lớp đèn đường băng, Hoạt cảnh 4 pha Tay đóng mộc cán gỗ xuống bàn & Phóng vút thẻ Boarding Pass kèm sao lấp lánh ✦, Âm thanh Foley vật lý 48kHz + Mạch lọc Loa trần PA nhà ga (534 khóa MP3 0ms) & Nhạc Lounge Guitar mộc, Chào đón khách mới vào phòng LIVE + Hướng dẫn chơi 4 bước tự xoay & Cỡ tàu bay co giãn thông minh 22 -> 34 -> 46 ghế.",
-    "updatedAt": "2026-12-04T13:35:52.769Z"
+    "releaseNotes": "Phiên bản v1.2.0: Bảo mật Runtime AES-256-GCM chống dịch ngược, khởi động nhanh 0.2s, xác thực hạn mức dùng thử Ed25519 trực tuyến và chuẩn TikTok Protobuf v3.",
+    "updatedAt": "2026-12-04T16:52:40.289Z"
   },
   "dua-xe-tri-thuc": {
     "appCode": "dua-xe-tri-thuc",
