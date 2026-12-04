@@ -252,6 +252,81 @@ extern "system" {
     fn PlaySoundW(psz_sound: *const u8, hmod: usize, fdw_sound: u32) -> i32;
 }
 
+#[cfg(target_os = "windows")]
+#[link(name = "user32")]
+extern "system" {
+    fn ShowWindow(hwnd: isize, n_cmd_show: i32) -> i32;
+    fn SetWindowPos(
+        hwnd: isize,
+        hwnd_insert_after: isize,
+        x: i32,
+        y: i32,
+        cx: i32,
+        cy: i32,
+        u_flags: u32,
+    ) -> i32;
+    fn GetWindowLongPtrW(hwnd: isize, n_index: i32) -> isize;
+    fn SetWindowLongPtrW(hwnd: isize, n_index: i32, dw_new_long: isize) -> isize;
+}
+
+#[cfg(target_os = "windows")]
+fn show_toast_window_no_activate(toast_win: &tauri::WebviewWindow) {
+    const GWL_EXSTYLE: i32 = -20;
+    const WS_EX_TOPMOST: isize = 0x00000008;
+    const WS_EX_TOOLWINDOW: isize = 0x00000080;
+    const WS_EX_NOACTIVATE: isize = 0x08000000;
+    const SW_SHOWNOACTIVATE: i32 = 4;
+    const HWND_TOPMOST: isize = -1;
+    const SWP_NOSIZE: u32 = 0x0001;
+    const SWP_NOMOVE: u32 = 0x0002;
+    const SWP_NOACTIVATE: u32 = 0x0010;
+    const SWP_SHOWWINDOW: u32 = 0x0040;
+
+    if let Ok(hwnd) = toast_win.hwnd() {
+        let raw_hwnd = hwnd.0 as isize;
+        unsafe {
+            let cur_ex = GetWindowLongPtrW(raw_hwnd, GWL_EXSTYLE);
+            let desired_ex = cur_ex | WS_EX_NOACTIVATE | WS_EX_TOOLWINDOW | WS_EX_TOPMOST;
+            if cur_ex != desired_ex {
+                SetWindowLongPtrW(raw_hwnd, GWL_EXSTYLE, desired_ex);
+            }
+        }
+        // Notify Tauri/WebView2 controller (`put_IsVisible(TRUE)`) so CSS/JS timers run unthrottled;
+        // WS_EX_NOACTIVATE + focusable:false prevents stealing keyboard focus.
+        let _ = toast_win.show();
+        unsafe {
+            ShowWindow(raw_hwnd, SW_SHOWNOACTIVATE);
+            SetWindowPos(
+                raw_hwnd,
+                HWND_TOPMOST,
+                0,
+                0,
+                0,
+                0,
+                SWP_NOSIZE | SWP_NOMOVE | SWP_NOACTIVATE | SWP_SHOWWINDOW,
+            );
+        }
+        return;
+    }
+    let _ = toast_win.show();
+    let _ = toast_win.set_always_on_top(true);
+}
+
+fn hide_toast_window_reliable(app: &AppHandle) {
+    let app_for_ui = app.clone();
+    let _ = app.run_on_main_thread(move || {
+        if let Some(w) = app_for_ui.get_webview_window("toast") {
+            let _ = w.hide();
+            #[cfg(target_os = "windows")]
+            if let Ok(hwnd) = w.hwnd() {
+                unsafe {
+                    ShowWindow(hwnd.0 as isize, 0 /* SW_HIDE */);
+                }
+            }
+        }
+    });
+}
+
 /// Synthesize a crisp, pleasant 2-tone Marimba/Bell Chime ("Ting-ting!")
 /// as an in-memory 44.1 kHz 16-bit Mono PCM WAV buffer (~33 KB in RAM, 0 disk I/O).
 fn build_zalo_chime_wav() -> Vec<u8> {
@@ -372,25 +447,34 @@ fn show_zalo_toast_popup(
         sender_json, preview_json, conv_json, avatar_json
     );
 
-    let _ = toast_win.show();
-    let _ = toast_win.set_always_on_top(true);
-    let _ = toast_win.eval(&js);
+    let app_for_show = app.clone();
+    let js_initial = js.clone();
+    let _ = app.run_on_main_thread(move || {
+        if let Some(tw) = app_for_show.get_webview_window("toast") {
+            #[cfg(target_os = "windows")]
+            show_toast_window_no_activate(&tw);
+            #[cfg(not(target_os = "windows"))]
+            {
+                let _ = tw.show();
+                let _ = tw.set_always_on_top(true);
+            }
+            let _ = tw.eval(&js_initial);
+        }
+    });
 
     let gen = TOAST_GENERATION.fetch_add(1, Ordering::SeqCst) + 1;
     let app_clone = app.clone();
     let js_retry = js.clone();
     std::thread::spawn(move || {
-        std::thread::sleep(Duration::from_millis(60));
+        std::thread::sleep(Duration::from_millis(80));
         if TOAST_GENERATION.load(Ordering::SeqCst) == gen {
             if let Some(w) = app_clone.get_webview_window("toast") {
                 let _ = w.eval(&js_retry);
             }
         }
-        std::thread::sleep(Duration::from_millis(4940));
+        std::thread::sleep(Duration::from_millis(5000));
         if TOAST_GENERATION.load(Ordering::SeqCst) == gen {
-            if let Some(w) = app_clone.get_webview_window("toast") {
-                let _ = w.hide();
-            }
+            hide_toast_window_reliable(&app_clone);
         }
     });
 }
@@ -706,9 +790,7 @@ fn open_external_link(url: String) {
 #[tauri::command]
 fn dismiss_toast(app: AppHandle) {
     TOAST_GENERATION.fetch_add(1, Ordering::SeqCst);
-    if let Some(toast_win) = app.get_webview_window("toast") {
-        let _ = toast_win.hide();
-    }
+    hide_toast_window_reliable(&app);
 }
 
 #[tauri::command]
@@ -737,9 +819,105 @@ fn activate_from_toast(app: AppHandle, conv_id: Option<String>) {
 }
 
 #[tauri::command]
-fn open_personal_messenger(app: AppHandle) -> bool {
-    fmess_bridge::open_or_focus_personal_messenger(&app);
+fn open_personal_messenger(
+    app: AppHandle,
+    slot: Option<u32>,
+    fb_user_id: Option<String>,
+    force_new: Option<bool>,
+) -> bool {
+    fmess_bridge::open_or_focus_personal_messenger_slot(
+        &app,
+        slot.unwrap_or(1),
+        fb_user_id.as_deref(),
+        force_new.unwrap_or(false),
+    );
     true
+}
+
+#[derive(Serialize)]
+#[serde(rename_all = "camelCase")]
+struct DesktopAppInfo {
+    version: String,
+    os: String,
+    multi_profile_fb: bool,
+}
+
+#[tauri::command]
+fn get_desktop_app_info() -> DesktopAppInfo {
+    DesktopAppInfo {
+        version: env!("CARGO_PKG_VERSION").to_string(),
+        os: std::env::consts::OS.to_string(),
+        multi_profile_fb: true,
+    }
+}
+
+#[tauri::command]
+async fn install_desktop_update(app: AppHandle) -> Result<String, String> {
+    tauri::async_runtime::spawn_blocking(move || {
+        #[cfg(target_os = "windows")]
+        {
+            let url = "https://github.com/duongbirken2510/birken-releases/releases/download/banana-chat-latest/Banana-Chat.exe";
+            let out_path = std::env::temp_dir().join("Banana-Chat-Update-Setup.exe");
+            let status = Command::new("curl.exe")
+                .args([
+                    "-fL",
+                    "--retry",
+                    "2",
+                    "--max-time",
+                    "120",
+                    "-o",
+                ])
+                .arg(&out_path)
+                .arg(url)
+                .status()
+                .map_err(|e| format!("Không gọi được trình tải cập nhật: {}", e))?;
+            if !status.success() {
+                return Err("Tải bộ cài Banana-Chat.exe mới thất bại (mạng gián đoạn)".to_string());
+            }
+            let meta = fs::metadata(&out_path).map_err(|e| e.to_string())?;
+            if meta.len() < 500_000 {
+                let _ = fs::remove_file(&out_path);
+                return Err("File tải về không đầy đủ".to_string());
+            }
+            let head = fs::read(&out_path).map_err(|e| e.to_string())?;
+            if head.len() < 2 || &head[0..2] != b"MZ" {
+                let _ = fs::remove_file(&out_path);
+                return Err("Chữ ký file bộ cài không hợp lệ".to_string());
+            }
+            Command::new(&out_path)
+                .spawn()
+                .map_err(|e| format!("Không khởi chạy được bộ cài: {}", e))?;
+            std::thread::spawn(move || {
+                std::thread::sleep(Duration::from_millis(600));
+                app.exit(0);
+            });
+            return Ok("started".to_string());
+        }
+        #[cfg(target_os = "macos")]
+        {
+            let url = "https://github.com/duongbirken2510/birken-releases/releases/download/banana-chat-latest/Banana-Chat.dmg";
+            let home = std::env::var_os("HOME").ok_or_else(|| "Missing HOME".to_string())?;
+            let out_path = PathBuf::from(home).join("Downloads").join("Banana-Chat.dmg");
+            let status = Command::new("curl")
+                .args(["-fL", "--retry", "2", "--max-time", "120", "-o"])
+                .arg(&out_path)
+                .arg(url)
+                .status()
+                .map_err(|e| e.to_string())?;
+            if !status.success() {
+                return Err("Tải Banana-Chat.dmg thất bại".to_string());
+            }
+            let _ = Command::new("open").arg(&out_path).spawn();
+            return Ok("downloaded_dmg".to_string());
+        }
+        #[cfg(not(any(target_os = "windows", target_os = "macos")))]
+        {
+            let _ = app;
+            Err("Hệ điều hành này không hỗ trợ tự cập nhật bộ cài".to_string())
+        }
+    })
+    .await
+    .map_err(|e| e.to_string())?
 }
 
 #[tauri::command]
@@ -747,18 +925,25 @@ fn send_personal_messenger_reply(
     app: AppHandle,
     thread_id: String,
     text: String,
-    _fb_user_id: Option<String>,
+    fb_user_id: Option<String>,
 ) -> bool {
-    fmess_bridge::dispatch_reply_to_personal_messenger(&app, &thread_id, &text)
+    fmess_bridge::dispatch_reply_to_personal_messenger(
+        &app,
+        &thread_id,
+        &text,
+        fb_user_id.as_deref(),
+    )
 }
 
 #[tauri::command]
 fn sync_personal_fb_account(
+    window: tauri::WebviewWindow,
     app: AppHandle,
     fb_user_id: String,
     name: String,
     avatar_url: Option<String>,
 ) {
+    fmess_bridge::register_fmess_window_owner(&fb_user_id, window.label());
     if let Some(main_win) = app.get_webview_window("main") {
         let payload = serde_json::json!({
             "fbUserId": fb_user_id,
@@ -774,18 +959,27 @@ fn sync_personal_fb_account(
 }
 
 #[tauri::command]
-fn sync_personal_fb_messages(app: AppHandle, payload_json: String) {
+fn sync_personal_fb_messages(
+    window: tauri::WebviewWindow,
+    app: AppHandle,
+    payload_json: String,
+) {
     let Ok(parsed) = serde_json::from_str::<fmess_bridge::PersonalFbIngestPayload>(&payload_json)
     else {
         return;
     };
 
-    let fmess_focused = app
-        .get_webview_window(fmess_bridge::FMESS_WINDOW_LABEL)
+    fmess_bridge::register_fmess_window_owner(&parsed.fb_user_id, window.label());
+
+    let fmess_focused = window.is_focused().unwrap_or(false);
+    let main_focused = app
+        .get_webview_window("main")
         .and_then(|w| w.is_focused().ok())
         .unwrap_or(false);
 
     if !fmess_focused {
+        // Never pop the external corner toast window while the user is actively typing in `main`
+        let allow_popup = !main_focused && POPUP_ENABLED.load(Ordering::Relaxed);
         for msg in &parsed.messages {
             if msg.is_self.unwrap_or(false) {
                 continue;
@@ -802,7 +996,15 @@ fn sync_personal_fb_messages(app: AppHandle, payload_json: String) {
                 .or(msg.thread_avatar.as_deref())
                 .unwrap_or("");
             let toast_conv_id = format!("fmess:{}", msg.thread_id);
-            handle_incoming_notification(&app, sender, preview, &toast_conv_id, avatar, None, None);
+            handle_incoming_notification(
+                &app,
+                sender,
+                preview,
+                &toast_conv_id,
+                avatar,
+                None,
+                Some(allow_popup),
+            );
         }
     }
 
@@ -992,6 +1194,18 @@ const DESKTOP_BRIDGE_SCRIPT: &str = r#"
 "#;
 
 fn main() {
+    #[cfg(target_os = "windows")]
+    {
+        // Apply uniformly BEFORE Tauri creates the `toast` window so all WebViews (`toast`, `main`, `fmess`)
+        // share identical CoreWebView2EnvironmentOptions (prevents HRESULT 0x8007139F ERROR_INVALID_STATE).
+        if std::env::var_os("WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS").is_none() {
+            std::env::set_var(
+                "WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS",
+                "--disable-features=CalculateNativeWinOcclusion",
+            );
+        }
+    }
+
     let _ = CHIME_WAV_BUFFER.get_or_init(build_zalo_chime_wav);
     let initial_prefs = load_saved_prefs();
     SOUND_ENABLED.store(initial_prefs.sound_enabled, Ordering::Relaxed);
@@ -1031,6 +1245,8 @@ fn main() {
             dismiss_toast,
             activate_from_toast,
             open_personal_messenger,
+            get_desktop_app_info,
+            install_desktop_update,
             send_personal_messenger_reply,
             sync_personal_fb_account,
             sync_personal_fb_messages
@@ -1104,28 +1320,22 @@ fn main() {
             });
 
             let app_handle_for_nav = app.handle().clone();
-            let mut main_builder = WebviewWindowBuilder::new(
+            let main_title = format!(
+                "Banana Chat Cockpit — Multi-Channel Chat CRM ({})",
+                HOTKEY_ZALO_LABEL
+            );
+            let main_window = WebviewWindowBuilder::new(
                 app,
                 "main",
                 WebviewUrl::App("index.html".into()),
             )
-            .title("Banana Chat Cockpit — Multi-Channel Chat CRM (Alt+Z)")
+            .title(&main_title)
             .inner_size(1280.0, 820.0)
             .min_inner_size(420.0, 600.0)
             .center()
             .resizable(true)
             .decorations(true)
-            .initialization_script(DESKTOP_BRIDGE_SCRIPT);
-
-            #[cfg(target_os = "windows")]
-            {
-                // Prevents Edge WebView2 on Windows 11 from dropping its DirectComposition SwapChain
-                // (black window) after staying hidden in the System Tray across multi-day sleep/wake cycles.
-                main_builder = main_builder
-                    .additional_browser_args("--disable-features=CalculateNativeWinOcclusion");
-            }
-
-            let main_window = main_builder
+            .initialization_script(DESKTOP_BRIDGE_SCRIPT)
                 .on_navigation(move |url| {
                 let host = url.host_str().unwrap_or("");
                 let scheme = url.scheme();
@@ -1139,6 +1349,25 @@ fn main() {
                 }
 
                 if scheme == "tauri" || scheme == "about" || is_allowed_crm_host(host) {
+                    return true;
+                }
+
+                // Allow embedded iframe widgets (Google Maps embed, OpenStreetMap, YouTube/Vimeo embed, Zalo CDN)
+                // so macOS WKWebView subframe redirects NEVER auto-launch external Chrome on conversation load!
+                // Explicit user clicks on <a target="_blank"> are already routed to Chrome via DESKTOP_BRIDGE_SCRIPT.
+                let path_lc = url.path().to_ascii_lowercase();
+                let query_lc = url.query().unwrap_or("").to_ascii_lowercase();
+                let host_lc = host.to_ascii_lowercase();
+                let is_embedded_widget = query_lc.contains("output=embed")
+                    || path_lc.contains("/maps/embed")
+                    || path_lc.starts_with("/embed/")
+                    || host_lc == "maps.google.com"
+                    || host_lc.ends_with(".openstreetmap.org")
+                    || host_lc == "www.youtube-nocookie.com"
+                    || host_lc == "player.vimeo.com"
+                    || host_lc.ends_with(".zdn.vn")
+                    || host_lc.ends_with(".zadn.vn");
+                if is_embedded_widget {
                     return true;
                 }
 
@@ -1362,7 +1591,7 @@ fn main() {
         })
         .on_window_event(|window, event| {
             let lbl = window.label();
-            if lbl == "main" || lbl == fmess_bridge::FMESS_WINDOW_LABEL {
+            if lbl == "main" || fmess_bridge::is_fmess_profile_window(lbl) {
                 if let WindowEvent::CloseRequested { api, .. } = event {
                     api.prevent_close();
                     let _ = window.hide();

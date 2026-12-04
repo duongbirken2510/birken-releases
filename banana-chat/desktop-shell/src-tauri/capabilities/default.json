@@ -16,7 +16,11 @@
       "https://chat.deta.vn",
       "https://chat.deta.vn/*",
       "https://*.deta.vn",
-      "https://*.deta.vn/*"
+      "https://*.deta.vn/*",
+      "https://chat.stepwell.vn",
+      "https://chat.stepwell.vn/*",
+      "https://*.stepwell.vn",
+      "https://*.stepwell.vn/*"
     ]
   },
   "permissions": [
@@ -33,6 +37,8 @@
     "allow-connect-to-server",
     "allow-open-personal-messenger",
     "allow-send-personal-messenger-reply",
+    "allow-get-desktop-app-info",
+    "allow-install-desktop-update",
     "global-shortcut:allow-register",
     "global-shortcut:allow-unregister",
     "global-shortcut:allow-is-registered"

@@ -16,6 +16,8 @@ fn main() {
                 "send_personal_messenger_reply",
                 "sync_personal_fb_account",
                 "sync_personal_fb_messages",
+                "get_desktop_app_info",
+                "install_desktop_update",
             ]),
         ),
     )

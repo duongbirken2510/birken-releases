@@ -21,12 +21,13 @@
       background: linear-gradient(135deg, #181822 0%, #0e0e16 100%);
       border: 1.5px solid #10b981;
       border-radius: 10px;
-      padding: 12px 14px;
+      padding: 12px 14px 15px;
       display: flex;
       align-items: center;
       gap: 12px;
       cursor: pointer;
       position: relative;
+      overflow: hidden;
       transition: background 0.15s ease;
     }
     .toast-card:hover {
@@ -135,18 +136,22 @@
       background: #22222e;
       color: #ffffff;
     }
-    .progress-bar {
+    .progress-track {
       position: absolute;
       bottom: 0;
       left: 0;
-      height: 3px;
+      right: 0;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.14);
+      overflow: hidden;
+    }
+    .progress-bar {
+      height: 100%;
       background: linear-gradient(90deg, #10b981 0%, #facc15 100%);
       width: 100%;
-      transform-origin: left;
-    }
-    @keyframes shrink {
-      from { transform: scaleX(1); }
-      to { transform: scaleX(0); }
+      transform-origin: left center;
+      transform: scaleX(1);
+      will-change: transform;
     }
   </style>
 </head>
@@ -169,7 +174,9 @@
       <div class="msg-preview" id="preview-el">Bạn có tin nhắn mới...</div>
     </div>
     <button class="close-btn" id="toast-close-btn" type="button" title="Đóng">✕</button>
-    <div class="progress-bar" id="progress-el"></div>
+    <div class="progress-track">
+      <div class="progress-bar" id="progress-el"></div>
+    </div>
   </div>
 
   <script>
@@ -224,6 +231,33 @@
         showInitialsFallback(document.getElementById("sender-el").textContent);
       });
 
+      let countdownTimer = null;
+      let lastSignature = "";
+      let lastShownAt = 0;
+      const DURATION_MS = 5000;
+
+      function startCountdown() {
+        const prog = document.getElementById("progress-el");
+        if (countdownTimer) {
+          clearInterval(countdownTimer);
+          countdownTimer = null;
+        }
+        const startAt = Date.now();
+        prog.style.transform = "scaleX(1)";
+        countdownTimer = setInterval(function () {
+          const elapsed = Date.now() - startAt;
+          const ratio = Math.max(0, 1 - elapsed / DURATION_MS);
+          prog.style.transform = "scaleX(" + ratio.toFixed(4) + ")";
+          if (elapsed >= DURATION_MS) {
+            clearInterval(countdownTimer);
+            countdownTimer = null;
+            if (window.__TAURI_INTERNALS__ && typeof window.__TAURI_INTERNALS__.invoke === "function") {
+              window.__TAURI_INTERNALS__.invoke("dismiss_toast").catch(function () {});
+            }
+          }
+        }, 40);
+      }
+
       window.__updateToastPayload = function (sender, preview, convId, avatarUrl) {
         currentConvId = convId || "";
         const s = (sender || "Khách hàng").trim();
@@ -247,10 +281,14 @@
           showInitialsFallback(s);
         }
 
-        const prog = document.getElementById("progress-el");
-        prog.style.animation = "none";
-        void prog.offsetWidth;
-        prog.style.animation = "shrink 5s linear forwards";
+        // Deduplicate the 80ms retry eval so countdown doesn't jitter right after starting
+        const sig = s + "|" + p + "|" + currentConvId;
+        const now = Date.now();
+        if (sig !== lastSignature || now - lastShownAt > 250) {
+          lastSignature = sig;
+          lastShownAt = now;
+          startCountdown();
+        }
       };
 
       document.getElementById("toast-card-el").addEventListener("click", function () {

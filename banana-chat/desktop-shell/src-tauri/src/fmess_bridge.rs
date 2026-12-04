@@ -1,5 +1,10 @@
 use serde::{Deserialize, Serialize};
-use std::sync::atomic::{AtomicU64, AtomicUsize, Ordering};
+use std::collections::HashMap;
+use std::path::PathBuf;
+use std::sync::{
+    atomic::{AtomicU64, AtomicUsize, Ordering},
+    Mutex, OnceLock,
+};
 use std::time::{SystemTime, UNIX_EPOCH};
 use tauri::{
     webview::{NewWindowFeatures, NewWindowResponse, PageLoadEvent, WebviewWindowBuilder},
@@ -7,8 +12,216 @@ use tauri::{
 };
 
 pub const FMESS_WINDOW_LABEL: &str = "fmess";
+pub const FMESS_PROFILE_PREFIX: &str = "fmess-";
 pub const FMESS_POPUP_PREFIX: &str = "popup-";
 const MESSAGES_URL: &str = "https://www.facebook.com/messages/";
+
+#[derive(Debug, Clone, Default, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+struct FbProfilesDiskMap {
+    /// `fb_user_id` -> `profile_key` (`"default"` or `"uid-1000..."` / `"new-..."`)
+    #[serde(default)]
+    uid_to_profile: HashMap<String, String>,
+    /// `profile_key` -> `fb_user_id`
+    #[serde(default)]
+    profile_to_uid: HashMap<String, String>,
+}
+
+static FB_PROFILES_STATE: OnceLock<Mutex<FbProfilesDiskMap>> = OnceLock::new();
+
+fn app_storage_root() -> Option<PathBuf> {
+    #[cfg(target_os = "macos")]
+    {
+        if let Some(home) = std::env::var_os("HOME") {
+            let dir = PathBuf::from(home)
+                .join("Library")
+                .join("Application Support")
+                .join("vn.banana.chat.crm");
+            let _ = std::fs::create_dir_all(&dir);
+            return Some(dir);
+        }
+    }
+    if let Some(local_appdata) = std::env::var_os("LOCALAPPDATA").or_else(|| std::env::var_os("APPDATA")) {
+        let dir = PathBuf::from(local_appdata).join("vn.banana.chat.crm");
+        let _ = std::fs::create_dir_all(&dir);
+        return Some(dir);
+    }
+    None
+}
+
+fn profiles_map_file() -> Option<PathBuf> {
+    Some(app_storage_root()?.join("fb-profiles-map.json"))
+}
+
+fn load_profiles_map_from_disk() -> FbProfilesDiskMap {
+    let Some(path) = profiles_map_file() else {
+        return FbProfilesDiskMap::default();
+    };
+    let Ok(raw) = std::fs::read_to_string(path) else {
+        return FbProfilesDiskMap::default();
+    };
+    serde_json::from_str::<FbProfilesDiskMap>(&raw).unwrap_or_default()
+}
+
+fn save_profiles_map_to_disk(state: &FbProfilesDiskMap) {
+    if let Some(path) = profiles_map_file() {
+        if let Ok(json) = serde_json::to_string_pretty(state) {
+            let _ = std::fs::write(path, json);
+        }
+    }
+}
+
+fn profiles_mutex() -> &'static Mutex<FbProfilesDiskMap> {
+    FB_PROFILES_STATE.get_or_init(|| Mutex::new(load_profiles_map_from_disk()))
+}
+
+fn sanitize_profile_key(raw: &str) -> String {
+    let s: String = raw
+        .chars()
+        .filter(|c| c.is_ascii_alphanumeric() || *c == '-' || *c == '_')
+        .take(48)
+        .collect();
+    if s.is_empty() {
+        "default".to_string()
+    } else {
+        s
+    }
+}
+
+pub fn is_fmess_profile_window(label: &str) -> bool {
+    label == FMESS_WINDOW_LABEL || label.starts_with(FMESS_PROFILE_PREFIX)
+}
+
+fn profile_key_from_window_label(label: &str) -> Option<String> {
+    if label == FMESS_WINDOW_LABEL {
+        Some("default".to_string())
+    } else if let Some(rest) = label.strip_prefix(FMESS_PROFILE_PREFIX) {
+        Some(sanitize_profile_key(rest))
+    } else {
+        None
+    }
+}
+
+pub fn window_label_for_profile_key(profile_key: &str) -> String {
+    if profile_key == "default" {
+        FMESS_WINDOW_LABEL.to_string()
+    } else {
+        format!("{}{}", FMESS_PROFILE_PREFIX, sanitize_profile_key(profile_key))
+    }
+}
+
+fn data_directory_for_profile_key(profile_key: &str) -> Option<PathBuf> {
+    if profile_key == "default" {
+        return None; // Default window keeps root WebView storage so current primary session stays logged in
+    }
+    let dir = app_storage_root()?
+        .join("fb-profiles")
+        .join(sanitize_profile_key(profile_key));
+    let _ = std::fs::create_dir_all(&dir);
+    Some(dir)
+}
+
+/// Persistently binds `fb_user_id <-> profile_key` on disk whenever a Personal FB session loads `/messages/`.
+/// If a profile window switched to a new FB user, unbinds the old UID so clicking the old UID will open its own clean profile!
+pub fn register_fmess_window_owner(fb_user_id: &str, window_label: &str) {
+    let uid = fb_user_id.trim().trim_start_matches("fbuser:");
+    let Some(profile_key) = profile_key_from_window_label(window_label) else {
+        return;
+    };
+    if uid.is_empty() {
+        return;
+    }
+
+    let mut guard = profiles_mutex().lock().unwrap_or_else(|p| p.into_inner());
+    let mut changed = false;
+
+    if let Some(prev_uid) = guard.profile_to_uid.get(&profile_key).cloned() {
+        if prev_uid != uid {
+            if guard.uid_to_profile.get(&prev_uid).map(|s| s.as_str()) == Some(profile_key.as_str()) {
+                guard.uid_to_profile.remove(&prev_uid);
+            }
+            changed = true;
+        }
+    }
+
+    if guard.profile_to_uid.get(&profile_key).map(|s| s.as_str()) != Some(uid) {
+        guard.profile_to_uid.insert(profile_key.clone(), uid.to_string());
+        changed = true;
+    }
+    if guard.uid_to_profile.get(uid).map(|s| s.as_str()) != Some(profile_key.as_str()) {
+        guard.uid_to_profile.insert(uid.to_string(), profile_key);
+        changed = true;
+    }
+
+    if changed {
+        save_profiles_map_to_disk(&guard);
+    }
+}
+
+pub fn lookup_fmess_window_for_uid(fb_user_id: Option<&str>) -> Option<String> {
+    let uid = fb_user_id?.trim().trim_start_matches("fbuser:");
+    if uid.is_empty() {
+        return None;
+    }
+    let guard = profiles_mutex().lock().unwrap_or_else(|p| p.into_inner());
+    let profile_key = guard.uid_to_profile.get(uid)?;
+    Some(window_label_for_profile_key(profile_key))
+}
+
+fn resolve_or_allocate_profile_key(slot: u32, fb_user_id: Option<&str>, force_new: bool) -> (String, String) {
+    let clean_uid = fb_user_id
+        .map(|s| s.trim().trim_start_matches("fbuser:"))
+        .unwrap_or("");
+
+    let mut guard = profiles_mutex().lock().unwrap_or_else(|p| p.into_inner());
+
+    // 1. Explicit "Add brand-new Personal FB account" button (`force_new` or `slot >= 2` with empty UID)
+    if force_new || (clean_uid.is_empty() && slot >= 2) {
+        let now = SystemTime::now()
+            .duration_since(UNIX_EPOCH)
+            .map_or(1, |d| d.as_secs());
+        let key = format!("new-{}", now);
+        let title = "📘 Thêm Nick Facebook Cá nhân mới (Hồ sơ Cookie & E2EE Độc Lập)".to_string();
+        return (key, title);
+    }
+
+    // 2. Opening a SPECIFIC Personal FB account by UID (`100049319832441` Thắm Nguyễn, `61553019283972` Duong Phan, ...)
+    if !clean_uid.is_empty() {
+        if let Some(existing_key) = guard.uid_to_profile.get(clean_uid).cloned() {
+            let owner_matches = guard
+                .profile_to_uid
+                .get(&existing_key)
+                .map(|u| u == clean_uid)
+                .unwrap_or(true);
+            if owner_matches {
+                let title = format!("📘 Messenger Cá nhân — UID {} (E2EE & Nghe gọi)", clean_uid);
+                return (existing_key, title);
+            }
+        }
+
+        // Not yet mapped on disk: if `"default"` has NO known owner yet AND no other UID claims `"default"`, let the very first clicked UID claim `"default"`;
+        // OTHERWISE give this UID its own dedicated `uid-{clean_uid}` folder so two accounts NEVER share cookies!
+        let default_owner = guard.profile_to_uid.get("default").cloned();
+        let chosen_key = if default_owner.is_none() && guard.uid_to_profile.is_empty() {
+            "default".to_string()
+        } else {
+            format!("uid-{}", sanitize_profile_key(clean_uid))
+        };
+
+        guard.uid_to_profile.insert(clean_uid.to_string(), chosen_key.clone());
+        guard.profile_to_uid.insert(chosen_key.clone(), clean_uid.to_string());
+        save_profiles_map_to_disk(&guard);
+
+        let title = format!("📘 Messenger Cá nhân — UID {} (Hồ sơ độc lập)", clean_uid);
+        return (chosen_key, title);
+    }
+
+    // 3. Generic `Alt+M` / primary Messenger button
+    (
+        "default".to_string(),
+        "📘 Banana Messenger Cá nhân — E2EE & Nghe gọi (Alt+M)".to_string(),
+    )
+}
 
 const APP_HOSTS: &[&str] = &[
     "messenger.com",
@@ -140,8 +353,7 @@ fn configure_fmess_webview<'a>(
     app: &AppHandle,
 ) -> WebviewWindowBuilder<'a, Wry, AppHandle> {
     let popup_app = app.clone();
-    #[allow(unused_mut)]
-    let mut b = builder
+    builder
         .initialization_script(FMESS_INJECT_SCRIPT)
         .on_page_load(|window, payload| {
             if matches!(payload.event(), PageLoadEvent::Started) && should_leave_feed(payload.url())
@@ -151,13 +363,7 @@ fn configure_fmess_webview<'a>(
         })
         .on_navigation(|url| allow_fb_navigation(url))
         .on_new_window(move |url, features| open_call_or_media_popup(&popup_app, url, features))
-        .disable_drag_drop_handler();
-
-    #[cfg(target_os = "windows")]
-    {
-        b = b.additional_browser_args("--disable-features=CalculateNativeWinOcclusion");
-    }
-    b
+        .disable_drag_drop_handler()
 }
 
 fn open_call_or_media_popup(
@@ -194,7 +400,19 @@ fn open_call_or_media_popup(
 }
 
 pub fn open_or_focus_personal_messenger(app: &AppHandle) {
-    if let Some(existing) = app.get_webview_window(FMESS_WINDOW_LABEL) {
+    open_or_focus_personal_messenger_slot(app, 1, None, false);
+}
+
+pub fn open_or_focus_personal_messenger_slot(
+    app: &AppHandle,
+    slot: u32,
+    fb_user_id: Option<&str>,
+    force_new: bool,
+) {
+    let (profile_key, title) = resolve_or_allocate_profile_key(slot, fb_user_id, force_new);
+    let label = window_label_for_profile_key(&profile_key);
+
+    if let Some(existing) = app.get_webview_window(&label) {
         let _ = existing.show();
         let _ = existing.unminimize();
         let _ = existing.set_focus();
@@ -204,24 +422,28 @@ pub fn open_or_focus_personal_messenger(app: &AppHandle) {
     // Spawn off the synchronous IPC/menu thread to prevent Windows WebView2 creation deadlock
     let app_clone = app.clone();
     tauri::async_runtime::spawn(async move {
-        if let Some(existing) = app_clone.get_webview_window(FMESS_WINDOW_LABEL) {
+        if let Some(existing) = app_clone.get_webview_window(&label) {
             let _ = existing.show();
             let _ = existing.unminimize();
             let _ = existing.set_focus();
             return;
         }
 
-        let builder = WebviewWindowBuilder::new(
+        let mut builder = WebviewWindowBuilder::new(
             &app_clone,
-            FMESS_WINDOW_LABEL,
+            &label,
             WebviewUrl::External(messages_url()),
         )
-        .title("📘 Banana Messenger Cá nhân — E2EE & Nghe gọi (Alt+M)")
+        .title(&title)
         .inner_size(1120.0, 760.0)
         .min_inner_size(460.0, 560.0)
         .center()
         .resizable(true)
         .decorations(true);
+
+        if let Some(profile_dir) = data_directory_for_profile_key(&profile_key) {
+            builder = builder.data_directory(profile_dir);
+        }
 
         if let Ok(win) = configure_fmess_webview(builder, &app_clone).build() {
             let _ = win.set_icon(crate::render_chat_tray_icon(0));
@@ -257,9 +479,17 @@ pub fn focus_thread_in_personal_messenger(app: &AppHandle, thread_id: &str) {
     }
 }
 
-pub fn dispatch_reply_to_personal_messenger(app: &AppHandle, thread_id: &str, text: &str) -> bool {
-    let Some(win) = app.get_webview_window(FMESS_WINDOW_LABEL) else {
-        open_or_focus_personal_messenger(app);
+pub fn dispatch_reply_to_personal_messenger(
+    app: &AppHandle,
+    thread_id: &str,
+    text: &str,
+    fb_user_id: Option<&str>,
+) -> bool {
+    let target_label = lookup_fmess_window_for_uid(fb_user_id)
+        .unwrap_or_else(|| FMESS_WINDOW_LABEL.to_string());
+
+    let Some(win) = app.get_webview_window(&target_label) else {
+        open_or_focus_personal_messenger_slot(app, 1, fb_user_id, false);
         return false;
     };
     let Ok(tid_json) = serde_json::to_string(thread_id) else {
