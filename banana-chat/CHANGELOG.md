@@ -4,6 +4,40 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.13] - 2026-12-04
+
+### Fixed & Improved — Sửa cập nhật Desktop 1-Click, Popup tự tắt & Tối giản ô soạn tin + Header WhatsApp Mobile
+- **Ứng dụng Máy tính (`Banana-Chat.exe` / `.dmg` v1.3.6)**: Cấp quyền gọi lệnh `get_desktop_app_info` & `install_desktop_update` trong Tauri manifest, bổ sung tên miền `*.stepwell.vn` vào danh sách tin cậy, đồng thời khắc phục triệt để lỗi Popup thông báo không tự đóng sau 5 giây trên Windows (đồng bộ `show()`/`hide()` trên UI thread & thanh đếm ngược mượt mà).
+- **Tách riêng phiên bản Máy chủ (`v1.3.13`) & Ứng dụng Máy tính (`v1.3.6`)**: Trang Cập nhật hệ thống hiển thị đúng số phiên bản từng thành phần; tài khoản nhân viên chỉ thấy phiên bản máy chủ & thẻ ứng dụng máy tính (ẩn ô quản trị & dòng cấu hình `.env`).
+- **Ô gõ tin nhắn 1 hàng & placeholder đầy đủ trên Zalo / WhatsApp / Facebook**: Thanh công cụ trên cùng cố định 1 hàng, ẩn icon phụ trên điện thoại; placeholder ngắn gọn `Gõ tin nhắn… (gõ "/" chèn mẫu)` không bị cắt dòng.
+- **Tối giản thanh trên cùng hội thoại WhatsApp & Facebook trên điện thoại**: Chuyển 4 nút (`Tự dịch`, `Đồng bộ`, `Gọi`, `Tắt TB`) thành nút icon vuông gọn gàng, ẩn nhãn dài tránh đè chữ trên màn hình nhỏ.
+
+---
+
+## [1.3.12] - 2026-12-04
+
+### Improved - Giao diện điện thoại gọn hơn, tập trung xem và trả lời tin nhắn
+- Bỏ nút quản lý kết nối kênh (mở trang Cài đặt dành cho máy tính) khỏi thanh trên cùng của ứng dụng điện thoại.
+- Nút **Tin nhắn mới** trên điện thoại nằm ngay sau ô tìm kiếm cùng một hàng thay vì chiếm riêng một dòng.
+
+---
+
+## [1.3.11] - 2026-12-04
+
+### Fixed - Điện thoại đăng nhập tài khoản nhân viên vẫn nhận thông báo đẩy của tài khoản admin trước đó
+- Thiết bị nhận thông báo đẩy nay được **gỡ khỏi tài khoản cũ ngay khi đăng xuất** và **đăng ký lại cho tài khoản mới ngay khi đăng nhập** (trước đây cờ đồng bộ chỉ chạy 1 lần mỗi phiên nên đổi tài khoản trong cùng phiên giữ nguyên thiết bị của admin).
+- Máy chủ vốn đã lọc đúng theo quyền nick (chủ nick, admin, người được cấp quyền, trưởng phòng); lỗi nằm ở việc gắn thiết bị với sai người dùng.
+
+---
+
+## [1.3.10] - 2026-12-03
+
+### Fixed - Nhân viên được cấp quyền nick không còn bị báo 'Bạn không có quyền thao tác trên nick này' khi gắn nhãn Zalo; chiến dịch đã hủy gửi tiếp được
+- Gắn/đồng bộ nhãn Zalo (`labels/assign-thread`, `labels/touch`) nay cho phép mọi nhân viên có quyền xem/chat nick (ZaloAccountAccess), không chỉ chủ nick hoặc admin.
+- Chiến dịch đã hủy còn khách đang chờ có nút **Tiếp tục gửi phần còn lại**; hủy/tạm dừng luôn đồng bộ lại bộ đếm từ danh sách khách.
+
+---
+
 ## [1.3.9] - 2026-12-03
 
 ### Fixed — Giữ nguyên lựa chọn `groupIds = []` khi khôi phục chiến dịch cũ
