@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-04T10:22:40.087Z",
+  "updatedAt": "2026-12-04T10:23:27.666Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -71,15 +71,17 @@
     },
     "live-class": {
       "appCode": "live-class",
-      "appName": "LIVE-CLASS Lớp Học AI 34 Môn",
-      "tier": "FREE",
-      "latestVersion": "1.0.0",
-      "releaseDate": "2026-11-23",
-      "tag": "liveclass-v1.0.0",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveclass-v1.0.0/Lop-Hoc-AI-34-Mon-Setup-v1.0.exe",
+      "appName": "Lớp Học Vui Nhộn AI",
+      "tier": "FREE_0D",
+      "latestVersion": "1.0.1",
+      "releaseDate": "2026-12-04",
+      "tag": "liveclass-v1.0.1",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveclass-v1.0.1/Lop-Hoc-AI-34-Mon-Setup-v1.0.1.exe",
       "patchUrl": "",
       "requiresFullInstaller": true,
-      "releaseNotes": "Phiên bản v1.0.0: Bộ cài đặt Windows 1-Click (.EXE · Port 3006 · Miễn Phí 0đ)."
+      "releaseNotes": "Phiên bản v1.0.1 (Miễn phí 0đ · Port 3006 · Windows .EXE): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy, count/total Like & RoomUser).",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveclass-v1.0.1/Lop-Hoc-AI-34-Mon-Setup-v1.0.1.exe",
+      "updatedAt": "2026-12-04T10:23:27.666Z"
     },
     "live-ban-do": {
       "appCode": "live-ban-do",
@@ -429,15 +431,17 @@
   },
   "live-class": {
     "appCode": "live-class",
-    "appName": "LIVE-CLASS Lớp Học AI 34 Môn",
-    "tier": "FREE",
-    "latestVersion": "1.0.0",
-    "releaseDate": "2026-11-23",
-    "tag": "liveclass-v1.0.0",
-    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveclass-v1.0.0/Lop-Hoc-AI-34-Mon-Setup-v1.0.exe",
+    "appName": "Lớp Học Vui Nhộn AI",
+    "tier": "FREE_0D",
+    "latestVersion": "1.0.1",
+    "releaseDate": "2026-12-04",
+    "tag": "liveclass-v1.0.1",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveclass-v1.0.1/Lop-Hoc-AI-34-Mon-Setup-v1.0.1.exe",
     "patchUrl": "",
     "requiresFullInstaller": true,
-    "releaseNotes": "Phiên bản v1.0.0: Bộ cài đặt Windows 1-Click (.EXE · Port 3006 · Miễn Phí 0đ)."
+    "releaseNotes": "Phiên bản v1.0.1 (Miễn phí 0đ · Port 3006 · Windows .EXE): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy, count/total Like & RoomUser).",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveclass-v1.0.1/Lop-Hoc-AI-34-Mon-Setup-v1.0.1.exe",
+    "updatedAt": "2026-12-04T10:23:27.666Z"
   },
   "live-ban-do": {
     "appCode": "live-ban-do",
