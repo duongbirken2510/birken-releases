@@ -4,6 +4,16 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.14] - 2026-12-04
+
+### Improved — Thay hàng chip tag bị khuất bằng nút lọc `🏷 Nhãn ▾` xổ danh sách dọc có tìm kiếm
+- **Component lọc nhãn dùng chung (`TagFilterDropdown.vue`) trên Zalo, WhatsApp và Facebook**:
+  - Đặt gọn ngay cạnh ô Tìm kiếm (bỏ hẳn hàng chip ngang bị cắt chữ, tiết kiệm thêm 1 tầng chiều cao ở đầu cột hội thoại).
+  - Bấm vào xổ danh sách dọc đầy đủ mọi nhãn (hiển thị đúng tên đẹp + emoji + chấm màu từ bảng nhãn v2 & Zalo thay vì mã slug thô), tích hợp ô tìm kiếm không dấu tức thì và điều hướng phím mũi tên.
+  - Khi đang chọn lọc 1 nhãn, nút chuyển sang dạng thẻ màu nổi bật kèm nút `✕` để bỏ lọc trong 1 chạm.
+
+---
+
 ## [1.3.13] - 2026-12-04
 
 ### Fixed & Improved — Sửa cập nhật Desktop 1-Click, Popup tự tắt & Tối giản ô soạn tin + Header WhatsApp Mobile
