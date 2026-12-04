@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-04T10:18:19.463Z",
+  "updatedAt": "2026-12-04T10:19:28.419Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -337,6 +337,20 @@
       "requiresFullInstaller": true,
       "releaseNotes": "Phiên bản v2.0.1 (Miễn phí 0đ · Windows 1-Click .EXE): Khắc phục triệt để lỗi mất tên & ảnh đại diện người xem trên TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser) trên cả kết nối trực tiếp lẫn TikFinity Bridge.",
       "updatedAt": "2026-12-04T10:13:59.945Z"
+    },
+    "vua-chinh-ta": {
+      "appCode": "vua-chinh-ta",
+      "appName": "Vua Chính Tả Tiếng Việt",
+      "tier": "FREE_0D",
+      "latestVersion": "1.0.1",
+      "releaseDate": "2026-12-04",
+      "tag": "chinhta-v1.0.1",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chinhta-v1.0.1/Vua-Chinh-Ta-Setup-v1.0.1.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chinhta-v1.0.1/Vua-Chinh-Ta-Setup-v1.0.1.exe",
+      "patchUrl": "",
+      "requiresFullInstaller": true,
+      "releaseNotes": "Phiên bản v1.0.1 (Miễn phí 0đ · Windows .EXE): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy, count/total Like & RoomUser).",
+      "updatedAt": "2026-12-04T10:19:28.419Z"
     }
   },
   "ai-livestream": {
@@ -659,5 +673,19 @@
     "requiresFullInstaller": true,
     "releaseNotes": "Phiên bản v2.0.1 (Miễn phí 0đ · Windows 1-Click .EXE): Khắc phục triệt để lỗi mất tên & ảnh đại diện người xem trên TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser) trên cả kết nối trực tiếp lẫn TikFinity Bridge.",
     "updatedAt": "2026-12-04T10:13:59.945Z"
+  },
+  "vua-chinh-ta": {
+    "appCode": "vua-chinh-ta",
+    "appName": "Vua Chính Tả Tiếng Việt",
+    "tier": "FREE_0D",
+    "latestVersion": "1.0.1",
+    "releaseDate": "2026-12-04",
+    "tag": "chinhta-v1.0.1",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chinhta-v1.0.1/Vua-Chinh-Ta-Setup-v1.0.1.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/chinhta-v1.0.1/Vua-Chinh-Ta-Setup-v1.0.1.exe",
+    "patchUrl": "",
+    "requiresFullInstaller": true,
+    "releaseNotes": "Phiên bản v1.0.1 (Miễn phí 0đ · Windows .EXE): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy, count/total Like & RoomUser).",
+    "updatedAt": "2026-12-04T10:19:28.419Z"
   }
 }
