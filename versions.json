@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-04T10:15:41.932Z",
+  "updatedAt": "2026-12-04T10:16:32.914Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -93,17 +93,19 @@
     },
     "live-worldmap-3d": {
       "appCode": "live-worldmap-3d",
-      "appName": "Năm Châu Bốn Bể 3D · World Earth Live",
+      "appName": "Khám Phá Địa Cầu 3D",
       "tier": "FREE_0D",
-      "latestVersion": "1.0.0",
-      "releaseDate": "2026-11-26",
-      "tag": "worldmap3d-v1.0.0",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/worldmap3d-v1.0.0/Nam-Chau-Bon-Be-3D-Setup-v1.0.0.exe",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/worldmap3d-v1.0.0/worldmap3d-patch-v1.0.0.zip",
-      "patchSha256": "4157551ba37d99f5b791a6cf77db8d530187e25381758d1df5dbb312b9edadc7",
+      "latestVersion": "1.0.1",
+      "releaseDate": "2026-12-04",
+      "tag": "worldmap3d-v1.0.1",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/worldmap3d-v1.0.1/Nam-Chau-Bon-Be-3D-Setup-v1.0.1.exe",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/worldmap3d-v1.0.1/worldmap3d-patch-v1.0.1.zip",
+      "patchSha256": "979e01fe3f743d81db7bc8513ae8f1e11ec87ea61e9e6e9c900a1ac29ae40e3f",
       "requiresFullInstaller": false,
-      "releaseNotes": "Phiên bản v1.0.0: Bộ cài đặt Windows 1-Click Năm Châu Bốn Bể 3D (249.2 MB · Port 4017 · Miễn Phí 0đ · Quả Địa Cầu Vệ Tinh Google Earth · 195 Quốc Gia & Mọi Thành Phố · 644 MP3 Offline + System Tray Guardian v2).",
-      "updatedAt": "2026-11-26T17:53:56.817Z"
+      "releaseNotes": "Phiên bản v1.0.1 (Miễn phí 0đ · Port 4017 · Windows .EXE + Hot-Patch OTA): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy, count/total Like & RoomUser).",
+      "updatedAt": "2026-12-04T10:16:32.914Z",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/worldmap3d-v1.0.1/Nam-Chau-Bon-Be-3D-Setup-v1.0.1.exe",
+      "patchSizeBytes": 4222568
     },
     "dem-ke-chuyen-ma": {
       "appCode": "dem-ke-chuyen-ma",
@@ -424,17 +426,19 @@
   },
   "live-worldmap-3d": {
     "appCode": "live-worldmap-3d",
-    "appName": "Năm Châu Bốn Bể 3D · World Earth Live",
+    "appName": "Khám Phá Địa Cầu 3D",
     "tier": "FREE_0D",
-    "latestVersion": "1.0.0",
-    "releaseDate": "2026-11-26",
-    "tag": "worldmap3d-v1.0.0",
-    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/worldmap3d-v1.0.0/Nam-Chau-Bon-Be-3D-Setup-v1.0.0.exe",
-    "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/worldmap3d-v1.0.0/worldmap3d-patch-v1.0.0.zip",
-    "patchSha256": "4157551ba37d99f5b791a6cf77db8d530187e25381758d1df5dbb312b9edadc7",
+    "latestVersion": "1.0.1",
+    "releaseDate": "2026-12-04",
+    "tag": "worldmap3d-v1.0.1",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/worldmap3d-v1.0.1/Nam-Chau-Bon-Be-3D-Setup-v1.0.1.exe",
+    "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/worldmap3d-v1.0.1/worldmap3d-patch-v1.0.1.zip",
+    "patchSha256": "979e01fe3f743d81db7bc8513ae8f1e11ec87ea61e9e6e9c900a1ac29ae40e3f",
     "requiresFullInstaller": false,
-    "releaseNotes": "Phiên bản v1.0.0: Bộ cài đặt Windows 1-Click Năm Châu Bốn Bể 3D (249.2 MB · Port 4017 · Miễn Phí 0đ · Quả Địa Cầu Vệ Tinh Google Earth · 195 Quốc Gia & Mọi Thành Phố · 644 MP3 Offline + System Tray Guardian v2).",
-    "updatedAt": "2026-11-26T17:53:56.817Z"
+    "releaseNotes": "Phiên bản v1.0.1 (Miễn phí 0đ · Port 4017 · Windows .EXE + Hot-Patch OTA): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy, count/total Like & RoomUser).",
+    "updatedAt": "2026-12-04T10:16:32.914Z",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/worldmap3d-v1.0.1/Nam-Chau-Bon-Be-3D-Setup-v1.0.1.exe",
+    "patchSizeBytes": 4222568
   },
   "dem-ke-chuyen-ma": {
     "appCode": "dem-ke-chuyen-ma",
