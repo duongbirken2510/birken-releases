@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-05T16:20:30.455Z",
+  "updatedAt": "2026-12-05T17:10:31.309Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -365,6 +365,36 @@
       "requiresFullInstaller": true,
       "releaseNotes": "Phiên bản v2.0.1 (Miễn phí 0đ · Port 3008 · Windows .EXE): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy, count/total Like & RoomUser).",
       "updatedAt": "2026-12-04T10:23:40.802Z"
+    },
+    "live-thanh-pho-tri-thuc": {
+      "appCode": "live-thanh-pho-tri-thuc",
+      "appName": "Thành Phố Tri Thức Pro",
+      "tier": "PRO_99K",
+      "latestVersion": "1.4.0",
+      "releaseDate": "2026-12-05",
+      "tag": "trithuc-v1.4.0",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trithuc-v1.4.0/Thanh-Pho-Tri-Thuc-Setup-v1.4.0.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trithuc-v1.4.0/Thanh-Pho-Tri-Thuc-v1.4.0-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trithuc-v1.4.0/Thanh-Pho-Tri-Thuc-Android-v1.4.0.apk",
+      "patchUrl": "",
+      "requiresFullInstaller": true,
+      "releaseNotes": "Thành Phố Tri Thức 3D Pro v1.4.0 — Game show đố vui A·B·C·D tự động cho TikTok LIVE: 2.011 câu hỏi 9 chủ đề, 25 giọng MC AI VieNeu (Adam bựa) tốc độ 1.1x, 4 video nền theo mùa (Tết Đỏ Thẫm mới). Dùng thử 6 giờ · Bản quyền trọn đời 99K. Windows .EXE · macOS .ZIP (M1–M4/Intel) · Android .APK.",
+      "updatedAt": "2026-12-05T17:10:31.309Z"
+    },
+    "thanh-pho-tri-thuc": {
+      "appCode": "thanh-pho-tri-thuc",
+      "appName": "Thành Phố Tri Thức Pro",
+      "tier": "PRO_99K",
+      "latestVersion": "1.4.0",
+      "releaseDate": "2026-12-05",
+      "tag": "trithuc-v1.4.0",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trithuc-v1.4.0/Thanh-Pho-Tri-Thuc-Setup-v1.4.0.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trithuc-v1.4.0/Thanh-Pho-Tri-Thuc-v1.4.0-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trithuc-v1.4.0/Thanh-Pho-Tri-Thuc-Android-v1.4.0.apk",
+      "patchUrl": "",
+      "requiresFullInstaller": true,
+      "releaseNotes": "Thành Phố Tri Thức 3D Pro v1.4.0 — Game show đố vui A·B·C·D tự động cho TikTok LIVE: 2.011 câu hỏi 9 chủ đề, 25 giọng MC AI VieNeu (Adam bựa) tốc độ 1.1x, 4 video nền theo mùa (Tết Đỏ Thẫm mới). Dùng thử 6 giờ · Bản quyền trọn đời 99K. Windows .EXE · macOS .ZIP (M1–M4/Intel) · Android .APK.",
+      "updatedAt": "2026-12-05T17:10:31.309Z"
     }
   },
   "ai-livestream": {
@@ -734,5 +764,35 @@
     "requiresFullInstaller": true,
     "releaseNotes": "Phiên bản v2.0.1 (Miễn phí 0đ · Port 3008 · Windows .EXE): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy, count/total Like & RoomUser).",
     "updatedAt": "2026-12-04T10:23:40.802Z"
+  },
+  "live-thanh-pho-tri-thuc": {
+    "appCode": "live-thanh-pho-tri-thuc",
+    "appName": "Thành Phố Tri Thức Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.4.0",
+    "releaseDate": "2026-12-05",
+    "tag": "trithuc-v1.4.0",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trithuc-v1.4.0/Thanh-Pho-Tri-Thuc-Setup-v1.4.0.exe",
+    "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trithuc-v1.4.0/Thanh-Pho-Tri-Thuc-v1.4.0-macOS.zip",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trithuc-v1.4.0/Thanh-Pho-Tri-Thuc-Android-v1.4.0.apk",
+    "patchUrl": "",
+    "requiresFullInstaller": true,
+    "releaseNotes": "Thành Phố Tri Thức 3D Pro v1.4.0 — Game show đố vui A·B·C·D tự động cho TikTok LIVE: 2.011 câu hỏi 9 chủ đề, 25 giọng MC AI VieNeu (Adam bựa) tốc độ 1.1x, 4 video nền theo mùa (Tết Đỏ Thẫm mới). Dùng thử 6 giờ · Bản quyền trọn đời 99K. Windows .EXE · macOS .ZIP (M1–M4/Intel) · Android .APK.",
+    "updatedAt": "2026-12-05T17:10:31.309Z"
+  },
+  "thanh-pho-tri-thuc": {
+    "appCode": "thanh-pho-tri-thuc",
+    "appName": "Thành Phố Tri Thức Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.4.0",
+    "releaseDate": "2026-12-05",
+    "tag": "trithuc-v1.4.0",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trithuc-v1.4.0/Thanh-Pho-Tri-Thuc-Setup-v1.4.0.exe",
+    "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trithuc-v1.4.0/Thanh-Pho-Tri-Thuc-v1.4.0-macOS.zip",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/trithuc-v1.4.0/Thanh-Pho-Tri-Thuc-Android-v1.4.0.apk",
+    "patchUrl": "",
+    "requiresFullInstaller": true,
+    "releaseNotes": "Thành Phố Tri Thức 3D Pro v1.4.0 — Game show đố vui A·B·C·D tự động cho TikTok LIVE: 2.011 câu hỏi 9 chủ đề, 25 giọng MC AI VieNeu (Adam bựa) tốc độ 1.1x, 4 video nền theo mùa (Tết Đỏ Thẫm mới). Dùng thử 6 giờ · Bản quyền trọn đời 99K. Windows .EXE · macOS .ZIP (M1–M4/Intel) · Android .APK.",
+    "updatedAt": "2026-12-05T17:10:31.309Z"
   }
 }
