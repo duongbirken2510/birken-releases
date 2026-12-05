@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-05T15:57:41.714Z",
+  "updatedAt": "2026-12-05T16:20:30.455Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -261,19 +261,19 @@
       "appCode": "vua-tu-vung",
       "appName": "Vua Từ Vựng Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.4",
+      "latestVersion": "1.0.5",
       "releaseDate": "2026-12-05",
-      "tag": "vuatuvung-v1.0.4",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.4/Vua-Tu-Vung-Setup-v1.0.4.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.4/Vua-Tu-Vung-Setup-v1.0.4.exe",
-      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.4/Vua-Tu-Vung-v1.0.4-macOS.zip",
-      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.4/Vua-Tu-Vung-Android-v1.0.4.apk",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.4/vuatuvung-patch-v1.0.4.zip",
-      "patchSha256": "7e9e4f30835aa1324bc7102791fc7aecf17c6c57eebd5b22242ccc3c6eb4a282",
-      "patchSizeBytes": 97651179,
+      "tag": "vuatuvung-v1.0.5",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.5/Vua-Tu-Vung-Setup-v1.0.5.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.5/Vua-Tu-Vung-Setup-v1.0.5.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.5/Vua-Tu-Vung-v1.0.5-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.5/Vua-Tu-Vung-Android-v1.0.5.apk",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.5/vuatuvung-patch-v1.0.5.zip",
+      "patchSha256": "96057d6eb20979c195fd310170420b740d8a6dbc88179c1fca7651265e593f02",
+      "patchSizeBytes": 97657701,
       "requiresFullInstaller": false,
-      "releaseNotes": "Phiên bản v1.0.4: Nâng cấp hệ thống phát giọng WebAudio AudioBufferSourceNode 24/7 (triệt tiêu lỗi tràn WebMediaPlayer sau >1 giờ LIVE trên OBS/TikTok LIVE Studio), khóa cứng kiểm tra gói giọng ngôn ngữ trên Windows/macOS/Android (chống nhảy giọng Microsoft David), dự phòng chéo Edge <-> Google (tw-ob/gtx) chặn HTML CAPTCHA và gia cố lá chắn chống Spam OCR.",
-      "updatedAt": "2026-12-05T15:48:14.167Z"
+      "releaseNotes": "Phiên bản v1.0.5: Bổ sung Bộ chọn 25 giọng đọc VieNeu AI v3 Turbo miễn phí (Adam bựa, Trúc Ly, Thiện Minh, Hải Đăng, Thùy Dung...) + Nam Minh / Hoài My / Chị Google và 3 giọng phát âm Tiếng Anh bản xứ (Ava US, Andrew US, Sonia UK), kết hợp chuẩn WebAudio AudioBufferSourceNode bền bỉ 24/7.",
+      "updatedAt": "2026-12-05T16:20:30.455Z"
     },
     "live-airport": {
       "appCode": "live-airport",
