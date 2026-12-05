@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-05T15:45:14.830Z",
+  "updatedAt": "2026-12-05T15:48:14.167Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -265,21 +265,19 @@
       "appCode": "vua-tu-vung",
       "appName": "Vua Từ Vựng Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.3",
-      "releaseDate": "2026-12-04",
-      "tag": "vuatuvung-v1.0.3",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.3/Vua-Tu-Vung-Setup-v1.0.3.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.3/Vua-Tu-Vung-Setup-v1.0.3.exe",
-      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.3/Vua-Tu-Vung-v1.0.3-macOS.zip",
-      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.3/Vua-Tu-Vung-Android-v1.0.3.apk",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.3/vuatuvung-patch-v1.0.3.zip",
-      "patchSha256": "636cd620576026aac0c46ff891c1466721f0c808ee7eb531feb4e96c25cac17f",
-      "patchSizeBytes": 90744745,
+      "latestVersion": "1.0.4",
+      "releaseDate": "2026-12-05",
+      "tag": "vuatuvung-v1.0.4",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.4/Vua-Tu-Vung-Setup-v1.0.4.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.4/Vua-Tu-Vung-Setup-v1.0.4.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.4/Vua-Tu-Vung-v1.0.4-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.4/Vua-Tu-Vung-Android-v1.0.4.apk",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.4/vuatuvung-patch-v1.0.4.zip",
+      "patchSha256": "7e9e4f30835aa1324bc7102791fc7aecf17c6c57eebd5b22242ccc3c6eb4a282",
+      "patchSizeBytes": 97651179,
       "requiresFullInstaller": false,
-      "releaseNotes": "Phiên bản v1.0.3: Bảo mật Runtime AES-256-GCM chống dịch ngược, khởi động nhanh 0.2s, xác thực hạn mức dùng thử Ed25519 trực tuyến (tối đa 3 game dùng thử / khách) và đồng bộ TikTok Protobuf v3.",
-      "updatedAt": "2026-12-04T17:00:26.233Z",
-      "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.3/Vua-Tu-Vung-v1.0.3-macOS.zip",
-      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.3/Vua-Tu-Vung-Android-v1.0.3.apk"
+      "releaseNotes": "Phiên bản v1.0.4: Nâng cấp hệ thống phát giọng WebAudio AudioBufferSourceNode 24/7 (triệt tiêu lỗi tràn WebMediaPlayer sau >1 giờ LIVE trên OBS/TikTok LIVE Studio), khóa cứng kiểm tra gói giọng ngôn ngữ trên Windows/macOS/Android (chống nhảy giọng Microsoft David), dự phòng chéo Edge <-> Google (tw-ob/gtx) chặn HTML CAPTCHA và gia cố lá chắn chống Spam OCR.",
+      "updatedAt": "2026-12-05T15:48:14.167Z"
     },
     "live-airport": {
       "appCode": "live-airport",
