@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-06T08:10:00.293Z",
+  "updatedAt": "2026-12-06T09:28:11.540Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -212,11 +212,11 @@
       "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveprinter-v1.0.1/Tiem-Anh-Live-Printer-Setup-v1.0.1.exe",
       "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveprinter-v1.0.1/Tiem-Anh-Live-Printer-v1.0.1-macOS.zip",
       "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveprinter-v1.0.1/liveprinter-patch-v1.0.1.zip",
-      "patchSha256": "d804c1206693990e846de8ced34fab194f897369638fa475cc721bc18bb38097",
-      "patchSizeBytes": 2816598,
+      "patchSha256": "5bfc0db6dc13621e29df687aa907c9813f6c0875a3bd0b47b873ccac48d21cb8",
+      "patchSizeBytes": 2833262,
       "requiresFullInstaller": false,
-      "releaseNotes": "Phiên bản v1.0.1 (Miễn phí 0đ · Port 4029 · Windows .EXE, macOS .ZIP 0755 & Hot-Patch OTA): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + /api/avatar-proxy, count/total Like & RoomUser).",
-      "updatedAt": "2026-12-04T10:18:19.463Z",
+      "releaseNotes": "v1.0.1: Khắc phục triệt để lỗi hiển thị Avatar TikTok (.HEIC/CDN Proxy/OBS CORS) + chuẩn hóa WebAudio 24/7 & VieNeu-TTS.",
+      "updatedAt": "2026-12-06T09:28:11.540Z",
       "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveprinter-v1.0.1/Tiem-Anh-Live-Printer-v1.0.1-macOS.zip"
     },
     "dai-su-viet-nam": {
