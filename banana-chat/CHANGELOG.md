@@ -4,6 +4,19 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.15] - 2026-12-06
+
+### Improved — Khay lưu tạm ảnh & tệp đính kèm trước khi gửi (kiểu Zalo PC) đồng bộ cả 3 kênh
+- **Khay đính kèm tạm thời (`StagedMediaTray.vue` + `use-staged-media.ts`)**:
+  - Áp dụng cho cả 3 thao tác đầu vào: Dán ảnh/tệp từ Clipboard (`Ctrl+V` / `Cmd+V`), Kéo-thả trực tiếp vào khung chat, và nút Chọn ảnh / Chọn tệp.
+  - Hiển thị số lượng đính kèm (`3 ảnh`, `2 ảnh · 1 tệp`), nút `Xoá tất cả`, dải thumbnail `64×64px` (bấm vào xem phóng to kiểm tra trước khi gửi), thẻ tài liệu PDF/Word/Excel/ZIP, nút `✕` bỏ lẻ từng mục và ô `[ + ]` thêm tệp mới.
+  - Nháp đính kèm được lưu riêng cho từng cuộc trò chuyện (chuyển sang khách khác không mất ảnh đang chờ) và tự động giải phóng bộ nhớ sau khi gửi/xóa.
+- **Đồng bộ xuyên suốt Zalo, WhatsApp & Facebook trên Web, Ứng dụng Máy tính và Điện thoại**:
+  - Nhấn `Enter` hoặc nút Gửi `➤` sẽ gửi đồng thời toàn bộ ảnh/tệp đang lưu tạm (gom thành album trên Zalo) cùng nội dung văn bản đang gõ.
+  - Sửa lỗi mất nội dung văn bản khi vừa gõ chữ vừa gửi tệp đính kèm trên kênh Facebook Messenger.
+
+---
+
 ## [1.3.14] - 2026-12-04
 
 ### Improved — Thay hàng chip tag bị khuất bằng nút lọc `🏷 Nhãn ▾` xổ danh sách dọc có tìm kiếm
