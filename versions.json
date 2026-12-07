@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-07T15:04:34.737Z",
+  "updatedAt": "2026-12-07T15:14:30.838Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -410,6 +410,26 @@
       "patchSha256": "8b3e9e66786706a3d1d9dad5ce75483940b1f546e9f019215e71fe75134972fe",
       "requiresFullInstaller": false,
       "releaseNotes": "Đại Chiến Mèo vs Chó Pro v1.0.0 — Song Tướng Đấu Chưởng 5 Chiêu, Gói B Vinh Danh Avatar, 4 Chế Độ Tự Cân Phòng LIVE & Đa Nền Tảng Win/Mac/Android."
+    },
+    "live-thien": {
+      "appCode": "live-thien",
+      "appName": "Hồ Sen Tĩnh Tâm Pro",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-07",
+      "tag": "thien-v1.0.0",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thien-v1.0.0/Ho-Sen-Tinh-Tam-Setup-v1.0.0.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thien-v1.0.0/Ho-Sen-Tinh-Tam-Setup-v1.0.0.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thien-v1.0.0/Ho-Sen-Tinh-Tam-v1.0.0-macOS.zip",
+      "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thien-v1.0.0/Ho-Sen-Tinh-Tam-v1.0.0-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thien-v1.0.0/Ho-Sen-Tinh-Tam-Android-v1.0.0.apk",
+      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thien-v1.0.0/Ho-Sen-Tinh-Tam-Android-v1.0.0.apk",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thien-v1.0.0/thien-patch-v1.0.0.zip",
+      "patchSha256": "1d6bc36ba5efdc76e448795a105f8f7d58bc2468be8da5c82c6ef63e39c58f76",
+      "patchSizeBytes": 20653541,
+      "requiresFullInstaller": false,
+      "releaseNotes": "Bản phát hành v1.0.0 (Port 4037 - Windows .EXE + macOS .ZIP quyền Unix 0755 + Android .APK độc lập - Dùng thử 12h & Trọn đời 99K): Không gian thiền Hồ Sen 360° với 160 lá sen đồng tâm & Cây Đại Thụ Ánh Sáng 9:16, lệnh gõ \"tìm tôi\" quay cận mặt êm ái, quà Finger Heart đổi 16 nhân vật trước/sau, xoay vòng nhạc data/music 3.6s và 2 giọng AI Thiền Tâm Đức (182 câu MP3 0ms) + Ngọc Linh!",
+      "updatedAt": "2026-12-07T15:14:30.838Z"
     }
   },
   "ai-livestream": {
@@ -810,5 +830,25 @@
     "requiresFullInstaller": true,
     "releaseNotes": "Thành Phố Tri Thức 3D Pro v1.4.0 — Game show đố vui A·B·C·D tự động cho TikTok LIVE: 2.011 câu hỏi 9 chủ đề, 25 giọng MC AI VieNeu (Adam bựa) tốc độ 1.1x, 4 video nền theo mùa (Tết Đỏ Thẫm mới). Dùng thử 6 giờ · Bản quyền trọn đời 99K. Windows .EXE · macOS .ZIP (M1–M4/Intel) · Android .APK.",
     "updatedAt": "2026-12-05T17:10:31.309Z"
+  },
+  "live-thien": {
+    "appCode": "live-thien",
+    "appName": "Hồ Sen Tĩnh Tâm Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-07",
+    "tag": "thien-v1.0.0",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thien-v1.0.0/Ho-Sen-Tinh-Tam-Setup-v1.0.0.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thien-v1.0.0/Ho-Sen-Tinh-Tam-Setup-v1.0.0.exe",
+    "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thien-v1.0.0/Ho-Sen-Tinh-Tam-v1.0.0-macOS.zip",
+    "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thien-v1.0.0/Ho-Sen-Tinh-Tam-v1.0.0-macOS.zip",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thien-v1.0.0/Ho-Sen-Tinh-Tam-Android-v1.0.0.apk",
+    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thien-v1.0.0/Ho-Sen-Tinh-Tam-Android-v1.0.0.apk",
+    "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thien-v1.0.0/thien-patch-v1.0.0.zip",
+    "patchSha256": "1d6bc36ba5efdc76e448795a105f8f7d58bc2468be8da5c82c6ef63e39c58f76",
+    "patchSizeBytes": 20653541,
+    "requiresFullInstaller": false,
+    "releaseNotes": "Bản phát hành v1.0.0 (Port 4037 - Windows .EXE + macOS .ZIP quyền Unix 0755 + Android .APK độc lập - Dùng thử 12h & Trọn đời 99K): Không gian thiền Hồ Sen 360° với 160 lá sen đồng tâm & Cây Đại Thụ Ánh Sáng 9:16, lệnh gõ \"tìm tôi\" quay cận mặt êm ái, quà Finger Heart đổi 16 nhân vật trước/sau, xoay vòng nhạc data/music 3.6s và 2 giọng AI Thiền Tâm Đức (182 câu MP3 0ms) + Ngọc Linh!",
+    "updatedAt": "2026-12-07T15:14:30.838Z"
   }
 }
