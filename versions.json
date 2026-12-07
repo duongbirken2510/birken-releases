@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-07T03:15:50.640Z",
+  "updatedAt": "2026-12-07T15:04:34.737Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -396,6 +396,20 @@
       "requiresFullInstaller": true,
       "releaseNotes": "Thành Phố Tri Thức 3D Pro v1.4.0 — Game show đố vui A·B·C·D tự động cho TikTok LIVE: 2.011 câu hỏi 9 chủ đề, 25 giọng MC AI VieNeu (Adam bựa) tốc độ 1.1x, 4 video nền theo mùa (Tết Đỏ Thẫm mới). Dùng thử 6 giờ · Bản quyền trọn đời 99K. Windows .EXE · macOS .ZIP (M1–M4/Intel) · Android .APK.",
       "updatedAt": "2026-12-05T17:10:31.309Z"
+    },
+    "live-dogandcat": {
+      "appName": "Đại Chiến Mèo vs Chó Pro",
+      "latestVersion": "1.0.0",
+      "releasedAt": "2026-12-07T15:04:34.736Z",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/dogcat-v1.0.0/Dai-Chien-Meo-Cho-Setup-v1.0.0.exe",
+      "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/dogcat-v1.0.0/Dai-Chien-Meo-Cho-Setup-v1.0.0.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/dogcat-v1.0.0/Dai-Chien-Meo-Cho-v1.0.0-macOS.zip",
+      "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/dogcat-v1.0.0/Dai-Chien-Meo-Cho-v1.0.0-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/dogcat-v1.0.0/Dai-Chien-Meo-Cho-Android-v1.0.0.apk",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/dogcat-v1.0.0/dogcat-patch-v1.0.0.zip",
+      "patchSha256": "8b3e9e66786706a3d1d9dad5ce75483940b1f546e9f019215e71fe75134972fe",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Đại Chiến Mèo vs Chó Pro v1.0.0 — Song Tướng Đấu Chưởng 5 Chiêu, Gói B Vinh Danh Avatar, 4 Chế Độ Tự Cân Phòng LIVE & Đa Nền Tảng Win/Mac/Android."
     }
   },
   "ai-livestream": {
