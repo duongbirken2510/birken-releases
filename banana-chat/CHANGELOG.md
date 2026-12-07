@@ -4,6 +4,18 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.16] - 2026-12-07
+
+### Added — Hiển thị dải avatar thành viên đã xem tin nhắn trong Nhóm Zalo (chuẩn Zalo gốc)
+- **Dải avatar người đã xem dưới tin nhắn tự gửi cuối cùng (`GroupSeenStrip.vue`)**:
+  - Ghi nhận cộng dồn danh sách thành viên nhóm đã đọc tin (`seenUids`) theo thời gian thực qua WebSocket Zalo và cập nhật trực tiếp lên khung chat không cần tải lại trang.
+  - Hiển thị tối giản ở dưới tin tự gửi cuối cùng (hỗ trợ cả tin nhắn đơn lẫn Album ảnh): tối đa 6 avatar tròn nhỏ (`20×20px`, tự động hiển thị chữ cái đầu màu sắc nếu chưa có ảnh) kèm huy hiệu `+N` khi đông người xem.
+  - Bấm vào dải avatar mở popup gọn **`Đã xem (N)`** liệt kê Tên Zalo + Ảnh đại diện + Thời gian xem (bấm tiếp vào từng thành viên để xem thẻ hồ sơ Zalo / kết bạn).
+- **Tối ưu tra cứu hồ sơ nhóm gộp 1 lượt (`/api/v1/zalo-user-info/batch`)**:
+  - Gộp toàn bộ danh sách UID thành viên chưa có trong cache vào 1 lời gọi `getUserInfo(uids[])` duy nhất kèm bộ đệm 10 phút và đối chiếu dự phòng từ CSDL nội bộ, giảm hơn 90% số lượt gọi lên Zalo.
+
+---
+
 ## [1.3.15] - 2026-12-06
 
 ### Improved — Khay lưu tạm ảnh & tệp đính kèm trước khi gửi (kiểu Zalo PC) đồng bộ cả 3 kênh
