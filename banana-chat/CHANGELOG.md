@@ -4,6 +4,18 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.19] - 2026-12-08
+
+### Added & Improved — Tinh gọn Cột Phải chuẩn Zalo PC 2 Tab (`Hồ sơ` & `Ảnh / File / Link`) cho cả 3 kênh
+- **Tinh gọn tối đa Cột thông tin bên phải (`ChatContactPanel.vue`)**:
+  - Loại bỏ toàn bộ các khối rườm rà, trùng lặp và ít sử dụng: 3 ô điểm màu trên đỉnh (`Lead / Priority / Engagement`), tab `Điểm`, thẻ `Engagement 4 tuần`, `Nhiệt KH`, bộ lọc `Timeline / Hoạt động`, tab `Lịch hẹn`, khối `AI gợi ý / Tóm tắt` ở cột phải và thanh 3 tab tiếng Anh dưới đáy (`PROFILE | MEDIA | FOLLOW-UP`).
+  - Gom gọn Tab **`Hồ sơ`** trong một tầm mắt: Header tinh gọn (Avatar + Tên + UID + Trạng thái phễu), Thông tin liên hệ (`Tên KH`, `SĐT`, `Tên gợi nhớ` đồng bộ Zalo), thẻ **`📦 Liên kết Kho & CRM`**, cảnh báo **`🤝 Cùng chăm`** (chỉ hiện khi có từ 2 nick/nhân viên cùng chăm) và khung **`📝 Ghi chú`** thuần túy.
+- **Ra mắt Tab `Ảnh / File / Link` chuẩn Zalo PC (`ConversationSharedMediaPanel.vue` + `/shared-media`)**:
+  - Phân nhóm theo ngày (`Hôm nay`, `Hôm qua`, `DD/MM/YYYY`) với 3 mục chuyển nhanh: **`Ảnh/Video`** (lưới 3 cột phóng to Lightbox & phát Video trực tiếp), **`File`** (thẻ chứng từ/PDF/Excel/Word kèm dung lượng, tìm kiếm tên file & tải xuống 1 chạm) và **`Link`** (liệt kê toàn bộ liên kết đã gửi kèm sao chép nhanh).
+  - Hỗ trợ đồng bộ trên cả 3 nền tảng (**Zalo, WhatsApp, Facebook**) và mở rộng cột phải cho cả **Hội thoại Nhóm** (tiện tra cứu hóa đơn, chứng từ, tài liệu trong nhóm).
+
+---
+
 ## [1.3.18] - 2026-12-08
 
 ### Added & Improved — Ghim hội thoại cố định thứ tự lên đầu cho cả 3 kênh (Zalo, WhatsApp, Facebook) & đồng bộ 2 chiều Zalo gốc
