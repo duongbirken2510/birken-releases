@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-08T03:29:15.490Z",
+  "updatedAt": "2026-12-08T04:52:52.157Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -357,15 +357,17 @@
       "appCode": "live-boat-racing",
       "appName": "Đua Ghe 34 Tỉnh Thành",
       "tier": "FREE_0D",
-      "latestVersion": "2.0.1",
-      "releaseDate": "2026-12-04",
-      "tag": "boatracing-v2.0.1",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/boatracing-v2.0.1/LIVE-BoatRacing-Tiktok-v2.0.1-Setup.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/boatracing-v2.0.1/LIVE-BoatRacing-Tiktok-v2.0.1-Setup.exe",
-      "patchUrl": "",
-      "requiresFullInstaller": true,
-      "releaseNotes": "Phiên bản v2.0.1 (Miễn phí 0đ · Port 3008 · Windows .EXE): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy, count/total Like & RoomUser).",
-      "updatedAt": "2026-12-04T10:23:40.802Z"
+      "latestVersion": "2.1.0",
+      "releaseDate": "2026-12-08",
+      "tag": "duaghe-v2.1.0",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaghe-v2.1.0/LIVE-BoatRacing-Tiktok-v2.1.0-Setup.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaghe-v2.1.0/LIVE-BoatRacing-Tiktok-v2.1.0-Setup.exe",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaghe-v2.1.0/LIVE-BoatRacing-Tiktok-Android-v2.1.0.apk",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaghe-v2.1.0/live-boat-racing-patch-v2.1.0.zip",
+      "patchSha256": "510275cbf097493a43718621b14a25e14131702cde390e10097adcb2fe6fa305",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Phiên bản v2.1.0 (Miễn phí 100% · Port 3010 · Windows .EXE + Android .APK): Âm thanh WebAudio 24/7 chống mất tiếng + SSD TTS Disk Cache, Song ngữ VI/EN 1-Click, Đại Thủy Triều 200 Tim x2, Pháo hoa 3 Chia sẻ +15m, Lời chúc an toàn 7 chủ đề, SafeAvatar bất tử, System Tray Guardian v2 & Cập nhật nóng 1-Click OTA.",
+      "updatedAt": "2026-12-08T04:52:52.157Z"
     },
     "live-thanh-pho-tri-thuc": {
       "appCode": "live-thanh-pho-tri-thuc",
@@ -813,15 +815,17 @@
     "appCode": "live-boat-racing",
     "appName": "Đua Ghe 34 Tỉnh Thành",
     "tier": "FREE_0D",
-    "latestVersion": "2.0.1",
-    "releaseDate": "2026-12-04",
-    "tag": "boatracing-v2.0.1",
-    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/boatracing-v2.0.1/LIVE-BoatRacing-Tiktok-v2.0.1-Setup.exe",
-    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/boatracing-v2.0.1/LIVE-BoatRacing-Tiktok-v2.0.1-Setup.exe",
-    "patchUrl": "",
-    "requiresFullInstaller": true,
-    "releaseNotes": "Phiên bản v2.0.1 (Miễn phí 0đ · Port 3008 · Windows .EXE): Đồng bộ toàn diện TikTok Protobuf v3 (displayId, idStr, secUid, avatarThumb.urlList + bổ sung /api/avatar-proxy, count/total Like & RoomUser).",
-    "updatedAt": "2026-12-04T10:23:40.802Z"
+    "latestVersion": "2.1.0",
+    "releaseDate": "2026-12-08",
+    "tag": "duaghe-v2.1.0",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaghe-v2.1.0/LIVE-BoatRacing-Tiktok-v2.1.0-Setup.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaghe-v2.1.0/LIVE-BoatRacing-Tiktok-v2.1.0-Setup.exe",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaghe-v2.1.0/LIVE-BoatRacing-Tiktok-Android-v2.1.0.apk",
+    "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/duaghe-v2.1.0/live-boat-racing-patch-v2.1.0.zip",
+    "patchSha256": "510275cbf097493a43718621b14a25e14131702cde390e10097adcb2fe6fa305",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Phiên bản v2.1.0 (Miễn phí 100% · Port 3010 · Windows .EXE + Android .APK): Âm thanh WebAudio 24/7 chống mất tiếng + SSD TTS Disk Cache, Song ngữ VI/EN 1-Click, Đại Thủy Triều 200 Tim x2, Pháo hoa 3 Chia sẻ +15m, Lời chúc an toàn 7 chủ đề, SafeAvatar bất tử, System Tray Guardian v2 & Cập nhật nóng 1-Click OTA.",
+    "updatedAt": "2026-12-08T04:52:52.157Z"
   },
   "live-thanh-pho-tri-thuc": {
     "appCode": "live-thanh-pho-tri-thuc",
