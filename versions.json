@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-08T04:52:52.157Z",
+  "updatedAt": "2026-12-08T16:23:54.102Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -454,6 +454,26 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Bản phát hành v1.0.0 (Port 4038 - Windows .EXE + macOS .ZIP quyền Unix 0755 + Android .APK độc lập - Dùng thử 12h & Trọn đời 99K): 33 Chặng Đua Xe Đạp Xuyên 34 Tỉnh Thành Việt Nam (8 Vùng Miền), 12 Nhân vật & Xe đạp 3D đạp chân IK thật, Chặng 3-5-7 Phút (2-3 Câu Đố: Mở Hàng · Đỉnh Đèo · Nước Rút), Tên Lửa Nitro 3 cấp, Camera Đạo Diễn ưu tiên Quà/Chia sẻ/Follow & Song Kiếm 2 Giọng AI (Mai Anh + Adam bựa)!",
       "updatedAt": "2026-12-08T03:29:15.490Z"
+    },
+    "live-cong-thanh": {
+      "appCode": "live-cong-thanh",
+      "appName": "Công Thành Chiến — PK Phượng Hoàng",
+      "tier": "FREE_0D",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-08",
+      "releasedAt": "2026-12-08T16:23:54.102Z",
+      "tag": "pkphuonghoang-v1.0.0",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/pkphuonghoang-v1.0.0/PK-Phuong-Hoang-Setup-v1.0.0.exe",
+      "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/pkphuonghoang-v1.0.0/PK-Phuong-Hoang-Setup-v1.0.0.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/pkphuonghoang-v1.0.0/PK-Phuong-Hoang-Setup-v1.0.0.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/pkphuonghoang-v1.0.0/PK-Phuong-Hoang-v1.0.0-macOS.zip",
+      "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/pkphuonghoang-v1.0.0/PK-Phuong-Hoang-v1.0.0-macOS.zip",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/pkphuonghoang-v1.0.0/pk-phuong-hoang-patch-v1.0.0.zip",
+      "patchSha256": "ae62b1bdc85555bc8554d2a03b4029f736b0b7ff99f0dd73deafad9e8bfa2353",
+      "patchSizeBytes": 17383299,
+      "requiresFullInstaller": false,
+      "releaseNotes": "Phiên bản v1.0.0 (Miễn phí Cộng đồng 100% · Windows .EXE & macOS Apple Silicon M1-M4 / Intel .ZIP): Song Tướng Khổng Lồ ~500px đấu phép 5 chiêu tiến hóa 3 cấp, Sân khấu 3D Google Flow & Thần Thú VP9 Alpha, Quân đoàn Avatar thật hành quân xuyên chiến trường, 4 Chế độ Tự cân phòng LIVE và 25 giọng BLV Chiến Trường AI 0ms.",
+      "updatedAt": "2026-12-08T16:23:54.102Z"
     }
   },
   "ai-livestream": {
@@ -898,5 +918,25 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Bản phát hành v1.0.0 (Port 4038 - Windows .EXE + macOS .ZIP quyền Unix 0755 + Android .APK độc lập - Dùng thử 12h & Trọn đời 99K): 33 Chặng Đua Xe Đạp Xuyên 34 Tỉnh Thành Việt Nam (8 Vùng Miền), 12 Nhân vật & Xe đạp 3D đạp chân IK thật, Chặng 3-5-7 Phút (2-3 Câu Đố: Mở Hàng · Đỉnh Đèo · Nước Rút), Tên Lửa Nitro 3 cấp, Camera Đạo Diễn ưu tiên Quà/Chia sẻ/Follow & Song Kiếm 2 Giọng AI (Mai Anh + Adam bựa)!",
     "updatedAt": "2026-12-08T03:29:15.490Z"
+  },
+  "live-cong-thanh": {
+    "appCode": "live-cong-thanh",
+    "appName": "Công Thành Chiến — PK Phượng Hoàng",
+    "tier": "FREE_0D",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-08",
+    "releasedAt": "2026-12-08T16:23:54.102Z",
+    "tag": "pkphuonghoang-v1.0.0",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/pkphuonghoang-v1.0.0/PK-Phuong-Hoang-Setup-v1.0.0.exe",
+    "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/pkphuonghoang-v1.0.0/PK-Phuong-Hoang-Setup-v1.0.0.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/pkphuonghoang-v1.0.0/PK-Phuong-Hoang-Setup-v1.0.0.exe",
+    "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/pkphuonghoang-v1.0.0/PK-Phuong-Hoang-v1.0.0-macOS.zip",
+    "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/pkphuonghoang-v1.0.0/PK-Phuong-Hoang-v1.0.0-macOS.zip",
+    "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/pkphuonghoang-v1.0.0/pk-phuong-hoang-patch-v1.0.0.zip",
+    "patchSha256": "ae62b1bdc85555bc8554d2a03b4029f736b0b7ff99f0dd73deafad9e8bfa2353",
+    "patchSizeBytes": 17383299,
+    "requiresFullInstaller": false,
+    "releaseNotes": "Phiên bản v1.0.0 (Miễn phí Cộng đồng 100% · Windows .EXE & macOS Apple Silicon M1-M4 / Intel .ZIP): Song Tướng Khổng Lồ ~500px đấu phép 5 chiêu tiến hóa 3 cấp, Sân khấu 3D Google Flow & Thần Thú VP9 Alpha, Quân đoàn Avatar thật hành quân xuyên chiến trường, 4 Chế độ Tự cân phòng LIVE và 25 giọng BLV Chiến Trường AI 0ms.",
+    "updatedAt": "2026-12-08T16:23:54.102Z"
   }
 }
