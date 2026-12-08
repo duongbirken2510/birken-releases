@@ -4,6 +4,19 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.17] - 2026-12-08
+
+### Added & Improved — Bổ sung Báo cáo Automation & AI Trực, tối giản menu về thẳng Chat & sửa hiển thị chuông tắt thông báo
+- **Sửa lỗi khuất biểu tượng tắt thông báo (`🔕`) khi tên nhóm/hội thoại dài**:
+  - Bọc phần tên hội thoại vào thẻ rút gọn `ellipsis` riêng và cố định vị trí icon `🔕` trên cả 3 kênh (**Zalo, WhatsApp, Facebook**); giữ cơ chế bật/tắt thông báo độc lập theo từng nick.
+- **Tối giản thanh điều hướng vào thẳng Chat & hoàn thiện màn `Tổng quan điều hành`**:
+  - Bỏ nút `Dashboard` rời ngoài thanh menu ngang (mặc định `/` và bấm Logo vào thẳng màn hình `/chat`).
+  - Nâng cấp `Báo cáo ▾ → Tổng quan điều hành` với số liệu thật 100% (kết nối đa kênh Zalo/WhatsApp/Facebook, số hội thoại chưa rep, biểu đồ tin nhắn 14 ngày, số tin gửi thực của Top Sale) và mở khóa nút **Xuất Excel** tổng hợp 3 sheet.
+- **Phát triển mới màn hình `Báo cáo ▾ → Automation & AI Trực` (`/reports/automation`)**:
+  - Thống kê trực quan theo kỳ (`Hôm nay / 7 ngày / 30 ngày`) cho 4 nhóm tự động hóa: Tổng tin tự động & % đóng góp, hoạt động **AI Trực** theo từng tài khoản, tiến độ & tỷ lệ thành công các **Chiến dịch Broadcast**, chuỗi chăm sóc (`Sequences`) và Top **Mẫu tin nhắn nhanh (`/`)** dùng nhiều nhất.
+
+---
+
 ## [1.3.16] - 2026-12-07
 
 ### Added — Hiển thị dải avatar thành viên đã xem tin nhắn trong Nhóm Zalo (chuẩn Zalo gốc)
