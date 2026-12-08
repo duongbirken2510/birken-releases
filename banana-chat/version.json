@@ -1,12 +1,12 @@
 {
   "name": "Banana Chat",
-  "serverVersion": "1.3.19",
-  "version": "1.3.19",
+  "serverVersion": "1.3.20",
+  "version": "1.3.20",
   "desktopVersion": "1.3.6",
-  "latest": "1.3.19",
-  "publishedAt": "2026-12-08T11:53:27.713Z",
+  "latest": "1.3.20",
+  "publishedAt": "2026-12-08T13:57:48.824Z",
   "releaseUrl": "https://github.com/duongbirken2510/birken-releases/releases/tag/banana-chat-latest",
   "desktopDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/banana-chat-latest/Banana-Chat.exe",
   "macosDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/banana-chat-latest/Banana-Chat.dmg",
-  "releaseNotes": "Tinh gọn cột phải chuẩn Zalo PC 2 Tab (Hồ sơ & Ảnh / File / Link) cho cả 3 kênh Zalo, WhatsApp, Facebook và hỗ trợ tra cứu Ảnh/File/Link trong Nhóm (v1.3.19)."
+  "releaseNotes": "Sửa lỗi nhân viên trực nick không xem/lưu được Giới tính & Hồ sơ khách hàng trên cả 3 kênh và tối ưu Cột Phải thành 3 Tab trực quan: Hồ sơ (kèm Ghi chú ngay trước mắt) · CRM · Ảnh/Link (v1.3.20)."
 }
