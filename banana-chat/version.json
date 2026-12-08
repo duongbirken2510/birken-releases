@@ -1,12 +1,12 @@
 {
   "name": "Banana Chat",
-  "serverVersion": "1.3.18",
-  "version": "1.3.18",
+  "serverVersion": "1.3.19",
+  "version": "1.3.19",
   "desktopVersion": "1.3.6",
-  "latest": "1.3.18",
-  "publishedAt": "2026-12-08T10:36:51.077Z",
+  "latest": "1.3.19",
+  "publishedAt": "2026-12-08T11:53:27.713Z",
   "releaseUrl": "https://github.com/duongbirken2510/birken-releases/releases/tag/banana-chat-latest",
   "desktopDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/banana-chat-latest/Banana-Chat.exe",
   "macosDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/banana-chat-latest/Banana-Chat.dmg",
-  "releaseNotes": "Ghim hội thoại cố định thứ tự lên đầu cho cả 3 kênh (Zalo, WhatsApp, Facebook) và đồng bộ tự động 2 chiều danh sách ghim từ Zalo gốc (v1.3.18)."
+  "releaseNotes": "Tinh gọn cột phải chuẩn Zalo PC 2 Tab (Hồ sơ & Ảnh / File / Link) cho cả 3 kênh Zalo, WhatsApp, Facebook và hỗ trợ tra cứu Ảnh/File/Link trong Nhóm (v1.3.19)."
 }
