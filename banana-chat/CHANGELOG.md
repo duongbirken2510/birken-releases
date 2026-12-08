@@ -4,6 +4,18 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.20] - 2026-12-08
+
+### Fixed & Improved — Đồng bộ quyền xem/sửa Hồ sơ KH cho nhân viên trực nick & tối ưu Cột Phải 3 Tab (`Hồ sơ` · `CRM` · `Ảnh/Link`)
+- **Sửa lỗi nhân viên trực nick không xem/lưu được Giới tính & Hồ sơ khách hàng (`contact-scope.ts`)**:
+  - Đồng bộ quyền truy cập và chỉnh sửa Hồ sơ khách hàng (`assertContactVisible`, `assertContactEditable`, `getContactScope`, `ensureContactCollaborator`) theo đúng phân quyền kênh (**Zalo** mức `chat`/`admin`, **WhatsApp** và **Facebook**): nhân viên được cấp quyền phụ trách nick có thể xem đầy đủ và cập nhật Giới tính, Tên, SĐT, Ngày sinh, Trạng thái phễu, Ghi chú của khách trên nick đó (vẫn chặn chỉnh sửa đối với tài khoản chỉ có quyền `read` — Chỉ xem).
+- **Tối ưu Cột thông tin bên phải chuẩn 3 Tab trực quan (`Hồ sơ` | `CRM` | `Ảnh/Link`)**:
+  - **Tab `Hồ sơ`**: Chỉ hiển thị gọn **Thông tin khách hàng + Khung Ghi chú** ngay bên dưới để nhân viên mở hội thoại là đọc và gõ được ghi chú ngay trong tầm mắt, không phải cuộn.
+  - **Tab `CRM`**: Tách riêng không gian rộng rãi cho cụm **`AI Chăm sóc` + `Liên kết Kho & CRM` + `Tra tồn kho & Báo giá`** và danh sách *Sale / Nick cùng chăm*.
+  - **Tab `Ảnh/Link`**: Nhãn tab ngắn gọn vừa khít 1 hàng ngang, bên trong giữ đầy đủ 3 mục *Ảnh/Video · File · Link* theo ngày.
+
+---
+
 ## [1.3.19] - 2026-12-08
 
 ### Added & Improved — Tinh gọn Cột Phải chuẩn Zalo PC 2 Tab (`Hồ sơ` & `Ảnh / File / Link`) cho cả 3 kênh
