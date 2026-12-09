@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-08T18:00:51.601Z",
+  "updatedAt": "2026-12-09T09:58:17.601Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -206,18 +206,18 @@
       "appCode": "live-printer",
       "appName": "Tiệm Ảnh Live Printer",
       "tier": "FREE_0D",
-      "latestVersion": "1.0.1",
+      "latestVersion": "1.1.0",
       "releaseDate": "2026-12-04",
-      "tag": "liveprinter-v1.0.1",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveprinter-v1.0.1/Tiem-Anh-Live-Printer-Setup-v1.0.1.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveprinter-v1.0.1/Tiem-Anh-Live-Printer-Setup-v1.0.1.exe",
-      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveprinter-v1.0.1/Tiem-Anh-Live-Printer-v1.0.1-macOS.zip",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveprinter-v1.0.1/liveprinter-patch-v1.0.1.zip",
-      "patchSha256": "5bfc0db6dc13621e29df687aa907c9813f6c0875a3bd0b47b873ccac48d21cb8",
-      "patchSizeBytes": 2833262,
+      "tag": "liveprinter-v1.1.0",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveprinter-v1.1.0/Tiem-Anh-Live-Printer-Setup-v1.1.0.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveprinter-v1.1.0/Tiem-Anh-Live-Printer-Setup-v1.1.0.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveprinter-v1.1.0/Tiem-Anh-Live-Printer-v1.1.0-macOS.zip",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveprinter-v1.1.0/liveprinter-patch-v1.1.0.zip",
+      "patchSha256": "bc922121275e056c4b6e5762ebbce39322613453699b8f284a672befd00f9929",
+      "patchSizeBytes": 2865378,
       "requiresFullInstaller": false,
-      "releaseNotes": "v1.0.1: Khắc phục triệt để lỗi hiển thị Avatar TikTok (.HEIC/CDN Proxy/OBS CORS) + chuẩn hóa WebAudio 24/7 & VieNeu-TTS.",
-      "updatedAt": "2026-12-06T09:28:11.540Z",
+      "releaseNotes": "v1.1.0: Ra mắt chế độ mặc định Máy In Cuộn Tem Bàn Gỗ CNC 3D Siêu Thực, Combo Flood (1 Hoa Hồng = 1 Ô, x3 = Kín 1 Hàng), Zero-HUD, Thuần Cơ Khí ASMR & Immortal Avatar Disk Cache.",
+      "updatedAt": "2026-12-09T09:58:17.601Z",
       "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/liveprinter-v1.0.1/Tiem-Anh-Live-Printer-v1.0.1-macOS.zip"
     },
     "dai-su-viet-nam": {
