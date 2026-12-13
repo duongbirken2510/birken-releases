@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-13T16:58:03.717Z",
+  "updatedAt": "2026-12-13T17:40:24.995Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -545,6 +545,29 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.3.1 (Windows .EXE + macOS .ZIP 0755 + 1-Click OTA + Android .APK R8): Gộp Combo Quà Thông Minh ×N (cộng mét tức thì, tự tiến hóa Linh Thú, không kêu lặp 10 lần), tính điểm 1 xu = 80m tuyến tính, tùy chỉnh Mốc Trống Hội ×2 (Tắt / 200 / 1.000 / 2.000 tim), Phóng to phân bậc Top 5 (1.58× / 1.38× / 1.24×), Cắt cảnh 9:16 Hưng Đạo Đại Vương, 8 Video Hào Kiệt Vùng Miền (Trao Giải v2 & Chào Xuống LIVE v2) & Bảo mật chống dịch ngược Bytenode .jsc + BKV3 + .dsv + Android R8.",
       "updatedAt": "2026-12-13T16:58:03.717Z"
+    },
+    "live-tien-len-viet-nam": {
+      "appCode": "live-tien-len-viet-nam",
+      "appName": "Tiến Lên Việt Nam Pro",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.1",
+      "releaseDate": "2026-12-13",
+      "tag": "live-tien-len-viet-nam-v1.0.1",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-Setup-v1.0.1.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-Setup-v1.0.1.exe",
+      "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-Setup-v1.0.1.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-v1.0.1-macOS.zip",
+      "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-v1.0.1-macOS.zip",
+      "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-v1.0.1-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-Android-v1.0.1.apk",
+      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-Android-v1.0.1.apk",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/runaway-patch-v1.0.1.zip",
+      "patchSha256": "da1da69c0dd2fe96831e6b7a8f2b703160235a4b0beb51fe5e27bee8a4d1b41d",
+      "patchSizeBytes": 110727501,
+      "installerSha256": "8b4d735de768f4dfb65fe09e689480870bfe45dc97e552e5c03d8afc8533ee06",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Tiến Lên Việt Nam Pro v1.0.1 (Port 3358 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Đại lộ 7 làn cầu 3D điểm tụ kéo dài về chân trời, 9 video Chibi 3D VP9 Alpha chạy bộ & biến hình lái Ô Tô Mui Trần · Cụ Rùa Kim Quy · Chim Lạc · Hỏa Kỳ Lân · Thần Tướng Rồng, Trống Hội Đông Sơn tùy chỉnh (200/1K/2K/Tắt), Thẻ Ngự Đỉnh No.1 Odometer & BLV AI gom chuỗi Combo thông minh!",
+      "updatedAt": "2026-12-13T17:40:24.995Z"
     }
   },
   "ai-livestream": {
@@ -1070,5 +1093,28 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Bản cập nhật v1.2.1 (Port 3028 - Windows .EXE + macOS .ZIP quyền Unix 0755 + Android .APK độc lập - Dùng thử 12h & Trọn đời 99K): Tối ưu phân tách Free & Đặc quyền Quà Tặng VIP (Thả Tim/Giải đố miễn phí chỉ gắn Mây nhỏ dưới chân nhân vật trên cầu; độc quyền hiệu ứng Đại Linh Thú 3D xoay 360° phóng lớn + Đèn Trời Zoom và các bậc Cụ Rùa Kim Quy -> Rồng Thần cho Quà Tặng), Cầu Gỗ Thủy Mặc Mới, 4 Video Nền Sống Động, Đại Sứ 34 Tỉnh & Màn hình LÊN ĐỈNH!",
     "updatedAt": "2026-12-10T13:22:22.784Z"
+  },
+  "live-tien-len-viet-nam": {
+    "appCode": "live-tien-len-viet-nam",
+    "appName": "Tiến Lên Việt Nam Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.1",
+    "releaseDate": "2026-12-13",
+    "tag": "live-tien-len-viet-nam-v1.0.1",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-Setup-v1.0.1.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-Setup-v1.0.1.exe",
+    "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-Setup-v1.0.1.exe",
+    "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-v1.0.1-macOS.zip",
+    "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-v1.0.1-macOS.zip",
+    "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-v1.0.1-macOS.zip",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-Android-v1.0.1.apk",
+    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/Tien-Len-Viet-Nam-Pro-Android-v1.0.1.apk",
+    "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-tien-len-viet-nam-v1.0.1/runaway-patch-v1.0.1.zip",
+    "patchSha256": "da1da69c0dd2fe96831e6b7a8f2b703160235a4b0beb51fe5e27bee8a4d1b41d",
+    "patchSizeBytes": 110727501,
+    "installerSha256": "8b4d735de768f4dfb65fe09e689480870bfe45dc97e552e5c03d8afc8533ee06",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Tiến Lên Việt Nam Pro v1.0.1 (Port 3358 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Đại lộ 7 làn cầu 3D điểm tụ kéo dài về chân trời, 9 video Chibi 3D VP9 Alpha chạy bộ & biến hình lái Ô Tô Mui Trần · Cụ Rùa Kim Quy · Chim Lạc · Hỏa Kỳ Lân · Thần Tướng Rồng, Trống Hội Đông Sơn tùy chỉnh (200/1K/2K/Tắt), Thẻ Ngự Đỉnh No.1 Odometer & BLV AI gom chuỗi Combo thông minh!",
+    "updatedAt": "2026-12-13T17:40:24.995Z"
   }
 }
