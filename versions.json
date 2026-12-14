@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-13T18:47:09.720Z",
+  "updatedAt": "2026-12-14T07:03:22.743Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -810,6 +810,29 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.1.1 (Windows .EXE · macOS .ZIP Unix 0755 · 1-Click Hot-Patch OTA): Nâng cấp chuẩn Bảo mật & Chống Clone 2026 (Bytenode V8 Bytecode .jsc + IIFE RC4 + domainLock + Phễu Cộng Đồng 0đ + Khóa an toàn sóng LIVE HTTP 409) và Chào Xuống LIVE 2 tầng 12s.",
       "updatedAt": "2026-12-13T18:47:09.720Z"
+    },
+    "live-dai-hoi-lan-xuan": {
+      "appCode": "live-dai-hoi-lan-xuan",
+      "appName": "Đại Hội Lân Xuân Pro",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-14",
+      "tag": "live-dai-hoi-lan-xuan-v1.0.0",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-Setup-v1.0.0.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-Setup-v1.0.0.exe",
+      "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-Setup-v1.0.0.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-v1.0.0-macOS.zip",
+      "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-v1.0.0-macOS.zip",
+      "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-v1.0.0-macOS.zip",
+      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-Android-v1.0.0.apk",
+      "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-Android-v1.0.0.apk",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/lanxuan-patch-v1.0.0.zip",
+      "patchSha256": "d10b2c798612053e56ef8f2ce7b69e41b510438d6f1f41a0affda9674bb1048f",
+      "patchSizeBytes": 126563695,
+      "installerSha256": "3c6a83cd26446441f8c50090dbd3e9f23679a997d86b376a514c91919fcc9e9d",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Đại Hội Lân Xuân Pro v1.0.0 (Port 4040 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Sân khấu 7 dãy cọc Mai Hoa Thung phối cảnh 3D đỏ rượu vang hoàng cung, 9 video Chibi Lân Xuân & Vespa VP9 Alpha, thang điểm ngọt 1 xu = 250m (~100 tim) nhân ×1.5 -> ×5.0 cả tốc độ lẫn Tim đồng đội, gộp chuỗi 3.8s tự tiến hóa Linh Thú, tự rút khách nghỉ > 2 phút ngay giữa hiệp!",
+      "updatedAt": "2026-12-14T07:03:22.743Z"
     }
   },
   "ai-livestream": {
@@ -1448,5 +1471,28 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Phiên bản v1.0.1 (Windows .EXE · macOS .ZIP Unix 0755 · Android .APK · 1-Click Hot-Patch OTA): Nâng cấp chuẩn Bảo mật & Chống Clone 2026 (Bytenode V8 Bytecode .jsc + IIFE RC4 + domainLock + Chữ ký số Ed25519 trialSeal + Khóa an toàn sóng LIVE HTTP 409) và Chào Xuống LIVE 2 tầng 12s.",
     "updatedAt": "2026-12-13T18:47:09.720Z"
+  },
+  "live-dai-hoi-lan-xuan": {
+    "appCode": "live-dai-hoi-lan-xuan",
+    "appName": "Đại Hội Lân Xuân Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-14",
+    "tag": "live-dai-hoi-lan-xuan-v1.0.0",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-Setup-v1.0.0.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-Setup-v1.0.0.exe",
+    "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-Setup-v1.0.0.exe",
+    "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-v1.0.0-macOS.zip",
+    "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-v1.0.0-macOS.zip",
+    "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-v1.0.0-macOS.zip",
+    "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-Android-v1.0.0.apk",
+    "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/Dai-Hoi-Lan-Xuan-Pro-Android-v1.0.0.apk",
+    "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/live-dai-hoi-lan-xuan-v1.0.0/lanxuan-patch-v1.0.0.zip",
+    "patchSha256": "d10b2c798612053e56ef8f2ce7b69e41b510438d6f1f41a0affda9674bb1048f",
+    "patchSizeBytes": 126563695,
+    "installerSha256": "3c6a83cd26446441f8c50090dbd3e9f23679a997d86b376a514c91919fcc9e9d",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Đại Hội Lân Xuân Pro v1.0.0 (Port 4040 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Sân khấu 7 dãy cọc Mai Hoa Thung phối cảnh 3D đỏ rượu vang hoàng cung, 9 video Chibi Lân Xuân & Vespa VP9 Alpha, thang điểm ngọt 1 xu = 250m (~100 tim) nhân ×1.5 -> ×5.0 cả tốc độ lẫn Tim đồng đội, gộp chuỗi 3.8s tự tiến hóa Linh Thú, tự rút khách nghỉ > 2 phút ngay giữa hiệp!",
+    "updatedAt": "2026-12-14T07:03:22.743Z"
   }
 }
