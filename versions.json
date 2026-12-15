@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-15T02:39:43.655Z",
+  "updatedAt": "2026-12-15T03:15:40.436Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -657,10 +657,10 @@
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=mac",
       "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=android",
-      "installerSha256": "26bc1f6d970f4e9ea98ee5f34febaa40a9062c5c5b0b76de15992256834b7a11",
+      "installerSha256": "fcc781814425993df1f4b6e99384d8ae30e3a32aa5f256f218b2b21adfe398e8",
       "requiresFullInstaller": true,
-      "releaseNotes": "Tiến Lên Việt Nam Pro v1.2.1 (Port 3358 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7 (Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng, vé phiên LEASE2 Nonce 128-bit chống giả mạo, cổng tải 4 game vé 1 lần 65s & kho phát hành riêng tư Birken Vault) trên nền 7 làn cầu tách hở 3D, 6 thế giới đường đua & 16 biểu tượng quà TikTok 1:1!",
-      "updatedAt": "2026-12-15T02:39:43.655Z"
+      "releaseNotes": "Tiến Lên Việt Nam Pro v1.2.1 (Port 3358 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7 (Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng, vé phiên LEASE2 Nonce 128-bit chống giả mạo, cổng tải 4 game vé 1 lần 65s, kho phát hành riêng tư Birken Vault & chuẩn tạo icon Desktop Unicode IShellLinkW) trên nền 7 làn cầu tách hở 3D!",
+      "updatedAt": "2026-12-15T03:15:40.436Z"
     },
     "live-newcity": {
       "appCode": "live-newcity",
@@ -1449,10 +1449,10 @@
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=mac",
     "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=android",
-    "installerSha256": "26bc1f6d970f4e9ea98ee5f34febaa40a9062c5c5b0b76de15992256834b7a11",
+    "installerSha256": "fcc781814425993df1f4b6e99384d8ae30e3a32aa5f256f218b2b21adfe398e8",
     "requiresFullInstaller": true,
-    "releaseNotes": "Tiến Lên Việt Nam Pro v1.2.1 (Port 3358 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7 (Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng, vé phiên LEASE2 Nonce 128-bit chống giả mạo, cổng tải 4 game vé 1 lần 65s & kho phát hành riêng tư Birken Vault) trên nền 7 làn cầu tách hở 3D, 6 thế giới đường đua & 16 biểu tượng quà TikTok 1:1!",
-    "updatedAt": "2026-12-15T02:39:43.655Z"
+    "releaseNotes": "Tiến Lên Việt Nam Pro v1.2.1 (Port 3358 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7 (Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng, vé phiên LEASE2 Nonce 128-bit chống giả mạo, cổng tải 4 game vé 1 lần 65s, kho phát hành riêng tư Birken Vault & chuẩn tạo icon Desktop Unicode IShellLinkW) trên nền 7 làn cầu tách hở 3D!",
+    "updatedAt": "2026-12-15T03:15:40.436Z"
   },
   "live-dai-hoi-lan-xuan": {
     "appCode": "live-dai-hoi-lan-xuan",
