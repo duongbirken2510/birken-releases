@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-15T16:24:50.294Z",
+  "updatedAt": "2026-12-15T18:13:30.403Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -456,17 +456,15 @@
       "appCode": "live-dua-xe-dap",
       "appName": "Đua Xe Đạp Xuyên Việt 3D Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.3",
+      "latestVersion": "1.0.4",
       "releaseDate": "2026-12-15",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-dua-xe-dap&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=live-dua-xe-dap&os=mac",
       "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-dua-xe-dap&os=android",
-      "installerSha256": "dda32d2cc6883c280072b3efb6838f8b28d14c3ee50a16edb498d1918a9acc36",
+      "installerSha256": "740b34786749b1c7713ec6719ab8521a5f58315a7212315d330be7565a7aa3a7",
       "requiresFullInstaller": true,
-      "releaseNotes": "Đua Xe Đạp Xuyên Việt 3D Pro v1.0.3 (Port 4038 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Bảo Mật Vòng 7.2 (19/19 Gates — Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng RAM, vé phiên LEASE2 Nonce 128-bit chống Server ảo, khóa 3 chiều TRIAL12H & màn hình tạm nghỉ OBS trung tính chuẩn TikTok Policy, Bytenode V8 .jsc + C# Launcher khóa SHA-256 3 tệp & kho phát hành riêng tư Birken Vault)!",
-      "updatedAt": "2026-12-15T08:00:13.006Z",
-      "vaultProtected": true,
-      "patchUrl": ""
+      "releaseNotes": "Đua Xe Đạp Xuyên Việt 3D Pro & World Cycling Tour 3D v1.0.4 (Port 4038 - Windows .EXE + macOS .ZIP 0755 + Android .APK): Nâng cấp Gói Quốc Tế World Grand Tour 33 Chặng & 102 Câu Đố World Trivia, 15 tổ hợp Giao diện & Cảnh quan 3D chống trùng lặp, 198 Quốc Kỳ 3D Toàn Cầu bay sau yên xe + BLV vinh danh, Quà Biến Hình 5 Đời Siêu Xe Khối Lớn (+Km bứt tốc, Gộp Combo 3.8s, Cột Sáng Hoàng Kim 3D, Chu kỳ 30s Tự Ẩn/Bật) & Chuẩn Bảo Mật Vòng 7.2 (19/19 Gates)!",
+      "updatedAt": "2026-12-15T18:13:30.403Z"
     },
     "live-cong-thanh": {
       "appCode": "live-cong-thanh",
@@ -1136,15 +1134,15 @@
     "appCode": "live-dua-xe-dap",
     "appName": "Đua Xe Đạp Xuyên Việt 3D Pro",
     "tier": "PRO_99K",
-    "latestVersion": "1.0.3",
+    "latestVersion": "1.0.4",
     "releaseDate": "2026-12-15",
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-dua-xe-dap&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=live-dua-xe-dap&os=mac",
     "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-dua-xe-dap&os=android",
-    "installerSha256": "dda32d2cc6883c280072b3efb6838f8b28d14c3ee50a16edb498d1918a9acc36",
+    "installerSha256": "740b34786749b1c7713ec6719ab8521a5f58315a7212315d330be7565a7aa3a7",
     "requiresFullInstaller": true,
-    "releaseNotes": "Đua Xe Đạp Xuyên Việt 3D Pro v1.0.3 (Port 4038 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Bảo Mật Vòng 7.2 (19/19 Gates — Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng RAM, vé phiên LEASE2 Nonce 128-bit chống Server ảo, khóa 3 chiều TRIAL12H & màn hình tạm nghỉ OBS trung tính chuẩn TikTok Policy, Bytenode V8 .jsc + C# Launcher khóa SHA-256 3 tệp & kho phát hành riêng tư Birken Vault)!",
-    "updatedAt": "2026-12-15T08:00:13.006Z"
+    "releaseNotes": "Đua Xe Đạp Xuyên Việt 3D Pro & World Cycling Tour 3D v1.0.4 (Port 4038 - Windows .EXE + macOS .ZIP 0755 + Android .APK): Nâng cấp Gói Quốc Tế World Grand Tour 33 Chặng & 102 Câu Đố World Trivia, 15 tổ hợp Giao diện & Cảnh quan 3D chống trùng lặp, 198 Quốc Kỳ 3D Toàn Cầu bay sau yên xe + BLV vinh danh, Quà Biến Hình 5 Đời Siêu Xe Khối Lớn (+Km bứt tốc, Gộp Combo 3.8s, Cột Sáng Hoàng Kim 3D, Chu kỳ 30s Tự Ẩn/Bật) & Chuẩn Bảo Mật Vòng 7.2 (19/19 Gates)!",
+    "updatedAt": "2026-12-15T18:13:30.403Z"
   },
   "live-cong-thanh": {
     "appCode": "live-cong-thanh",
