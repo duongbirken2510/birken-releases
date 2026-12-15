@@ -26,13 +26,15 @@
       "tier": "PRO_99K",
       "latestVersion": "1.2.3",
       "releaseDate": "2026-12-15",
-      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=ky-tai-chu-viet&os=win",
-      "macUrl": "https://duongbirken.deta.vn/api/download?app=ky-tai-chu-viet&os=mac",
-      "androidUrl": "https://duongbirken.deta.vn/api/download?app=ky-tai-chu-viet&os=android",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-chu-viet&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=live-chu-viet&os=mac",
+      "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-chu-viet&os=android",
       "installerSha256": "0e025d861910c3a4abb145a8e3a0dd56d34e36a9cbcedfeeb964f25eee550248",
       "requiresFullInstaller": true,
       "releaseNotes": "Kỳ Tài Chữ Việt Pro v1.2.3: Nâng cấp Lá Chắn Bảo Mật Bản Quyền Vòng 7.2 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Kho phát hành riêng tư Birken Vault).",
-      "updatedAt": "2026-12-15T04:50:00.040Z"
+      "updatedAt": "2026-12-15T04:50:00.040Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "live-trang-nguyen": {
       "appCode": "live-trang-nguyen",
@@ -131,7 +133,9 @@
       "patchSha256": "d68b2957fa9dd11aefdf3ff3c71ef5cb7d9d799cae6b4b36de2ddfc65515a6dd",
       "requiresFullInstaller": true,
       "releaseNotes": "Đêm Kể Chuyện Ma 3D Pro v2.0.3: Nâng cấp Lá Chắn Bảo Mật Vòng 7.2 (19/19 Gates — Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + Khóa 3 chiều hết hạn LIVE + Chống Localhost CSRF & CSP script-src 'self' + Pure Bytenode .jsc SHA-256 Runtime Launcher + Kho riêng Birken Vault).",
-      "updatedAt": "2026-12-15T08:08:25.921Z"
+      "updatedAt": "2026-12-15T08:08:25.921Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "hoa-si-duong-pho": {
       "appCode": "hoa-si-duong-pho",
@@ -145,7 +149,9 @@
       "installerSha256": "9c46f8dc9fd291f43e1cab3836dc3eb9987260753c66ce8cb209855510c652fa",
       "requiresFullInstaller": true,
       "releaseNotes": "Hoạ Sĩ Đường Phố Pro v1.0.6 (Port 4026 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7.2 (Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng, vé phiên LEASE2 Nonce 128-bit chống Server ảo, khóa 3 chiều phiên LIVE, Strict CSP + CSRF Guard, Shortcut UTF-16 IShellLinkW & kho phát hành riêng tư Birken Vault)!",
-      "updatedAt": "2026-12-15T09:23:38.194Z"
+      "updatedAt": "2026-12-15T09:23:38.194Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "dai-hoi-cau-ca-3d": {
       "appCode": "dai-hoi-cau-ca-3d",
@@ -159,7 +165,9 @@
       "installerSha256": "6aa9e00044c33ee64f5c7dbbe7c7921123020e657ef7222e0c6376a5e013eff7",
       "requiresFullInstaller": true,
       "releaseNotes": "Phiên bản bảo mật Vòng 7.2 v1.0.7 (Port 4025 · Windows .EXE 51.6MB tinh gọn · macOS .ZIP Unix 0755 18.8MB · Android .APK 15.7MB · 1-Click Hot-Patch OTA 14.3MB): Khóa bản quyền ký số bất đối xứng Ed25519 KEY2 + vé phiên ngắn hạn LEASE2 Nonce 128-bit, Khóa 3 chiều hết hạn LIVE & chống CSRF/XSS CSP Strict, Pure Bytenode .jsc SHA-256 Runtime Launcher + IShellLinkW UTF-16, và Kho phát hành riêng tư Birken Vault.",
-      "updatedAt": "2026-12-15T08:54:31.659Z"
+      "updatedAt": "2026-12-15T08:54:31.659Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "live-lau-sieu-to": {
       "appCode": "live-lau-sieu-to",
@@ -173,7 +181,9 @@
       "installerSha256": "fb4d2796544e20987f75f62eaa00fb430e4447300f9248d095d916aed922e396",
       "requiresFullInstaller": true,
       "releaseNotes": "Lẩu Siêu To Khổng Lồ Pro v1.0.5 (Port 4028 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7.2 (Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng, vé phiên LEASE2 Nonce 128-bit chống giả mạo, khóa 3 chiều phiên LIVE + CSP script-src self, Bytenode V8 .jsc + C# Launcher SHA-256 & kho phát hành riêng tư Birken Vault)!",
-      "updatedAt": "2026-12-15T10:39:39.793Z"
+      "updatedAt": "2026-12-15T10:39:39.793Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "mc-ai-talkshow": {
       "appCode": "mc-ai-talkshow",
@@ -181,21 +191,21 @@
       "tier": "PRO_99K",
       "latestVersion": "1.0.3",
       "releaseDate": "2026-12-13",
-      "tag": "aihost-v1.0.3",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.3/MC-Lem-Linh-Pro-Setup-v1.0.3.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.3/MC-Lem-Linh-Pro-Setup-v1.0.3.exe",
-      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.3/MC-Lem-Linh-Pro-v1.0.3-macOS.zip",
-      "macDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.2/MC-Lem-Linh-Pro-v1.0.2-macOS.zip",
-      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.3/MC-Lem-Linh-Pro-Android-v1.0.3.apk",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=mc-ai-talkshow&os=win",
+      "winUrl": "https://duongbirken.deta.vn/api/download?app=mc-ai-talkshow&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=mc-ai-talkshow&os=mac",
+      "macDownloadUrl": "https://duongbirken.deta.vn/api/download?app=mc-ai-talkshow&os=mac",
+      "androidUrl": "https://duongbirken.deta.vn/api/download?app=mc-ai-talkshow&os=android",
       "androidDownloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.2/MC-Lem-Linh-Pro-Android-v1.0.2.apk",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.3/aihost-patch-v1.0.3.zip",
+      "patchUrl": "",
       "patchSha256": "c59855b69eb3f3ff58960f58b24c4051a663759d55a0f5eeaf974039e2763b79",
       "patchSizeBytes": 7733970,
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.0.3 (Windows .EXE · macOS .ZIP Unix 0755 · Android .APK · 1-Click Hot-Patch OTA): Nâng cấp chuẩn Bảo mật & Chống Clone 2026 (Bytenode V8 Bytecode .jsc + IIFE RC4 + domainLock + Chữ ký số Ed25519 trialSeal + Khóa an toàn sóng LIVE HTTP 409) và Chào Xuống LIVE 2 tầng 12s.",
       "updatedAt": "2026-12-13T18:47:09.720Z",
       "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.3/MC-Lem-Linh-Pro-Setup-v1.0.3.exe",
-      "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.3/MC-Lem-Linh-Pro-v1.0.3-macOS.zip"
+      "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/aihost-v1.0.3/MC-Lem-Linh-Pro-v1.0.3-macOS.zip",
+      "vaultProtected": true
     },
     "live-printer": {
       "appCode": "live-printer",
@@ -226,7 +236,9 @@
       "installerSha256": "fbef6657587d34e01a4eb635b83222d800a225f3de933b9fae14d2b82bb434c7",
       "requiresFullInstaller": true,
       "releaseNotes": "Đại Sứ Việt Nam Pro v1.0.6 (Port 4030 — Windows .EXE + macOS .ZIP 0755 + Android .APK — Dùng thử 12h & Trọn đời 199K): Nâng cấp Lá Chắn Bảo Mật Vòng 7.2 (19/19 Gates — Chữ ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng, vé phiên LEASE2 Nonce 128-bit chống Server ảo, Bytenode V8 .jsc thuần + C# Launcher V2 khóa 3 mã SHA-256, CSP nghiêm ngặt & kho phát hành riêng tư Birken Vault) cùng 102 Đại Sứ Google Flow & 5 Linh Vật 3D 360°!",
-      "updatedAt": "2026-12-15T08:17:43.691Z"
+      "updatedAt": "2026-12-15T08:17:43.691Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "dua-xe-tri-thuc": {
       "appCode": "dua-xe-tri-thuc",
@@ -240,7 +252,9 @@
       "installerSha256": "900f2cf4562001f7cc37e587d8ba2d6986ea359e067e51dbc3673331523671bf",
       "requiresFullInstaller": true,
       "releaseNotes": "Đấu Trường Tay Đua Tri Thức 3D Pro v2.0.5 (Port 4022 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7.2 (19/19 Gates: chữ ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng, vé phiên LEASE2 Nonce 128-bit chống giả mạo, khóa CSP/CSRF, Shortcut UTF-16 & kho phát hành riêng tư Birken Vault) trên sân khấu đua 16 siêu xe 3D 4 hạng, 800 câu hỏi & 4 bản đồ Bắc - Trung - Nam - Miền Tây!",
-      "updatedAt": "2026-12-15T09:11:01.320Z"
+      "updatedAt": "2026-12-15T09:11:01.320Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "vua-tu-vung": {
       "appCode": "vua-tu-vung",
@@ -248,19 +262,19 @@
       "tier": "PRO_99K",
       "latestVersion": "1.0.6",
       "releaseDate": "2026-12-13",
-      "tag": "vuatuvung-v1.0.6",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.6/Vua-Tu-Vung-Setup-v1.0.6.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.6/Vua-Tu-Vung-Setup-v1.0.6.exe",
-      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.6/Vua-Tu-Vung-v1.0.6-macOS.zip",
-      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.6/Vua-Tu-Vung-Android-v1.0.6.apk",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.6/vuatuvung-patch-v1.0.6.zip",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=vua-tu-vung&os=win",
+      "winUrl": "https://duongbirken.deta.vn/api/download?app=vua-tu-vung&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=vua-tu-vung&os=mac",
+      "androidUrl": "https://duongbirken.deta.vn/api/download?app=vua-tu-vung&os=android",
+      "patchUrl": "",
       "patchSha256": "0b398d2e2bacc6221e34b72938126c2854702abd75c4f09aae6d53d2d3a8f5b1",
       "patchSizeBytes": 98402054,
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.0.6 (Windows .EXE · macOS .ZIP Unix 0755 · Android .APK · 1-Click Hot-Patch OTA): Nâng cấp chuẩn Bảo mật & Chống Clone 2026 (Bytenode V8 Bytecode .jsc + IIFE RC4 + domainLock + Chữ ký số Ed25519 trialSeal + Khóa an toàn sóng LIVE HTTP 409) và Chào Xuống LIVE 2 tầng 12s.",
       "updatedAt": "2026-12-13T18:47:09.720Z",
       "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.6/Vua-Tu-Vung-Setup-v1.0.6.exe",
-      "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.6/Vua-Tu-Vung-v1.0.6-macOS.zip"
+      "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vuatuvung-v1.0.6/Vua-Tu-Vung-v1.0.6-macOS.zip",
+      "vaultProtected": true
     },
     "live-airport": {
       "appCode": "live-airport",
@@ -282,7 +296,9 @@
       "patchSizeBytes": 110142416,
       "requiresFullInstaller": true,
       "releaseNotes": "Sân Bay Quốc Tế Pro v1.3.5 (Port 4032 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp toàn diện chuẩn Bảo Mật Vòng 7.2 (19/19 Gates — Ed25519 V2 KEY2 khóa chéo mã game + LEASE2 Nonce 128-bit chống Server ảo, khóa 3 chiều khi hết hạn kèm màn hình tạm nghỉ OBS trung tính, chống Localhost CSRF + CSP script-src self, thuần Bytenode V8 .jsc + C# Launcher kiểm định SHA-256 3 tệp + Shortcut UTF-16 IShellLinkW & phân phối kho riêng tư Birken Vault)!",
-      "updatedAt": "2026-12-15T08:52:46.032Z"
+      "updatedAt": "2026-12-15T08:52:46.032Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "ky-tai-chu-viet": {
       "appCode": "ky-tai-chu-viet",
@@ -296,7 +312,9 @@
       "installerSha256": "0e025d861910c3a4abb145a8e3a0dd56d34e36a9cbcedfeeb964f25eee550248",
       "requiresFullInstaller": true,
       "releaseNotes": "Kỳ Tài Chữ Việt Pro v1.2.3: Nâng cấp Lá Chắn Bảo Mật Bản Quyền Vòng 7.2 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Kho phát hành riêng tư Birken Vault).",
-      "updatedAt": "2026-12-15T04:50:00.040Z"
+      "updatedAt": "2026-12-15T04:50:00.040Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "pho-co-ba-3d": {
       "appCode": "pho-co-ba-3d",
@@ -372,7 +390,9 @@
       "installerSha256": "0cabee7184a2a1910903c195d26ffd18ff8a730d8b43b7cbf6b12bcf1f18e513",
       "requiresFullInstaller": true,
       "releaseNotes": "Đua Ghe 34 Tỉnh & Biển Đảo Pro v2.2.2 (Port 3010 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp toàn diện Lá Chắn Bảo Mật Vòng 7.2 (19/19 Gates — Chữ ký số Ed25519 V2 KEY2 + LEASE2 Nonce 128-bit, Khóa 3 chiều khi hết hạn TRIAL12H an toàn TikTok LIVE, Bytenode V8 server.jsc + C# Launcher V2 SHA-256 + Native UTF-16 Shortcut, Chống Localhost CSRF & CSP script-src self, Tiền kiểm trạng thái phòng LIVE chống cháy quota EulerStream 429 & Kho phát hành riêng tư Birken Vault)!",
-      "updatedAt": "2026-12-15T08:17:39.939Z"
+      "updatedAt": "2026-12-15T08:17:39.939Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "live-thanh-pho-tri-thuc": {
       "appCode": "live-thanh-pho-tri-thuc",
@@ -380,13 +400,15 @@
       "tier": "PRO_99K",
       "latestVersion": "1.4.2",
       "releaseDate": "2026-12-15",
-      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=thanh-pho-tri-thuc&os=win",
-      "macUrl": "https://duongbirken.deta.vn/api/download?app=thanh-pho-tri-thuc&os=mac",
-      "androidUrl": "https://duongbirken.deta.vn/api/download?app=thanh-pho-tri-thuc&os=android",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-thanh-pho-tri-thuc&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=live-thanh-pho-tri-thuc&os=mac",
+      "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-thanh-pho-tri-thuc&os=android",
       "installerSha256": "4dd136910bb59f28f40bc7edb037ffd165ec937e13e2e9ccf17aeb9c248a99c8",
       "requiresFullInstaller": true,
       "releaseNotes": "Thành Phố Tri Thức 3D Pro v1.4.2 (Port 4028 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7.2 (19/19 Gates — Vé bản quyền ký số Ed25519 KEY2 khóa cứng appCode + HWID đa thuộc tính RAM, vé phiên LEASE2 Nonce 128-bit chống Server ảo, CSP script-src self, C# Launcher khóa SHA-256 3 tệp & Shortcut UTF-16 IShellLinkW, phân phối qua kho riêng tư Birken Vault).",
-      "updatedAt": "2026-12-15T09:16:30.908Z"
+      "updatedAt": "2026-12-15T09:16:30.908Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "thanh-pho-tri-thuc": {
       "appCode": "thanh-pho-tri-thuc",
@@ -400,28 +422,30 @@
       "installerSha256": "4dd136910bb59f28f40bc7edb037ffd165ec937e13e2e9ccf17aeb9c248a99c8",
       "requiresFullInstaller": true,
       "releaseNotes": "Thành Phố Tri Thức 3D Pro v1.4.2 (Port 4028 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7.2 (19/19 Gates — Vé bản quyền ký số Ed25519 KEY2 khóa cứng appCode + HWID đa thuộc tính RAM, vé phiên LEASE2 Nonce 128-bit chống Server ảo, CSP script-src self, C# Launcher khóa SHA-256 3 tệp & Shortcut UTF-16 IShellLinkW, phân phối qua kho riêng tư Birken Vault).",
-      "updatedAt": "2026-12-15T09:16:30.908Z"
+      "updatedAt": "2026-12-15T09:16:30.908Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "live-dogandcat": {
       "appName": "Đại Chiến Mèo vs Chó Pro",
       "latestVersion": "1.0.1",
       "releasedAt": "2026-12-07T15:04:34.736Z",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/dogcat-v1.0.1/Dai-Chien-Meo-Cho-Setup-v1.0.1.exe",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=win",
       "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/dogcat-v1.0.1/Dai-Chien-Meo-Cho-Setup-v1.0.1.exe",
-      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/dogcat-v1.0.1/Dai-Chien-Meo-Cho-v1.0.1-macOS.zip",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=mac",
       "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/dogcat-v1.0.1/Dai-Chien-Meo-Cho-v1.0.1-macOS.zip",
-      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/dogcat-v1.0.1/Dai-Chien-Meo-Cho-Android-v1.0.1.apk",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/dogcat-v1.0.1/dogcat-patch-v1.0.1.zip",
+      "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=android",
+      "patchUrl": "",
       "patchSha256": "8a7a1ea05674fb76ab7c06ceef36900149dce4f50f12bafae085bc22c003ecf8",
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.0.1 (Windows .EXE · macOS .ZIP Unix 0755 · Android .APK · 1-Click Hot-Patch OTA): Nâng cấp chuẩn Bảo mật & Chống Clone 2026 (Bytenode V8 Bytecode .jsc + IIFE RC4 + domainLock + Chữ ký số Ed25519 trialSeal + Khóa an toàn sóng LIVE HTTP 409) và Chào Xuống LIVE 2 tầng 12s.",
       "appCode": "live-dogandcat",
       "tier": "PRO_99K",
       "releaseDate": "2026-12-13",
-      "tag": "dogcat-v1.0.1",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/dogcat-v1.0.1/Dai-Chien-Meo-Cho-Setup-v1.0.1.exe",
+      "winUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=win",
       "patchSizeBytes": 20439533,
-      "updatedAt": "2026-12-13T18:47:09.720Z"
+      "updatedAt": "2026-12-13T18:47:09.720Z",
+      "vaultProtected": true
     },
     "live-thien": {
       "appCode": "live-thien",
@@ -438,7 +462,9 @@
       "installerSha256": "2da9d0bfe8bc1a2c5272b4a4120f64fa5b46f26c8b5d90e4a166a802bbfb6cb8",
       "requiresFullInstaller": true,
       "releaseNotes": "Hồ Sen Tĩnh Tâm Pro v1.1.2 (Port 4037 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7.2 (Chữ ký số Ed25519 KEY2 khóa chéo appCode + vé phiên LEASE2 Nonce 128-bit, Bytenode V8 .jsc + C# Launcher kiểm định 3 mã SHA-256 Runtime, khóa CSP script-src self & kho riêng Birken Vault) trên nền Hồ Sen 360°, 5 bậc quà Ngũ Phúc Liên Hoa, 3 bản nhạc thiền ~52 phút & 2 giọng AI Thiền Tâm Đức + Ngọc Linh!",
-      "updatedAt": "2026-12-15T08:24:18.910Z"
+      "updatedAt": "2026-12-15T08:24:18.910Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "live-dua-xe-dap": {
       "appCode": "live-dua-xe-dap",
@@ -452,7 +478,9 @@
       "installerSha256": "dda32d2cc6883c280072b3efb6838f8b28d14c3ee50a16edb498d1918a9acc36",
       "requiresFullInstaller": true,
       "releaseNotes": "Đua Xe Đạp Xuyên Việt 3D Pro v1.0.3 (Port 4038 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Bảo Mật Vòng 7.2 (19/19 Gates — Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng RAM, vé phiên LEASE2 Nonce 128-bit chống Server ảo, khóa 3 chiều TRIAL12H & màn hình tạm nghỉ OBS trung tính chuẩn TikTok Policy, Bytenode V8 .jsc + C# Launcher khóa SHA-256 3 tệp & kho phát hành riêng tư Birken Vault)!",
-      "updatedAt": "2026-12-15T08:00:13.006Z"
+      "updatedAt": "2026-12-15T08:00:13.006Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "live-cong-thanh": {
       "appCode": "live-cong-thanh",
@@ -489,7 +517,9 @@
       "installerSha256": "64a5466b87a48975174456f7e2e8a5fb34b1619ff2fdc7ffb7027241de29a216",
       "requiresFullInstaller": true,
       "releaseNotes": "Ronaldo vs Messi Pro v1.0.2: Nâng cấp Lá Chắn Bảo Mật Bản Quyền Vòng 7.2 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + Chống CSRF/Strict CSP + SHA-256 Runtime Launcher + Kho phát hành riêng tư Birken Vault).",
-      "updatedAt": "2026-12-15T10:58:10.549Z"
+      "updatedAt": "2026-12-15T10:58:10.549Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "vieneu-voicepack": {
       "appCode": "vieneu-voicepack",
@@ -513,7 +543,9 @@
       "installerSha256": "4dc099aeba190a24c2a8569179a952ba09fc666ce44938896dff8dc631f7516b",
       "requiresFullInstaller": true,
       "releaseNotes": "Đỉnh Tháp Non Sông Pro v1.3.4: Nâng cấp Lá Chắn Bảo Mật Bản Quyền Vòng 7 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Kho phát hành riêng tư Birken Vault).",
-      "updatedAt": "2026-12-15T06:33:17.571Z"
+      "updatedAt": "2026-12-15T06:33:17.571Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "live-tien-len-viet-nam": {
       "appCode": "live-tien-len-viet-nam",
@@ -527,7 +559,9 @@
       "installerSha256": "20b1267454744ed892743f697ca33ee733d4ae58ab1d83353ad41e89715c51d1",
       "requiresFullInstaller": true,
       "releaseNotes": "Tiến Lên Việt Nam Pro v1.2.2 (Port 3358 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7 (Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng, vé phiên LEASE2 Nonce 128-bit chống giả mạo, cổng tải 4 game vé 1 lần 65s & kho phát hành riêng tư Birken Vault) trên nền 7 làn cầu tách hở 3D, 6 thế giới đường đua & 16 biểu tượng quà TikTok 1:1!",
-      "updatedAt": "2026-12-15T04:37:06.488Z"
+      "updatedAt": "2026-12-15T04:37:06.488Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "live-newcity": {
       "appCode": "live-newcity",
@@ -535,19 +569,19 @@
       "tier": "USD_999",
       "latestVersion": "1.0.1",
       "releaseDate": "2026-12-13",
-      "tag": "newcity-v1.0.1",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/newcity-v1.0.1/New-City-Trivia-Pro-Setup-v1.0.1.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/newcity-v1.0.1/New-City-Trivia-Pro-Setup-v1.0.1.exe",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-newcity&os=win",
+      "winUrl": "https://duongbirken.deta.vn/api/download?app=live-newcity&os=win",
       "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/newcity-v1.0.1/New-City-Trivia-Pro-Setup-v1.0.1.exe",
-      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/newcity-v1.0.1/New-City-Trivia-Pro-v1.0.1-macOS.zip",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=live-newcity&os=mac",
       "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/newcity-v1.0.1/New-City-Trivia-Pro-v1.0.1-macOS.zip",
       "androidUrl": "",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/newcity-v1.0.1/newcity-patch-v1.0.1.zip",
+      "patchUrl": "",
       "patchSha256": "225c726009f0e5ea232e904a93c9b54bf1887686bf006a93c42a88323972183d",
       "patchSizeBytes": 26185753,
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.0.1 (Windows .EXE · macOS .ZIP Unix 0755 · 1-Click Hot-Patch OTA): Nâng cấp chuẩn Bảo mật & Chống Clone 2026 (Bytenode V8 Bytecode .jsc + IIFE RC4 + domainLock + Chữ ký số Ed25519 trialSeal + Khóa an toàn sóng LIVE HTTP 409) và Chào Xuống LIVE 2 tầng 12s.",
-      "updatedAt": "2026-12-13T18:47:09.720Z"
+      "updatedAt": "2026-12-13T18:47:09.720Z",
+      "vaultProtected": true
     },
     "live-bigcat": {
       "appCode": "live-bigcat",
@@ -555,19 +589,19 @@
       "tier": "PRO_99K",
       "latestVersion": "1.0.1",
       "releaseDate": "2026-12-13",
-      "tag": "bigcat-v1.0.1",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/bigcat-v1.0.1/Meo-Map-AI-Pro-Setup-v1.0.1.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/bigcat-v1.0.1/Meo-Map-AI-Pro-Setup-v1.0.1.exe",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-bigcat&os=win",
+      "winUrl": "https://duongbirken.deta.vn/api/download?app=live-bigcat&os=win",
       "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/bigcat-v1.0.1/Meo-Map-AI-Pro-Setup-v1.0.1.exe",
-      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/bigcat-v1.0.1/Meo-Map-AI-Pro-v1.0.1-macOS.zip",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=live-bigcat&os=mac",
       "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/bigcat-v1.0.1/Meo-Map-AI-Pro-v1.0.1-macOS.zip",
       "androidUrl": "",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/bigcat-v1.0.1/bigcat-patch-v1.0.1.zip",
+      "patchUrl": "",
       "patchSha256": "0ce5e99e6db652dac1c7d373c1e49855c11567c86ed75aec46e82a1edcbb7518",
       "patchSizeBytes": 66053390,
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.0.1 (Windows .EXE · macOS .ZIP Unix 0755 · 1-Click Hot-Patch OTA): Nâng cấp chuẩn Bảo mật & Chống Clone 2026 (Bytenode V8 Bytecode .jsc + IIFE RC4 + domainLock + Chữ ký số Ed25519 trialSeal + Khóa an toàn sóng LIVE HTTP 409) và Chào Xuống LIVE 2 tầng 12s.",
-      "updatedAt": "2026-12-13T18:47:09.720Z"
+      "updatedAt": "2026-12-13T18:47:09.720Z",
+      "vaultProtected": true
     },
     "live-tong-kim": {
       "appCode": "live-tong-kim",
@@ -575,19 +609,19 @@
       "tier": "PRO_99K",
       "latestVersion": "1.0.1",
       "releaseDate": "2026-12-13",
-      "tag": "tongkim-v1.0.1",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tongkim-v1.0.1/Chien-Truong-Tong-Kim-Pro-Setup-v1.0.1.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tongkim-v1.0.1/Chien-Truong-Tong-Kim-Pro-Setup-v1.0.1.exe",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-tong-kim&os=win",
+      "winUrl": "https://duongbirken.deta.vn/api/download?app=live-tong-kim&os=win",
       "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tongkim-v1.0.1/Chien-Truong-Tong-Kim-Pro-Setup-v1.0.1.exe",
-      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tongkim-v1.0.1/Chien-Truong-Tong-Kim-Pro-v1.0.1-macOS.zip",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=live-tong-kim&os=mac",
       "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tongkim-v1.0.1/Chien-Truong-Tong-Kim-Pro-v1.0.1-macOS.zip",
       "androidUrl": "",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tongkim-v1.0.1/tongkim-patch-v1.0.1.zip",
+      "patchUrl": "",
       "patchSha256": "9c83b8ff352cae8cf86a7fea6aa11692b158bcb3ab9c30ac9dea0ea2c664c574",
       "patchSizeBytes": 8408446,
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.0.1 (Windows .EXE · macOS .ZIP Unix 0755 · 1-Click Hot-Patch OTA): Nâng cấp chuẩn Bảo mật & Chống Clone 2026 (Bytenode V8 Bytecode .jsc + IIFE RC4 + domainLock + Chữ ký số Ed25519 trialSeal + Khóa an toàn sóng LIVE HTTP 409) và Chào Xuống LIVE 2 tầng 12s.",
-      "updatedAt": "2026-12-13T18:47:09.720Z"
+      "updatedAt": "2026-12-13T18:47:09.720Z",
+      "vaultProtected": true
     },
     "vua-tieng-phap": {
       "appCode": "vua-tieng-phap",
@@ -595,19 +629,19 @@
       "tier": "PRO_99K",
       "latestVersion": "1.0.1",
       "releaseDate": "2026-12-13",
-      "tag": "tiengphap-v1.0.1",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tiengphap-v1.0.1/Vua-Tieng-Phap-Setup-v1.0.1.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tiengphap-v1.0.1/Vua-Tieng-Phap-Setup-v1.0.1.exe",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=vua-tieng-phap&os=win",
+      "winUrl": "https://duongbirken.deta.vn/api/download?app=vua-tieng-phap&os=win",
       "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tiengphap-v1.0.1/Vua-Tieng-Phap-Setup-v1.0.1.exe",
-      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tiengphap-v1.0.1/Vua-Tieng-Phap-v1.0.1-macOS.zip",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=vua-tieng-phap&os=mac",
       "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tiengphap-v1.0.1/Vua-Tieng-Phap-v1.0.1-macOS.zip",
-      "androidUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tiengphap-v1.0.1/Vua-Tieng-Phap-Android-v1.0.1.apk",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tiengphap-v1.0.1/tiengphap-patch-v1.0.1.zip",
+      "androidUrl": "https://duongbirken.deta.vn/api/download?app=vua-tieng-phap&os=android",
+      "patchUrl": "",
       "patchSha256": "4ddc9011ec07f0ccbb3879926c05dbfb18821a007c6f94bdff9cf4c07d34398c",
       "patchSizeBytes": 66199871,
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.0.1 (Windows .EXE · macOS .ZIP Unix 0755 · Android .APK · 1-Click Hot-Patch OTA): Nâng cấp chuẩn Bảo mật & Chống Clone 2026 (Bytenode V8 Bytecode .jsc + IIFE RC4 + domainLock + Chữ ký số Ed25519 trialSeal + Khóa an toàn sóng LIVE HTTP 409) và Chào Xuống LIVE 2 tầng 12s.",
-      "updatedAt": "2026-12-13T18:47:09.720Z"
+      "updatedAt": "2026-12-13T18:47:09.720Z",
+      "vaultProtected": true
     },
     "vua-han-ngu": {
       "appCode": "vua-han-ngu",
@@ -615,19 +649,19 @@
       "tier": "PRO_99K",
       "latestVersion": "1.0.1",
       "releaseDate": "2026-12-13",
-      "tag": "tiengtrung-v1.0.1",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tiengtrung-v1.0.1/Vua-Han-Ngu-Setup-v1.0.1.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tiengtrung-v1.0.1/Vua-Han-Ngu-Setup-v1.0.1.exe",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=vua-han-ngu&os=win",
+      "winUrl": "https://duongbirken.deta.vn/api/download?app=vua-han-ngu&os=win",
       "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tiengtrung-v1.0.1/Vua-Han-Ngu-Setup-v1.0.1.exe",
-      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tiengtrung-v1.0.1/Vua-Han-Ngu-v1.0.1-macOS.zip",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=vua-han-ngu&os=mac",
       "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tiengtrung-v1.0.1/Vua-Han-Ngu-v1.0.1-macOS.zip",
       "androidUrl": "",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tiengtrung-v1.0.1/tiengtrung-patch-v1.0.1.zip",
+      "patchUrl": "",
       "patchSha256": "f2d2df0da8f1c27755e7653c49c34bff52c209da9c2614d16cc5c04b8aaef6d8",
       "patchSizeBytes": 63330409,
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.0.1 (Windows .EXE · macOS .ZIP Unix 0755 · 1-Click Hot-Patch OTA): Nâng cấp chuẩn Bảo mật & Chống Clone 2026 (Bytenode V8 Bytecode .jsc + IIFE RC4 + domainLock + Chữ ký số Ed25519 trialSeal + Khóa an toàn sóng LIVE HTTP 409) và Chào Xuống LIVE 2 tầng 12s.",
-      "updatedAt": "2026-12-13T18:47:09.720Z"
+      "updatedAt": "2026-12-13T18:47:09.720Z",
+      "vaultProtected": true
     },
     "ai-la-trang-nguyen": {
       "appCode": "ai-la-trang-nguyen",
@@ -681,7 +715,9 @@
       "installerSha256": "90cac3b6ce91a8fc215a176fbf56bcd2c9187235027eaa63b2e9b97a16d75bad",
       "requiresFullInstaller": true,
       "releaseNotes": "Đại Hội Lân Xuân Pro v1.0.1: Nâng cấp Lá Chắn Bảo Mật Bản Quyền Vòng 7 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Kho phát hành riêng tư Birken Vault).",
-      "updatedAt": "2026-12-15T07:41:55.204Z"
+      "updatedAt": "2026-12-15T07:41:55.204Z",
+      "vaultProtected": true,
+      "patchUrl": ""
     },
     "ve-tranh-duong-pho": {
       "appCode": "ve-tranh-duong-pho",
