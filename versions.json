@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-15T12:31:54.973Z",
+  "updatedAt": "2026-12-15T12:37:45.498Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -681,6 +681,25 @@
       "requiresFullInstaller": true,
       "releaseNotes": "Đại Hội Lân Xuân Pro v1.0.1: Nâng cấp Lá Chắn Bảo Mật Bản Quyền Vòng 7 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Kho phát hành riêng tư Birken Vault).",
       "updatedAt": "2026-12-15T07:41:55.204Z"
+    },
+    "ve-tranh-duong-pho": {
+      "appCode": "ve-tranh-duong-pho",
+      "appName": "Vẽ Tranh Đường Phố",
+      "tier": "FREE_0D",
+      "latestVersion": "1.0.1",
+      "tag": "vetranh-v1.0.1",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vetranh-v1.0.1/Ve-Tranh-Duong-Pho-Setup-v1.0.1.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vetranh-v1.0.1/Ve-Tranh-Duong-Pho-Setup-v1.0.1.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vetranh-v1.0.1/Ve-Tranh-Duong-Pho-v1.0.1-macOS.zip",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/vetranh-v1.0.1/Ve-Tranh-Duong-Pho-HotPatch-v1.0.1.zip",
+      "installerSizeBytes": 40361774,
+      "macSizeBytes": 6722955,
+      "patchSizeBytes": 1280971,
+      "installerSha256": "65b2605daf8029681da57bb4069c3e0f7585fbcaabad8518767fed660fdbc6c8",
+      "macSha256": "8df8c9b64b915a4623618cb1e5d99f57d3240210cbbe81b69c871054320b0e2a",
+      "patchSha256": "beb57b6dea8d72f46a9679f647e81594db925ee4ff01a4744d1fcbbce7c8ddaa",
+      "publishedAt": "2026-12-15T12:37:45.499Z",
+      "releaseNotes": "Phiên bản v1.0.1 (Chuẩn Bảo Mật Vòng 7.2 · FREE 0đ Vĩnh Viễn · Port 3101 · Windows .EXE 38.49MB · macOS .ZIP Unix 0755 6.41MB · Hot-Patch OTA 1.22MB): 6 Thành phố Việt Nam & 6 Thành phố Thế Giới song ngữ VI/EN, Thuần Bytenode V8 .jsc (0 server.mjs/core.bin trên Windows & OTA), C# Launcher V2 xác thực SHA-256 3 tệp & tẩy 14 biến môi trường, khóa Localhost CSRF + Strict CSP script-src self, Shortcut Desktop UTF-16 IShellLinkW."
     }
   },
   "ai-livestream": {
