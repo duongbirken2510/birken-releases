@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-15T04:21:47.311Z",
+  "updatedAt": "2026-12-15T04:37:06.488Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -657,10 +657,10 @@
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=mac",
       "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=android",
-      "installerSha256": "ba32e0733ae4ce6ffd0b9278f3ecda68e899b75d6c6b3e53eb4bb59475cb9332",
+      "installerSha256": "20b1267454744ed892743f697ca33ee733d4ae58ab1d83353ad41e89715c51d1",
       "requiresFullInstaller": true,
       "releaseNotes": "Tiến Lên Việt Nam Pro v1.2.2 (Port 3358 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7 (Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng, vé phiên LEASE2 Nonce 128-bit chống giả mạo, cổng tải 4 game vé 1 lần 65s & kho phát hành riêng tư Birken Vault) trên nền 7 làn cầu tách hở 3D, 6 thế giới đường đua & 16 biểu tượng quà TikTok 1:1!",
-      "updatedAt": "2026-12-15T04:21:47.311Z"
+      "updatedAt": "2026-12-15T04:37:06.488Z"
     },
     "live-newcity": {
       "appCode": "live-newcity",
@@ -1449,10 +1449,10 @@
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=mac",
     "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=android",
-    "installerSha256": "ba32e0733ae4ce6ffd0b9278f3ecda68e899b75d6c6b3e53eb4bb59475cb9332",
+    "installerSha256": "20b1267454744ed892743f697ca33ee733d4ae58ab1d83353ad41e89715c51d1",
     "requiresFullInstaller": true,
     "releaseNotes": "Tiến Lên Việt Nam Pro v1.2.2 (Port 3358 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7 (Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng, vé phiên LEASE2 Nonce 128-bit chống giả mạo, cổng tải 4 game vé 1 lần 65s & kho phát hành riêng tư Birken Vault) trên nền 7 làn cầu tách hở 3D, 6 thế giới đường đua & 16 biểu tượng quà TikTok 1:1!",
-    "updatedAt": "2026-12-15T04:21:47.311Z"
+    "updatedAt": "2026-12-15T04:37:06.488Z"
   },
   "live-dai-hoi-lan-xuan": {
     "appCode": "live-dai-hoi-lan-xuan",
