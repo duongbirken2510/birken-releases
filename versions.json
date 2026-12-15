@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-15T12:40:53.100Z",
+  "updatedAt": "2026-12-15T13:16:21.911Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -427,25 +427,18 @@
       "patchUrl": ""
     },
     "live-dogandcat": {
-      "appName": "Đại Chiến Mèo vs Chó Pro",
-      "latestVersion": "1.0.1",
-      "releasedAt": "2026-12-07T15:04:34.736Z",
-      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=win",
-      "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/dogcat-v1.0.1/Dai-Chien-Meo-Cho-Setup-v1.0.1.exe",
-      "macUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=mac",
-      "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/dogcat-v1.0.1/Dai-Chien-Meo-Cho-v1.0.1-macOS.zip",
-      "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=android",
-      "patchUrl": "",
-      "patchSha256": "8a7a1ea05674fb76ab7c06ceef36900149dce4f50f12bafae085bc22c003ecf8",
-      "requiresFullInstaller": false,
-      "releaseNotes": "Phiên bản v1.0.1 (Windows .EXE · macOS .ZIP Unix 0755 · Android .APK · 1-Click Hot-Patch OTA): Nâng cấp chuẩn Bảo mật & Chống Clone 2026 (Bytenode V8 Bytecode .jsc + IIFE RC4 + domainLock + Chữ ký số Ed25519 trialSeal + Khóa an toàn sóng LIVE HTTP 409) và Chào Xuống LIVE 2 tầng 12s.",
       "appCode": "live-dogandcat",
+      "appName": "Đại Chiến Mèo vs Chó Pro",
       "tier": "PRO_99K",
-      "releaseDate": "2026-12-13",
-      "winUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=win",
-      "patchSizeBytes": 20439533,
-      "updatedAt": "2026-12-13T18:47:09.720Z",
-      "vaultProtected": true
+      "latestVersion": "1.0.2",
+      "releaseDate": "2026-12-15",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=mac",
+      "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=android",
+      "installerSha256": "287e6198fbb36cb1e3a0c8e3459c0b5dea23407894d3be8fb6d6438049f1a02d",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Đại Chiến Mèo vs Chó Pro v1.0.2: Nâng cấp chuẩn Bảo mật Chống Bẻ Khóa & Chống Phá Hoại Phiên LIVE Vòng 7.2 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + Strict CSP/CSRF + Pure Bytenode .jsc SHA-256 Runtime Launcher + IShellLinkW UTF-16 + Kho phát hành riêng tư Birken Vault).",
+      "updatedAt": "2026-12-15T13:16:21.911Z"
     },
     "live-thien": {
       "appCode": "live-thien",
@@ -1247,5 +1240,19 @@
     "requiresFullInstaller": true,
     "releaseNotes": "Đại Hội Lân Xuân Pro v1.0.1: Nâng cấp Lá Chắn Bảo Mật Bản Quyền Vòng 7 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Kho phát hành riêng tư Birken Vault).",
     "updatedAt": "2026-12-15T07:41:55.204Z"
+  },
+  "live-dogandcat": {
+    "appCode": "live-dogandcat",
+    "appName": "Đại Chiến Mèo vs Chó Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.2",
+    "releaseDate": "2026-12-15",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=mac",
+    "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=android",
+    "installerSha256": "287e6198fbb36cb1e3a0c8e3459c0b5dea23407894d3be8fb6d6438049f1a02d",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Đại Chiến Mèo vs Chó Pro v1.0.2: Nâng cấp chuẩn Bảo mật Chống Bẻ Khóa & Chống Phá Hoại Phiên LIVE Vòng 7.2 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + Strict CSP/CSRF + Pure Bytenode .jsc SHA-256 Runtime Launcher + IShellLinkW UTF-16 + Kho phát hành riêng tư Birken Vault).",
+    "updatedAt": "2026-12-15T13:16:21.911Z"
   }
 }
