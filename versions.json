@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-16T12:21:21.328Z",
+  "updatedAt": "2026-12-16T13:43:53.061Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -423,15 +423,15 @@
       "appCode": "live-dogandcat",
       "appName": "Đại Chiến Mèo vs Chó Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.2",
-      "releaseDate": "2026-12-15",
+      "latestVersion": "1.0.3",
+      "releaseDate": "2026-12-16",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=mac",
       "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=android",
-      "installerSha256": "287e6198fbb36cb1e3a0c8e3459c0b5dea23407894d3be8fb6d6438049f1a02d",
+      "installerSha256": "3443da360c5847e5d7937fe37bfd0ed5f3496eddc7ef8d9406ec56e6b827a842",
       "requiresFullInstaller": false,
-      "releaseNotes": "Đại Chiến Mèo vs Chó Pro v1.0.2: Nâng cấp chuẩn Bảo mật Chống Bẻ Khóa & Chống Phá Hoại Phiên LIVE Vòng 7.2 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + Strict CSP/CSRF + Pure Bytenode .jsc SHA-256 Runtime Launcher + IShellLinkW UTF-16 + Kho phát hành riêng tư Birken Vault).",
-      "updatedAt": "2026-12-15T13:16:21.911Z"
+      "releaseNotes": "Đại Chiến Mèo vs Chó Pro v1.0.3 (Windows .EXE 55.5MB · macOS .ZIP Unix 0755 19.5MB · Android .APK 11.4MB · 1-Click Hot-Patch OTA 10.2MB): Tích hợp @pixi/unsafe-eval v7.4.2 dựng Sân khấu WebGL 2.5D 60 FPS mượt tuyệt đối dưới Strict CSP script-src 'self', nâng cấp Trang Thanh Toán 3 Lựa Chọn Trọn Đời (99K · Combo 10 Game 680K/660K · VIP Full Kho 999K/979K + Mã CTV 30%), hộp thoại HWID trên Buồng lái & tự động đóng tiến trình cũ khi cài đè.",
+      "updatedAt": "2026-12-16T13:43:53.061Z"
     },
     "live-thien": {
       "appCode": "live-thien",
@@ -1241,15 +1241,15 @@
     "appCode": "live-dogandcat",
     "appName": "Đại Chiến Mèo vs Chó Pro",
     "tier": "PRO_99K",
-    "latestVersion": "1.0.2",
-    "releaseDate": "2026-12-15",
+    "latestVersion": "1.0.3",
+    "releaseDate": "2026-12-16",
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=mac",
     "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-dogandcat&os=android",
-    "installerSha256": "287e6198fbb36cb1e3a0c8e3459c0b5dea23407894d3be8fb6d6438049f1a02d",
+    "installerSha256": "3443da360c5847e5d7937fe37bfd0ed5f3496eddc7ef8d9406ec56e6b827a842",
     "requiresFullInstaller": false,
-    "releaseNotes": "Đại Chiến Mèo vs Chó Pro v1.0.2: Nâng cấp chuẩn Bảo mật Chống Bẻ Khóa & Chống Phá Hoại Phiên LIVE Vòng 7.2 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + Strict CSP/CSRF + Pure Bytenode .jsc SHA-256 Runtime Launcher + IShellLinkW UTF-16 + Kho phát hành riêng tư Birken Vault).",
-    "updatedAt": "2026-12-15T13:16:21.911Z"
+    "releaseNotes": "Đại Chiến Mèo vs Chó Pro v1.0.3 (Windows .EXE 55.5MB · macOS .ZIP Unix 0755 19.5MB · Android .APK 11.4MB · 1-Click Hot-Patch OTA 10.2MB): Tích hợp @pixi/unsafe-eval v7.4.2 dựng Sân khấu WebGL 2.5D 60 FPS mượt tuyệt đối dưới Strict CSP script-src 'self', nâng cấp Trang Thanh Toán 3 Lựa Chọn Trọn Đời (99K · Combo 10 Game 680K/660K · VIP Full Kho 999K/979K + Mã CTV 30%), hộp thoại HWID trên Buồng lái & tự động đóng tiến trình cũ khi cài đè.",
+    "updatedAt": "2026-12-16T13:43:53.061Z"
   },
   "world-race": {
     "appCode": "world-race",
