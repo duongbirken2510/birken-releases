@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-15T18:13:30.403Z",
+  "updatedAt": "2026-12-16T09:27:44.298Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -719,6 +719,20 @@
       "patchSha256": "beb57b6dea8d72f46a9679f647e81594db925ee4ff01a4744d1fcbbce7c8ddaa",
       "publishedAt": "2026-12-15T12:37:45.499Z",
       "releaseNotes": "Phiên bản v1.0.1 (Chuẩn Bảo Mật Vòng 7.2 · FREE 0đ Vĩnh Viễn · Port 3101 · Windows .EXE 38.49MB · macOS .ZIP Unix 0755 6.41MB · Hot-Patch OTA 1.22MB): 6 Thành phố Việt Nam & 6 Thành phố Thế Giới song ngữ VI/EN, Thuần Bytenode V8 .jsc (0 server.mjs/core.bin trên Windows & OTA), C# Launcher V2 xác thực SHA-256 3 tệp & tẩy 14 biến môi trường, khóa Localhost CSRF + Strict CSP script-src self, Shortcut Desktop UTF-16 IShellLinkW."
+    },
+    "world-race": {
+      "appCode": "world-race",
+      "appName": "World Race Pro",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-16",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=world-race&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=world-race&os=mac",
+      "installerSha256": "9e8d2ad696b2934155d4385665924df5b76c6cf81af9726eb467f959b794cce1",
+      "patchSha256": "fc004f702c0715c4439795e1179b60dadbc82f645c1be9ade320ebc413f34592",
+      "requiresFullInstaller": false,
+      "releaseNotes": "World Race Pro v1.0.0 (Port 4037 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường đua ngựa quốc tế 13 làn 9:16 (1080x1920 @ 60 FPS), 196 quốc gia tự động thế chỗ làn trống thông minh, 17 quà TikTok 3D chuẩn gốc, 2 chế độ ghi nhận lực đẩy, 4 mặt sân Derby và Lá Chắn Bảo Mật Vòng 7.2!",
+      "updatedAt": "2026-12-16T09:27:44.298Z"
     }
   },
   "ai-livestream": {
@@ -1236,5 +1250,19 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Đại Chiến Mèo vs Chó Pro v1.0.2: Nâng cấp chuẩn Bảo mật Chống Bẻ Khóa & Chống Phá Hoại Phiên LIVE Vòng 7.2 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + Strict CSP/CSRF + Pure Bytenode .jsc SHA-256 Runtime Launcher + IShellLinkW UTF-16 + Kho phát hành riêng tư Birken Vault).",
     "updatedAt": "2026-12-15T13:16:21.911Z"
+  },
+  "world-race": {
+    "appCode": "world-race",
+    "appName": "World Race Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-16",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=world-race&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=world-race&os=mac",
+    "installerSha256": "9e8d2ad696b2934155d4385665924df5b76c6cf81af9726eb467f959b794cce1",
+    "patchSha256": "fc004f702c0715c4439795e1179b60dadbc82f645c1be9ade320ebc413f34592",
+    "requiresFullInstaller": false,
+    "releaseNotes": "World Race Pro v1.0.0 (Port 4037 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường đua ngựa quốc tế 13 làn 9:16 (1080x1920 @ 60 FPS), 196 quốc gia tự động thế chỗ làn trống thông minh, 17 quà TikTok 3D chuẩn gốc, 2 chế độ ghi nhận lực đẩy, 4 mặt sân Derby và Lá Chắn Bảo Mật Vòng 7.2!",
+    "updatedAt": "2026-12-16T09:27:44.298Z"
   }
 }
