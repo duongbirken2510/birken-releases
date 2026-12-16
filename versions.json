@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-16T12:05:07.242Z",
+  "updatedAt": "2026-12-16T12:21:21.328Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -724,15 +724,15 @@
       "appCode": "world-race",
       "appName": "World Race Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.3",
+      "latestVersion": "1.0.4",
       "releaseDate": "2026-12-16",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=world-race&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=world-race&os=mac",
-      "installerSha256": "1570d3fc94b63d4810e174fabcf88576bd32dca014fe4d47305efc31eb6c420c",
-      "patchSha256": "1125282a85a2973a9dbcaec5970150a17f7390750414a5b1ace73e9e88e39c22",
+      "installerSha256": "ff576e047a8313a7b4b9dd1680c335ee27ab280e5f67325f961e07b42eaf4162",
+      "patchSha256": "bc3c27711b675215373a9e6912de043677e9348f103384b26ed1a9d38c16e64f",
       "requiresFullInstaller": false,
-      "releaseNotes": "World Race Pro v1.0.3 (Port 4037 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường đua ngựa quốc tế 13 làn 9:16 (1080x1920 @ 60 FPS), 196 quốc gia tự động thế chỗ làn trống thông minh, 17 quà TikTok 3D chuẩn gốc, 2 chế độ ghi nhận lực đẩy, 4 mặt sân Derby và Lá Chắn Bảo Mật Vòng 7.2!",
-      "updatedAt": "2026-12-16T12:05:07.242Z"
+      "releaseNotes": "World Race Pro v1.0.4 (Port 4037 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường đua ngựa quốc tế 13 làn 9:16 (1080x1920 @ 60 FPS), 196 quốc gia tự động thế chỗ làn trống thông minh, 17 quà TikTok 3D chuẩn gốc, 2 chế độ ghi nhận lực đẩy, 4 mặt sân Derby và Lá Chắn Bảo Mật Vòng 7.2!",
+      "updatedAt": "2026-12-16T12:21:21.328Z"
     }
   },
   "ai-livestream": {
@@ -1255,14 +1255,14 @@
     "appCode": "world-race",
     "appName": "World Race Pro",
     "tier": "PRO_99K",
-    "latestVersion": "1.0.3",
+    "latestVersion": "1.0.4",
     "releaseDate": "2026-12-16",
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=world-race&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=world-race&os=mac",
-    "installerSha256": "1570d3fc94b63d4810e174fabcf88576bd32dca014fe4d47305efc31eb6c420c",
-    "patchSha256": "1125282a85a2973a9dbcaec5970150a17f7390750414a5b1ace73e9e88e39c22",
+    "installerSha256": "ff576e047a8313a7b4b9dd1680c335ee27ab280e5f67325f961e07b42eaf4162",
+    "patchSha256": "bc3c27711b675215373a9e6912de043677e9348f103384b26ed1a9d38c16e64f",
     "requiresFullInstaller": false,
-    "releaseNotes": "World Race Pro v1.0.3 (Port 4037 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường đua ngựa quốc tế 13 làn 9:16 (1080x1920 @ 60 FPS), 196 quốc gia tự động thế chỗ làn trống thông minh, 17 quà TikTok 3D chuẩn gốc, 2 chế độ ghi nhận lực đẩy, 4 mặt sân Derby và Lá Chắn Bảo Mật Vòng 7.2!",
-    "updatedAt": "2026-12-16T12:05:07.242Z"
+    "releaseNotes": "World Race Pro v1.0.4 (Port 4037 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường đua ngựa quốc tế 13 làn 9:16 (1080x1920 @ 60 FPS), 196 quốc gia tự động thế chỗ làn trống thông minh, 17 quà TikTok 3D chuẩn gốc, 2 chế độ ghi nhận lực đẩy, 4 mặt sân Derby và Lá Chắn Bảo Mật Vòng 7.2!",
+    "updatedAt": "2026-12-16T12:21:21.328Z"
   }
 }
