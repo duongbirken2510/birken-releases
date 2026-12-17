@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-17T00:19:09.808Z",
+  "updatedAt": "2026-12-17T01:42:30.256Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -731,6 +731,20 @@
       "requiresFullInstaller": false,
       "releaseNotes": "World Race Pro v1.0.4 (Port 4037 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường đua ngựa quốc tế 13 làn 9:16 (1080x1920 @ 60 FPS), 196 quốc gia tự động thế chỗ làn trống thông minh, 17 quà TikTok 3D chuẩn gốc, 2 chế độ ghi nhận lực đẩy, 4 mặt sân Derby và Lá Chắn Bảo Mật Vòng 7.2!",
       "updatedAt": "2026-12-16T12:21:21.328Z"
+    },
+    "live-boat-racing-lite": {
+      "appCode": "live-boat-racing-lite",
+      "appName": "Đua Ghe Cộng Đồng Lite (2D · 0đ)",
+      "tier": "FREE_0D",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-17",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-boat-racing-lite&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=live-boat-racing-lite&os=mac",
+      "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-boat-racing-lite&os=android",
+      "installerSha256": "73bc402fbf6d4c8a69041ea5b47a742bc1dde4abb808fa17ac6b3d41a0bb7bee",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Đua Ghe Cộng Đồng Lite (2D · FREE 0đ Vĩnh Viễn) v1.0.0 (Port 3011 - Windows .EXE + macOS .ZIP 0755 + Android .APK): Bản 2D cơ bản miễn phí trọn đời kích hoạt qua SĐT Zalo, 34 tỉnh thành & biển đảo, 23 khúc sông 3 miền, Bình luận viên AI song ngữ, Đại Thủy Triều 200 tim ×2 tốc độ, Tiền kiểm chống lỗi kết nối TikTok 429 & Bảo mật Vòng 7.2!",
+      "updatedAt": "2026-12-17T01:42:30.256Z"
     }
   },
   "ai-livestream": {
@@ -1262,5 +1276,19 @@
     "requiresFullInstaller": false,
     "releaseNotes": "World Race Pro v1.0.4 (Port 4037 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường đua ngựa quốc tế 13 làn 9:16 (1080x1920 @ 60 FPS), 196 quốc gia tự động thế chỗ làn trống thông minh, 17 quà TikTok 3D chuẩn gốc, 2 chế độ ghi nhận lực đẩy, 4 mặt sân Derby và Lá Chắn Bảo Mật Vòng 7.2!",
     "updatedAt": "2026-12-16T12:21:21.328Z"
+  },
+  "live-boat-racing-lite": {
+    "appCode": "live-boat-racing-lite",
+    "appName": "Đua Ghe Cộng Đồng Lite (2D · 0đ)",
+    "tier": "FREE_0D",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-17",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-boat-racing-lite&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=live-boat-racing-lite&os=mac",
+    "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-boat-racing-lite&os=android",
+    "installerSha256": "73bc402fbf6d4c8a69041ea5b47a742bc1dde4abb808fa17ac6b3d41a0bb7bee",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Đua Ghe Cộng Đồng Lite (2D · FREE 0đ Vĩnh Viễn) v1.0.0 (Port 3011 - Windows .EXE + macOS .ZIP 0755 + Android .APK): Bản 2D cơ bản miễn phí trọn đời kích hoạt qua SĐT Zalo, 34 tỉnh thành & biển đảo, 23 khúc sông 3 miền, Bình luận viên AI song ngữ, Đại Thủy Triều 200 tim ×2 tốc độ, Tiền kiểm chống lỗi kết nối TikTok 429 & Bảo mật Vòng 7.2!",
+    "updatedAt": "2026-12-17T01:42:30.256Z"
   }
 }
