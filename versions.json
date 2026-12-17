@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-16T22:41:15.875Z",
+  "updatedAt": "2026-12-17T00:19:09.808Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -375,17 +375,15 @@
       "appCode": "live-boat-racing",
       "appName": "Đua Ghe 34 Tỉnh & Biển Đảo Pro",
       "tier": "PRO_99K",
-      "latestVersion": "2.2.2",
-      "releaseDate": "2026-12-15",
+      "latestVersion": "2.3.0",
+      "releaseDate": "2026-12-17",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-boat-racing&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=live-boat-racing&os=mac",
       "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-boat-racing&os=android",
-      "installerSha256": "0cabee7184a2a1910903c195d26ffd18ff8a730d8b43b7cbf6b12bcf1f18e513",
+      "installerSha256": "0628c63d8db1a72ebeb6ef6000151156c5fb48317c0325b51914498914094438",
       "requiresFullInstaller": true,
-      "releaseNotes": "Đua Ghe 34 Tỉnh & Biển Đảo Pro v2.2.2 (Port 3010 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp toàn diện Lá Chắn Bảo Mật Vòng 7.2 (19/19 Gates — Chữ ký số Ed25519 V2 KEY2 + LEASE2 Nonce 128-bit, Khóa 3 chiều khi hết hạn TRIAL12H an toàn TikTok LIVE, Bytenode V8 server.jsc + C# Launcher V2 SHA-256 + Native UTF-16 Shortcut, Chống Localhost CSRF & CSP script-src self, Tiền kiểm trạng thái phòng LIVE chống cháy quota EulerStream 429 & Kho phát hành riêng tư Birken Vault)!",
-      "updatedAt": "2026-12-15T08:17:39.939Z",
-      "vaultProtected": true,
-      "patchUrl": ""
+      "releaseNotes": "Đua Ghe 34 Tỉnh & Biển Đảo Pro v2.3.0 (Port 3010 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp 5 Cấp Ghe 3D phóng to theo 4 mức quà (1·5·10·20 xu tùy chỉnh tự do), 3D VFX Google Flow Alpha (Lốc Xoáy làm chậm đối thủ, Cá Chép Vàng, Thuyền Rồng), Quà rơi từ Bảng Tiếp Sức + Zoom cận cảnh x3 + Đạo diễn Camera 4 chế độ, Sân khấu 10 ghe chia 2 khoảng không đè nhau, Tối giản HUD, Lưu nhiều kênh Đã LIVE & Bảo Mật Vòng 7.2 (19/19 Gates)!",
+      "updatedAt": "2026-12-17T00:19:09.808Z"
     },
     "live-thanh-pho-tri-thuc": {
       "appCode": "live-thanh-pho-tri-thuc",
@@ -1089,15 +1087,15 @@
     "appCode": "live-boat-racing",
     "appName": "Đua Ghe 34 Tỉnh & Biển Đảo Pro",
     "tier": "PRO_99K",
-    "latestVersion": "2.2.2",
-    "releaseDate": "2026-12-15",
+    "latestVersion": "2.3.0",
+    "releaseDate": "2026-12-17",
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-boat-racing&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=live-boat-racing&os=mac",
     "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-boat-racing&os=android",
-    "installerSha256": "0cabee7184a2a1910903c195d26ffd18ff8a730d8b43b7cbf6b12bcf1f18e513",
+    "installerSha256": "0628c63d8db1a72ebeb6ef6000151156c5fb48317c0325b51914498914094438",
     "requiresFullInstaller": true,
-    "releaseNotes": "Đua Ghe 34 Tỉnh & Biển Đảo Pro v2.2.2 (Port 3010 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp toàn diện Lá Chắn Bảo Mật Vòng 7.2 (19/19 Gates — Chữ ký số Ed25519 V2 KEY2 + LEASE2 Nonce 128-bit, Khóa 3 chiều khi hết hạn TRIAL12H an toàn TikTok LIVE, Bytenode V8 server.jsc + C# Launcher V2 SHA-256 + Native UTF-16 Shortcut, Chống Localhost CSRF & CSP script-src self, Tiền kiểm trạng thái phòng LIVE chống cháy quota EulerStream 429 & Kho phát hành riêng tư Birken Vault)!",
-    "updatedAt": "2026-12-15T08:17:39.939Z"
+    "releaseNotes": "Đua Ghe 34 Tỉnh & Biển Đảo Pro v2.3.0 (Port 3010 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp 5 Cấp Ghe 3D phóng to theo 4 mức quà (1·5·10·20 xu tùy chỉnh tự do), 3D VFX Google Flow Alpha (Lốc Xoáy làm chậm đối thủ, Cá Chép Vàng, Thuyền Rồng), Quà rơi từ Bảng Tiếp Sức + Zoom cận cảnh x3 + Đạo diễn Camera 4 chế độ, Sân khấu 10 ghe chia 2 khoảng không đè nhau, Tối giản HUD, Lưu nhiều kênh Đã LIVE & Bảo Mật Vòng 7.2 (19/19 Gates)!",
+    "updatedAt": "2026-12-17T00:19:09.808Z"
   },
   "live-thanh-pho-tri-thuc": {
     "appCode": "live-thanh-pho-tri-thuc",
