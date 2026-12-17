@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-17T13:35:55.015Z",
+  "updatedAt": "2026-12-17T21:31:35.517Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -739,6 +739,23 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Đua Ghe Cộng Đồng Lite (2D · FREE 0đ Vĩnh Viễn) v1.0.0 (Port 3011 - Windows .EXE + macOS .ZIP 0755 + Android .APK): Bản 2D cơ bản miễn phí trọn đời kích hoạt qua SĐT Zalo, 34 tỉnh thành & biển đảo, 23 khúc sông 3 miền, Bình luận viên AI song ngữ, Đại Thủy Triều 200 tim ×2 tốc độ, Tiền kiểm chống lỗi kết nối TikTok 429 & Bảo mật Vòng 7.2!",
       "updatedAt": "2026-12-17T01:42:30.256Z"
+    },
+    "thai-anh-pixel": {
+      "appCode": "thai-anh-pixel",
+      "appName": "Thái Ảnh Pixel 3D — Pixel Slice ASMR",
+      "tier": "FREE_0D",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-17",
+      "tag": "thai-anh-pixel-v1.0.0",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/Thai-Anh-Pixel-3D-Setup-v1.0.0.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/Thai-Anh-Pixel-3D-Setup-v1.0.0.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/Thai-Anh-Pixel-3D-v1.0.0-macOS.zip",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/thai-anh-pixel-patch-v1.0.0.zip",
+      "patchSha256": "f3586981ee354f22c951e02bef039c6fe06d08f77e1c6494352d970376b27c75",
+      "patchSizeBytes": 2490396,
+      "requiresFullInstaller": false,
+      "releaseNotes": "Phiên bản v1.0.0 (Miễn phí Cộng đồng Vĩnh Viễn 0đ · Windows .EXE, macOS .ZIP & Hot-Patch OTA SHA-256): Sân khấu Thái Khối Pixel Voxel 3D Octave Bisection 9:16 (1080x1920 · 60 FPS · tới 36.864 khối 3D), 6 tầng độ nét (Bình luận miễn phí 16x16 + 5 mốc quà cộng dồn xu nâng cấp trực tiếp trên thớt), 5 hình nền 3D Studio đổi 1 chạm, 6 vũ khí 3D âm thanh ASMR, Kệ sưu tập gỗ, Tranh ghép chung 36/64 ô và Dual-View 0% GPU.",
+      "updatedAt": "2026-12-17T21:31:35.517Z"
     }
   },
   "ai-livestream": {
@@ -1298,5 +1315,22 @@
     "requiresFullInstaller": false,
     "releaseNotes": "New City Trivia Pro v1.0.2 (Port 4035 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Game Show Đố Vui Tiếng Anh Quốc Tế A·B·C·D Tự Động 9:16 (1080x1920 @ 60 FPS), 2.053 câu hỏi 9 chủ đề chống lộ đáp án, 5 bối cảnh đô thị chuyển động, 8 giọng MC AI Mỹ/Anh/Úc và Lá Chắn Bảo Mật Vòng 7.2!",
     "updatedAt": "2026-12-17T13:35:55.015Z"
+  },
+  "thai-anh-pixel": {
+    "appCode": "thai-anh-pixel",
+    "appName": "Thái Ảnh Pixel 3D — Pixel Slice ASMR",
+    "tier": "FREE_0D",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-17",
+    "tag": "thai-anh-pixel-v1.0.0",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/Thai-Anh-Pixel-3D-Setup-v1.0.0.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/Thai-Anh-Pixel-3D-Setup-v1.0.0.exe",
+    "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/Thai-Anh-Pixel-3D-v1.0.0-macOS.zip",
+    "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/thai-anh-pixel-patch-v1.0.0.zip",
+    "patchSha256": "f3586981ee354f22c951e02bef039c6fe06d08f77e1c6494352d970376b27c75",
+    "patchSizeBytes": 2490396,
+    "requiresFullInstaller": false,
+    "releaseNotes": "Phiên bản v1.0.0 (Miễn phí Cộng đồng Vĩnh Viễn 0đ · Windows .EXE, macOS .ZIP & Hot-Patch OTA SHA-256): Sân khấu Thái Khối Pixel Voxel 3D Octave Bisection 9:16 (1080x1920 · 60 FPS · tới 36.864 khối 3D), 6 tầng độ nét (Bình luận miễn phí 16x16 + 5 mốc quà cộng dồn xu nâng cấp trực tiếp trên thớt), 5 hình nền 3D Studio đổi 1 chạm, 6 vũ khí 3D âm thanh ASMR, Kệ sưu tập gỗ, Tranh ghép chung 36/64 ô và Dual-View 0% GPU.",
+    "updatedAt": "2026-12-17T21:31:35.517Z"
   }
 }
