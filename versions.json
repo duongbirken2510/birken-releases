@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-17T01:42:30.256Z",
+  "updatedAt": "2026-12-17T13:35:55.015Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -546,22 +546,16 @@
     "live-newcity": {
       "appCode": "live-newcity",
       "appName": "New City Trivia Pro",
-      "tier": "USD_999",
-      "latestVersion": "1.0.1",
-      "releaseDate": "2026-12-13",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.2",
+      "releaseDate": "2026-12-17",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-newcity&os=win",
-      "winUrl": "https://duongbirken.deta.vn/api/download?app=live-newcity&os=win",
-      "windowsUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/newcity-v1.0.1/New-City-Trivia-Pro-Setup-v1.0.1.exe",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=live-newcity&os=mac",
-      "macosUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/newcity-v1.0.1/New-City-Trivia-Pro-v1.0.1-macOS.zip",
-      "androidUrl": "",
-      "patchUrl": "",
-      "patchSha256": "225c726009f0e5ea232e904a93c9b54bf1887686bf006a93c42a88323972183d",
-      "patchSizeBytes": 26185753,
+      "installerSha256": "a120e4850ec36d7373cb9f83397274519cb6cdce706b336ae62924759c450bd6",
+      "patchSha256": "b68127f2b5875d94d1f48ffc0b481abc2e50e6d52d7eb94cff352717347b63a8",
       "requiresFullInstaller": false,
-      "releaseNotes": "Phiên bản v1.0.1 (Windows .EXE · macOS .ZIP Unix 0755 · 1-Click Hot-Patch OTA): Nâng cấp chuẩn Bảo mật & Chống Clone 2026 (Bytenode V8 Bytecode .jsc + IIFE RC4 + domainLock + Chữ ký số Ed25519 trialSeal + Khóa an toàn sóng LIVE HTTP 409) và Chào Xuống LIVE 2 tầng 12s.",
-      "updatedAt": "2026-12-13T18:47:09.720Z",
-      "vaultProtected": true
+      "releaseNotes": "New City Trivia Pro v1.0.2 (Port 4035 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Game Show Đố Vui Tiếng Anh Quốc Tế A·B·C·D Tự Động 9:16 (1080x1920 @ 60 FPS), 2.053 câu hỏi 9 chủ đề chống lộ đáp án, 5 bối cảnh đô thị chuyển động, 8 giọng MC AI Mỹ/Anh/Úc và Lá Chắn Bảo Mật Vòng 7.2!",
+      "updatedAt": "2026-12-17T13:35:55.015Z"
     },
     "live-bigcat": {
       "appCode": "live-bigcat",
@@ -1290,5 +1284,19 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Đua Ghe Cộng Đồng Lite (2D · FREE 0đ Vĩnh Viễn) v1.0.0 (Port 3011 - Windows .EXE + macOS .ZIP 0755 + Android .APK): Bản 2D cơ bản miễn phí trọn đời kích hoạt qua SĐT Zalo, 34 tỉnh thành & biển đảo, 23 khúc sông 3 miền, Bình luận viên AI song ngữ, Đại Thủy Triều 200 tim ×2 tốc độ, Tiền kiểm chống lỗi kết nối TikTok 429 & Bảo mật Vòng 7.2!",
     "updatedAt": "2026-12-17T01:42:30.256Z"
+  },
+  "live-newcity": {
+    "appCode": "live-newcity",
+    "appName": "New City Trivia Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.2",
+    "releaseDate": "2026-12-17",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-newcity&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=live-newcity&os=mac",
+    "installerSha256": "a120e4850ec36d7373cb9f83397274519cb6cdce706b336ae62924759c450bd6",
+    "patchSha256": "b68127f2b5875d94d1f48ffc0b481abc2e50e6d52d7eb94cff352717347b63a8",
+    "requiresFullInstaller": false,
+    "releaseNotes": "New City Trivia Pro v1.0.2 (Port 4035 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Game Show Đố Vui Tiếng Anh Quốc Tế A·B·C·D Tự Động 9:16 (1080x1920 @ 60 FPS), 2.053 câu hỏi 9 chủ đề chống lộ đáp án, 5 bối cảnh đô thị chuyển động, 8 giọng MC AI Mỹ/Anh/Úc và Lá Chắn Bảo Mật Vòng 7.2!",
+    "updatedAt": "2026-12-17T13:35:55.015Z"
   }
 }
