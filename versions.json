@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-17T22:54:52.726Z",
+  "updatedAt": "2026-12-17T23:13:31.818Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -770,6 +770,21 @@
       "requiresFullInstaller": false,
       "releaseNotes": "World Train Express Pro v1.0.0 (Port 4042 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường Đua Tàu Hỏa 3D Quốc Tế 8 làn × 4 toa (1080x1920 @ 60 FPS), 196 quốc gia, 36 quà TikTok 3D tùy chỉnh riêng từng nước, 3 Lớp Siêu VFX Quà Tặng + Slow-Motion 0.18x, 5 Thời tiết 3D Tự động, 5 Công tắc tích điểm Kilomet/Xu và Lá Chắn Bảo Mật Vòng 7.2!",
       "updatedAt": "2026-12-17T22:54:52.726Z"
+    },
+    "student-desk-war": {
+      "appCode": "student-desk-war",
+      "appName": "Student Desk War Pro — Đại Chiến Bàn Học",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-17",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=student-desk-war&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=student-desk-war&os=mac",
+      "installerSha256": "58a172264d71431455d20a0a8b76c2722f6f58af93a1123e1535e503a2c13874",
+      "macZipSha256": "8b1e2df5c3b75d4c4da2358b6c352bfa13e48d0e02da22efc8afc0d9c7626453",
+      "patchSha256": "81667ce2edbe0cc6f2c9b42fe5f316b449f0908019f7c094f49bccea87e38f0b",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Student Desk War Pro — Đại Chiến Bàn Học v1.0.0 (Port 4041 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường kéo co bàn học Nam vs Nữ 9:16 @ 60 FPS (Trượt bàn ngang động + Uốn thân Live2D sắc nét 100% + Nghiêng ghế 2 nấc), 4 Bối cảnh lớp học, 17 quà TikTok & 6 Binh chủng tùy chỉnh, AI Giữ Nhiệt Khi Vắng tự nhường khách thật, Lễ Vinh Danh Ngôi Sao Tiếp Viện Số 1 cuối hiệp và Lá Chắn Bảo Mật Vòng 7.2!",
+      "updatedAt": "2026-12-17T23:13:31.818Z"
     }
   },
   "ai-livestream": {
@@ -1360,5 +1375,20 @@
     "requiresFullInstaller": false,
     "releaseNotes": "World Train Express Pro v1.0.0 (Port 4042 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường Đua Tàu Hỏa 3D Quốc Tế 8 làn × 4 toa (1080x1920 @ 60 FPS), 196 quốc gia, 36 quà TikTok 3D tùy chỉnh riêng từng nước, 3 Lớp Siêu VFX Quà Tặng + Slow-Motion 0.18x, 5 Thời tiết 3D Tự động, 5 Công tắc tích điểm Kilomet/Xu và Lá Chắn Bảo Mật Vòng 7.2!",
     "updatedAt": "2026-12-17T22:54:52.726Z"
+  },
+  "student-desk-war": {
+    "appCode": "student-desk-war",
+    "appName": "Student Desk War Pro — Đại Chiến Bàn Học",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-17",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=student-desk-war&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=student-desk-war&os=mac",
+    "installerSha256": "58a172264d71431455d20a0a8b76c2722f6f58af93a1123e1535e503a2c13874",
+    "macZipSha256": "8b1e2df5c3b75d4c4da2358b6c352bfa13e48d0e02da22efc8afc0d9c7626453",
+    "patchSha256": "81667ce2edbe0cc6f2c9b42fe5f316b449f0908019f7c094f49bccea87e38f0b",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Student Desk War Pro — Đại Chiến Bàn Học v1.0.0 (Port 4041 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường kéo co bàn học Nam vs Nữ 9:16 @ 60 FPS (Trượt bàn ngang động + Uốn thân Live2D sắc nét 100% + Nghiêng ghế 2 nấc), 4 Bối cảnh lớp học, 17 quà TikTok & 6 Binh chủng tùy chỉnh, AI Giữ Nhiệt Khi Vắng tự nhường khách thật, Lễ Vinh Danh Ngôi Sao Tiếp Viện Số 1 cuối hiệp và Lá Chắn Bảo Mật Vòng 7.2!",
+    "updatedAt": "2026-12-17T23:13:31.818Z"
   }
 }
