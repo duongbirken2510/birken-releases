@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-17T21:31:35.517Z",
+  "updatedAt": "2026-12-17T22:14:18.179Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -744,18 +744,18 @@
       "appCode": "thai-anh-pixel",
       "appName": "Thái Ảnh Pixel 3D — Pixel Slice ASMR",
       "tier": "FREE_0D",
-      "latestVersion": "1.0.0",
+      "latestVersion": "1.1.0",
       "releaseDate": "2026-12-17",
-      "tag": "thai-anh-pixel-v1.0.0",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/Thai-Anh-Pixel-3D-Setup-v1.0.0.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/Thai-Anh-Pixel-3D-Setup-v1.0.0.exe",
-      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/Thai-Anh-Pixel-3D-v1.0.0-macOS.zip",
-      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/thai-anh-pixel-patch-v1.0.0.zip",
-      "patchSha256": "f3586981ee354f22c951e02bef039c6fe06d08f77e1c6494352d970376b27c75",
-      "patchSizeBytes": 2490396,
+      "tag": "thai-anh-pixel-v1.1.0",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.1.0/Thai-Anh-Pixel-3D-Setup-v1.1.0.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.1.0/Thai-Anh-Pixel-3D-Setup-v1.1.0.exe",
+      "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.1.0/Thai-Anh-Pixel-3D-v1.1.0-macOS.zip",
+      "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.1.0/thai-anh-pixel-patch-v1.1.0.zip",
+      "patchSha256": "1799ead8b72a67ff18504e69159a97bb128fa8f54f74e5b4eb7e55f39d256c0f",
+      "patchSizeBytes": 2731189,
       "requiresFullInstaller": false,
-      "releaseNotes": "Phiên bản v1.0.0 (Miễn phí Cộng đồng Vĩnh Viễn 0đ · Windows .EXE, macOS .ZIP & Hot-Patch OTA SHA-256): Sân khấu Thái Khối Pixel Voxel 3D Octave Bisection 9:16 (1080x1920 · 60 FPS · tới 36.864 khối 3D), 6 tầng độ nét (Bình luận miễn phí 16x16 + 5 mốc quà cộng dồn xu nâng cấp trực tiếp trên thớt), 5 hình nền 3D Studio đổi 1 chạm, 6 vũ khí 3D âm thanh ASMR, Kệ sưu tập gỗ, Tranh ghép chung 36/64 ô và Dual-View 0% GPU.",
-      "updatedAt": "2026-12-17T21:31:35.517Z"
+      "releaseNotes": "Phiên bản v1.1.0 (Miễn phí Cộng đồng Vĩnh Viễn 0đ · Windows .EXE, macOS .ZIP & Hot-Patch OTA SHA-256): Sân khấu Thái Khối Pixel Voxel 3D Octave Bisection 9:16 (1080x1920 · 60 FPS · tới 36.864 khối 3D), 6 tầng độ nét (Bình luận miễn phí 16x16 + 5 mốc quà cộng dồn xu nâng cấp trực tiếp trên thớt), 5 hình nền 3D Studio đổi 1 chạm, 6 vũ khí 3D âm thanh ASMR, Kệ sưu tập gỗ, Tranh ghép chung 36/64 ô và Dual-View 0% GPU.",
+      "updatedAt": "2026-12-17T22:14:18.179Z"
     }
   },
   "ai-livestream": {
@@ -1320,17 +1320,17 @@
     "appCode": "thai-anh-pixel",
     "appName": "Thái Ảnh Pixel 3D — Pixel Slice ASMR",
     "tier": "FREE_0D",
-    "latestVersion": "1.0.0",
+    "latestVersion": "1.1.0",
     "releaseDate": "2026-12-17",
-    "tag": "thai-anh-pixel-v1.0.0",
-    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/Thai-Anh-Pixel-3D-Setup-v1.0.0.exe",
-    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/Thai-Anh-Pixel-3D-Setup-v1.0.0.exe",
-    "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/Thai-Anh-Pixel-3D-v1.0.0-macOS.zip",
-    "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.0.0/thai-anh-pixel-patch-v1.0.0.zip",
-    "patchSha256": "f3586981ee354f22c951e02bef039c6fe06d08f77e1c6494352d970376b27c75",
-    "patchSizeBytes": 2490396,
+    "tag": "thai-anh-pixel-v1.1.0",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.1.0/Thai-Anh-Pixel-3D-Setup-v1.1.0.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.1.0/Thai-Anh-Pixel-3D-Setup-v1.1.0.exe",
+    "macUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.1.0/Thai-Anh-Pixel-3D-v1.1.0-macOS.zip",
+    "patchUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/thai-anh-pixel-v1.1.0/thai-anh-pixel-patch-v1.1.0.zip",
+    "patchSha256": "1799ead8b72a67ff18504e69159a97bb128fa8f54f74e5b4eb7e55f39d256c0f",
+    "patchSizeBytes": 2731189,
     "requiresFullInstaller": false,
-    "releaseNotes": "Phiên bản v1.0.0 (Miễn phí Cộng đồng Vĩnh Viễn 0đ · Windows .EXE, macOS .ZIP & Hot-Patch OTA SHA-256): Sân khấu Thái Khối Pixel Voxel 3D Octave Bisection 9:16 (1080x1920 · 60 FPS · tới 36.864 khối 3D), 6 tầng độ nét (Bình luận miễn phí 16x16 + 5 mốc quà cộng dồn xu nâng cấp trực tiếp trên thớt), 5 hình nền 3D Studio đổi 1 chạm, 6 vũ khí 3D âm thanh ASMR, Kệ sưu tập gỗ, Tranh ghép chung 36/64 ô và Dual-View 0% GPU.",
-    "updatedAt": "2026-12-17T21:31:35.517Z"
+    "releaseNotes": "Phiên bản v1.1.0 (Miễn phí Cộng đồng Vĩnh Viễn 0đ · Windows .EXE, macOS .ZIP & Hot-Patch OTA SHA-256): Sân khấu Thái Khối Pixel Voxel 3D Octave Bisection 9:16 (1080x1920 · 60 FPS · tới 36.864 khối 3D), 6 tầng độ nét (Bình luận miễn phí 16x16 + 5 mốc quà cộng dồn xu nâng cấp trực tiếp trên thớt), 5 hình nền 3D Studio đổi 1 chạm, 6 vũ khí 3D âm thanh ASMR, Kệ sưu tập gỗ, Tranh ghép chung 36/64 ô và Dual-View 0% GPU.",
+    "updatedAt": "2026-12-17T22:14:18.179Z"
   }
 }
