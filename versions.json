@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-17T22:14:18.179Z",
+  "updatedAt": "2026-12-17T22:54:52.726Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -756,6 +756,20 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Phiên bản v1.1.0 (Miễn phí Cộng đồng Vĩnh Viễn 0đ · Windows .EXE, macOS .ZIP & Hot-Patch OTA SHA-256): Sân khấu Thái Khối Pixel Voxel 3D Octave Bisection 9:16 (1080x1920 · 60 FPS · tới 36.864 khối 3D), 6 tầng độ nét (Bình luận miễn phí 16x16 + 5 mốc quà cộng dồn xu nâng cấp trực tiếp trên thớt), 5 hình nền 3D Studio đổi 1 chạm, 6 vũ khí 3D âm thanh ASMR, Kệ sưu tập gỗ, Tranh ghép chung 36/64 ô và Dual-View 0% GPU.",
       "updatedAt": "2026-12-17T22:14:18.179Z"
+    },
+    "world-train": {
+      "appCode": "world-train",
+      "appName": "World Train Express Pro",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-17",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=world-train&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=world-train&os=mac",
+      "installerSha256": "2fb43fab763b9678b5f3be8e0a358f7e1942b0d90d871a912e8cadd1000f84f0",
+      "patchSha256": "0050584772a61418c894308587a50b6d1565c46e7208bf163b79df2d7c2e43c7",
+      "requiresFullInstaller": false,
+      "releaseNotes": "World Train Express Pro v1.0.0 (Port 4042 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường Đua Tàu Hỏa 3D Quốc Tế 8 làn × 4 toa (1080x1920 @ 60 FPS), 196 quốc gia, 36 quà TikTok 3D tùy chỉnh riêng từng nước, 3 Lớp Siêu VFX Quà Tặng + Slow-Motion 0.18x, 5 Thời tiết 3D Tự động, 5 Công tắc tích điểm Kilomet/Xu và Lá Chắn Bảo Mật Vòng 7.2!",
+      "updatedAt": "2026-12-17T22:54:52.726Z"
     }
   },
   "ai-livestream": {
@@ -1332,5 +1346,19 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Phiên bản v1.1.0 (Miễn phí Cộng đồng Vĩnh Viễn 0đ · Windows .EXE, macOS .ZIP & Hot-Patch OTA SHA-256): Sân khấu Thái Khối Pixel Voxel 3D Octave Bisection 9:16 (1080x1920 · 60 FPS · tới 36.864 khối 3D), 6 tầng độ nét (Bình luận miễn phí 16x16 + 5 mốc quà cộng dồn xu nâng cấp trực tiếp trên thớt), 5 hình nền 3D Studio đổi 1 chạm, 6 vũ khí 3D âm thanh ASMR, Kệ sưu tập gỗ, Tranh ghép chung 36/64 ô và Dual-View 0% GPU.",
     "updatedAt": "2026-12-17T22:14:18.179Z"
+  },
+  "world-train": {
+    "appCode": "world-train",
+    "appName": "World Train Express Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-17",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=world-train&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=world-train&os=mac",
+    "installerSha256": "2fb43fab763b9678b5f3be8e0a358f7e1942b0d90d871a912e8cadd1000f84f0",
+    "patchSha256": "0050584772a61418c894308587a50b6d1565c46e7208bf163b79df2d7c2e43c7",
+    "requiresFullInstaller": false,
+    "releaseNotes": "World Train Express Pro v1.0.0 (Port 4042 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường Đua Tàu Hỏa 3D Quốc Tế 8 làn × 4 toa (1080x1920 @ 60 FPS), 196 quốc gia, 36 quà TikTok 3D tùy chỉnh riêng từng nước, 3 Lớp Siêu VFX Quà Tặng + Slow-Motion 0.18x, 5 Thời tiết 3D Tự động, 5 Công tắc tích điểm Kilomet/Xu và Lá Chắn Bảo Mật Vòng 7.2!",
+    "updatedAt": "2026-12-17T22:54:52.726Z"
   }
 }
