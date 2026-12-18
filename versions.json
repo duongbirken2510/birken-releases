@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-18T05:41:17.757Z",
+  "updatedAt": "2026-12-18T09:33:28.476Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -814,6 +814,21 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Bike Kingdom Pro v1.0.1 (Port 4039 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 199K & Mã Giới Thiệu CTV 30%): Đua Xe Đạp Quốc Tế TikTok LIVE 9:16 60 FPS (9 làn đua × 5 mặt đường Nhựa, Đất, Cỏ, Cát, Đá Cổ; 32+ Quốc Gia Toàn Cầu; 17 Quà TikTok 3D Nhảy; Chữ sân khấu EN/VI 0% Giọng AI an toàn bản quyền cho cả kênh LIVE Quốc Tế & Việt Nam; Thông báo cập nhật OTA 1-Click & Lá Chắn Bảo Mật Vòng 7.2)!",
       "updatedAt": "2026-12-18T05:41:17.757Z"
+    },
+    "goal-kingdom": {
+      "appCode": "goal-kingdom",
+      "appName": "Goal Kingdom Pro",
+      "tier": "PRO_199K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-18",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=goal-kingdom&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=goal-kingdom&os=mac",
+      "installerSha256": "0f58fce46ae6bbc5e99b1cde7fcb11e46e0f8f323370a5d17371f08b1a640017",
+      "macSha256": "5707e805b207c4f672305ff951fbd3195075e1a67fe5e645d1c4e8fd51ebd36f",
+      "patchSha256": "dc7f2dece87dca386a2296fe46f7ca9443e3eb333255de10b54bb4500927ea9a",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Goal Kingdom Pro v1.0.0 (Port 4044 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 199K & Mã Giới Thiệu CTV 30%): Đấu Trường Bóng Đá Đông Nam Á & Quốc Tế TikTok LIVE 9:16 60 FPS (7 làn sân cỏ × 5 chủ đề sân vận động + khán đài sôi động; 21+ Quốc Gia Toàn Cầu; 17 Quà TikTok 3D Nhảy; Cầu thủ tâng bóng nghệ thuật 5 điệu & sút phạt đền 11m tung lưới; Bảng Top 3 lật 3D hướng dẫn chơi; Ưu tiên vinh danh fan tặng quà; 0% Giọng AI an toàn bản quyền; OTA 1-Click & Bảo mật Vòng 7.2)!",
+      "updatedAt": "2026-12-18T09:33:28.476Z"
     }
   },
   "ai-livestream": {
@@ -1448,5 +1463,20 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Bike Kingdom Pro v1.0.1 (Port 4039 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 199K & Mã Giới Thiệu CTV 30%): Đua Xe Đạp Quốc Tế TikTok LIVE 9:16 60 FPS (9 làn đua × 5 mặt đường Nhựa, Đất, Cỏ, Cát, Đá Cổ; 32+ Quốc Gia Toàn Cầu; 17 Quà TikTok 3D Nhảy; Chữ sân khấu EN/VI 0% Giọng AI an toàn bản quyền cho cả kênh LIVE Quốc Tế & Việt Nam; Thông báo cập nhật OTA 1-Click & Lá Chắn Bảo Mật Vòng 7.2)!",
     "updatedAt": "2026-12-18T05:41:17.757Z"
+  },
+  "goal-kingdom": {
+    "appCode": "goal-kingdom",
+    "appName": "Goal Kingdom Pro",
+    "tier": "PRO_199K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-18",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=goal-kingdom&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=goal-kingdom&os=mac",
+    "installerSha256": "0f58fce46ae6bbc5e99b1cde7fcb11e46e0f8f323370a5d17371f08b1a640017",
+    "macSha256": "5707e805b207c4f672305ff951fbd3195075e1a67fe5e645d1c4e8fd51ebd36f",
+    "patchSha256": "dc7f2dece87dca386a2296fe46f7ca9443e3eb333255de10b54bb4500927ea9a",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Goal Kingdom Pro v1.0.0 (Port 4044 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 199K & Mã Giới Thiệu CTV 30%): Đấu Trường Bóng Đá Đông Nam Á & Quốc Tế TikTok LIVE 9:16 60 FPS (7 làn sân cỏ × 5 chủ đề sân vận động + khán đài sôi động; 21+ Quốc Gia Toàn Cầu; 17 Quà TikTok 3D Nhảy; Cầu thủ tâng bóng nghệ thuật 5 điệu & sút phạt đền 11m tung lưới; Bảng Top 3 lật 3D hướng dẫn chơi; Ưu tiên vinh danh fan tặng quà; 0% Giọng AI an toàn bản quyền; OTA 1-Click & Bảo mật Vòng 7.2)!",
+    "updatedAt": "2026-12-18T09:33:28.476Z"
   }
 }
