@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-18T05:36:36.330Z",
+  "updatedAt": "2026-12-18T05:41:17.757Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -799,6 +799,21 @@
       "requiresFullInstaller": false,
       "releaseNotes": "World Marathon Pro v1.0.0 (Port 4043 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 199K & Mã Giới Thiệu CTV 30%): Đấu Trường Điền Kinh Quốc Tế 3D 5–8 làn × 5 khung cảnh đường chạy 3D (Biển Xanh, Sân Đỏ Olympic, Thành Phố, Trên Đồi, Công Viên Sakura — 1080x1920 @ 60 FPS), VĐV Giải Phẫu 3D 2.0, Bục Huy Chương Olympic 3D & Photo-Finish Cắt Băng Đích Slow-Mo, 196 quốc gia, 32 quà TikTok phóng đại 3× rơi trúng VĐV, 4 chế độ Tiêu đề & Lá Chắn Bảo Mật Vòng 7.2!",
       "updatedAt": "2026-12-18T05:36:36.330Z"
+    },
+    "bike-kingdom": {
+      "appCode": "bike-kingdom",
+      "appName": "Bike Kingdom Pro",
+      "tier": "PRO_199K",
+      "latestVersion": "1.0.1",
+      "releaseDate": "2026-12-18",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=bike-kingdom&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=bike-kingdom&os=mac",
+      "installerSha256": "549f7af1394c1cb09f32e14734bb61f10536ce9681c988e181b21442df7f787d",
+      "macSha256": "df49cfcabfa33fd8bb93a916b9b55a3049b9dcaa34e6be8bd3b8bd9adeeff07c",
+      "patchSha256": "0338d5f39ae3ea2b8e4ecfd747fb3ac6900918d2001fcb1814b9d3ba47552004",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Bike Kingdom Pro v1.0.1 (Port 4039 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 199K & Mã Giới Thiệu CTV 30%): Đua Xe Đạp Quốc Tế TikTok LIVE 9:16 60 FPS (9 làn đua × 5 mặt đường Nhựa, Đất, Cỏ, Cát, Đá Cổ; 32+ Quốc Gia Toàn Cầu; 17 Quà TikTok 3D Nhảy; Chữ sân khấu EN/VI 0% Giọng AI an toàn bản quyền cho cả kênh LIVE Quốc Tế & Việt Nam; Thông báo cập nhật OTA 1-Click & Lá Chắn Bảo Mật Vòng 7.2)!",
+      "updatedAt": "2026-12-18T05:41:17.757Z"
     }
   },
   "ai-livestream": {
@@ -1418,5 +1433,20 @@
     "requiresFullInstaller": false,
     "releaseNotes": "World Marathon Pro v1.0.0 (Port 4043 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 199K & Mã Giới Thiệu CTV 30%): Đấu Trường Điền Kinh Quốc Tế 3D 5–8 làn × 5 khung cảnh đường chạy 3D (Biển Xanh, Sân Đỏ Olympic, Thành Phố, Trên Đồi, Công Viên Sakura — 1080x1920 @ 60 FPS), VĐV Giải Phẫu 3D 2.0, Bục Huy Chương Olympic 3D & Photo-Finish Cắt Băng Đích Slow-Mo, 196 quốc gia, 32 quà TikTok phóng đại 3× rơi trúng VĐV, 4 chế độ Tiêu đề & Lá Chắn Bảo Mật Vòng 7.2!",
     "updatedAt": "2026-12-18T05:36:36.330Z"
+  },
+  "bike-kingdom": {
+    "appCode": "bike-kingdom",
+    "appName": "Bike Kingdom Pro",
+    "tier": "PRO_199K",
+    "latestVersion": "1.0.1",
+    "releaseDate": "2026-12-18",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=bike-kingdom&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=bike-kingdom&os=mac",
+    "installerSha256": "549f7af1394c1cb09f32e14734bb61f10536ce9681c988e181b21442df7f787d",
+    "macSha256": "df49cfcabfa33fd8bb93a916b9b55a3049b9dcaa34e6be8bd3b8bd9adeeff07c",
+    "patchSha256": "0338d5f39ae3ea2b8e4ecfd747fb3ac6900918d2001fcb1814b9d3ba47552004",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Bike Kingdom Pro v1.0.1 (Port 4039 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 199K & Mã Giới Thiệu CTV 30%): Đua Xe Đạp Quốc Tế TikTok LIVE 9:16 60 FPS (9 làn đua × 5 mặt đường Nhựa, Đất, Cỏ, Cát, Đá Cổ; 32+ Quốc Gia Toàn Cầu; 17 Quà TikTok 3D Nhảy; Chữ sân khấu EN/VI 0% Giọng AI an toàn bản quyền cho cả kênh LIVE Quốc Tế & Việt Nam; Thông báo cập nhật OTA 1-Click & Lá Chắn Bảo Mật Vòng 7.2)!",
+    "updatedAt": "2026-12-18T05:41:17.757Z"
   }
 }
