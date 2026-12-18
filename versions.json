@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-18T02:31:59.058Z",
+  "updatedAt": "2026-12-18T05:36:36.330Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -785,6 +785,20 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Student Desk War Pro — Đại Chiến Bàn Học v1.0.0 (Port 4041 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường kéo co bàn học Nam vs Nữ 9:16 @ 60 FPS (Trượt bàn ngang động + Uốn thân Live2D sắc nét 100% + Nghiêng ghế 2 nấc), 4 Bối cảnh lớp học, 17 quà TikTok & 6 Binh chủng tùy chỉnh, AI Giữ Nhiệt Khi Vắng tự nhường khách thật, Lễ Vinh Danh Ngôi Sao Tiếp Viện Số 1 cuối hiệp và Lá Chắn Bảo Mật Vòng 7.2!",
       "updatedAt": "2026-12-17T23:13:31.818Z"
+    },
+    "world-marathon": {
+      "appCode": "world-marathon",
+      "appName": "World Marathon Pro",
+      "tier": "PRO_199K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-18",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=world-marathon&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=world-marathon&os=mac",
+      "installerSha256": "03290776b7af0b7414992e04e7f6f6721adca7a497c9796530e28ce999b9c904",
+      "patchSha256": "e3fe1db1ebec459892bdd62ce7427ec72c17c743276cd7b38dbba51d170014fc",
+      "requiresFullInstaller": false,
+      "releaseNotes": "World Marathon Pro v1.0.0 (Port 4043 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 199K & Mã Giới Thiệu CTV 30%): Đấu Trường Điền Kinh Quốc Tế 3D 5–8 làn × 5 khung cảnh đường chạy 3D (Biển Xanh, Sân Đỏ Olympic, Thành Phố, Trên Đồi, Công Viên Sakura — 1080x1920 @ 60 FPS), VĐV Giải Phẫu 3D 2.0, Bục Huy Chương Olympic 3D & Photo-Finish Cắt Băng Đích Slow-Mo, 196 quốc gia, 32 quà TikTok phóng đại 3× rơi trúng VĐV, 4 chế độ Tiêu đề & Lá Chắn Bảo Mật Vòng 7.2!",
+      "updatedAt": "2026-12-18T05:36:36.330Z"
     }
   },
   "ai-livestream": {
@@ -1390,5 +1404,19 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Student Desk War Pro — Đại Chiến Bàn Học v1.0.0 (Port 4041 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường kéo co bàn học Nam vs Nữ 9:16 @ 60 FPS (Trượt bàn ngang động + Uốn thân Live2D sắc nét 100% + Nghiêng ghế 2 nấc), 4 Bối cảnh lớp học, 17 quà TikTok & 6 Binh chủng tùy chỉnh, AI Giữ Nhiệt Khi Vắng tự nhường khách thật, Lễ Vinh Danh Ngôi Sao Tiếp Viện Số 1 cuối hiệp và Lá Chắn Bảo Mật Vòng 7.2!",
     "updatedAt": "2026-12-17T23:13:31.818Z"
+  },
+  "world-marathon": {
+    "appCode": "world-marathon",
+    "appName": "World Marathon Pro",
+    "tier": "PRO_199K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-18",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=world-marathon&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=world-marathon&os=mac",
+    "installerSha256": "03290776b7af0b7414992e04e7f6f6721adca7a497c9796530e28ce999b9c904",
+    "patchSha256": "e3fe1db1ebec459892bdd62ce7427ec72c17c743276cd7b38dbba51d170014fc",
+    "requiresFullInstaller": false,
+    "releaseNotes": "World Marathon Pro v1.0.0 (Port 4043 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 199K & Mã Giới Thiệu CTV 30%): Đấu Trường Điền Kinh Quốc Tế 3D 5–8 làn × 5 khung cảnh đường chạy 3D (Biển Xanh, Sân Đỏ Olympic, Thành Phố, Trên Đồi, Công Viên Sakura — 1080x1920 @ 60 FPS), VĐV Giải Phẫu 3D 2.0, Bục Huy Chương Olympic 3D & Photo-Finish Cắt Băng Đích Slow-Mo, 196 quốc gia, 32 quà TikTok phóng đại 3× rơi trúng VĐV, 4 chế độ Tiêu đề & Lá Chắn Bảo Mật Vòng 7.2!",
+    "updatedAt": "2026-12-18T05:36:36.330Z"
   }
 }
