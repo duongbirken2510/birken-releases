@@ -4,6 +4,18 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.23] - 2026-12-18
+
+### Added & Improved — Nhắc tên thành viên nhóm bằng `@` (`@mention` & `@Tất cả`) trên WhatsApp Chat chuẩn giao thức WhatsApp gốc
+- **Gõ `@` hoặc bấm nút `@` để nhắc tên thành viên trong nhóm WhatsApp (`UnifiedChannelComposer.vue` + `whatsapp-routes.ts`)**:
+  - Bổ sung API `GET /api/v1/whatsapp/conversations/:id/group-members` tổng hợp danh sách thành viên nhóm trực tiếp từ `sock.groupMetadata` (cache 45s), bảng ánh xạ định danh `WhatsappLidMapping` (`@lid` ↔ `@s.whatsapp.net`), danh bạ `Contact` CRM và lịch sử người nhắn trong nhóm (kèm vai trò `Trưởng nhóm` / `Quản trị viên` và ảnh đại diện).
+  - Trong khung gõ nhóm WhatsApp, gõ `@` (hoặc bấm nút `@` trên thanh công cụ) tự động mở popup tìm nhanh thành viên không dấu theo tên hoặc SĐT, hỗ trợ cả mục **`📢 @Tất cả`**, điều hướng bằng phím `↑↓` / `Enter` / `Tab` / `Esc` và giữ nguyên `@Tên` kể cả sau khi bấm **`Alt + T` Dịch nháp**.
+- **Đổ chuông nhắc tên thật 100% trên điện thoại khách & hiển thị thẻ `@Tên` hai chiều (`whatsapp-send-service.ts` + `whatsapp-listener-factory.ts`)**:
+  - Tự động mã hóa `@Tên thành viên` sang đúng chuẩn wire-format `@<userPart>` kèm `contextInfo.mentionedJid` (và `nonJidMentions = 1` cho `@Tất cả`) trên cả tin nhắn văn bản lẫn caption Ảnh / Video / Tệp đính kèm để điện thoại iOS/Android và WhatsApp Web hiển thị thẻ xanh bấm được và báo chuông tag riêng.
+  - Tự động giải mã chiều nhận: đổi các mã số `@849...` / `@1523...` (`@lid`) trong tin nhắn nhóm WhatsApp khách gửi đến thành thẻ **`@Tên thành viên`** nổi bật (tô màu vàng cam riêng khi khách nhắc tên chính số WhatsApp của công ty).
+
+---
+
 ## [1.3.22] - 2026-12-18
 
 ### Added & Improved — Dịch trực tiếp 2 chiều (Live 2-Way Translation) trên Zalo Chat đồng bộ với WhatsApp & Facebook
