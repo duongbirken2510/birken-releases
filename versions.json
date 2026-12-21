@@ -829,6 +829,24 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Goal Kingdom Pro v1.0.0 (Port 4044 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 199K & Mã Giới Thiệu CTV 30%): Đấu Trường Bóng Đá Đông Nam Á & Quốc Tế TikTok LIVE 9:16 60 FPS (7 làn sân cỏ × 5 chủ đề sân vận động + khán đài sôi động; 21+ Quốc Gia Toàn Cầu; 17 Quà TikTok 3D Nhảy; Cầu thủ tâng bóng nghệ thuật 5 điệu & sút phạt đền 11m tung lưới; Bảng Top 3 lật 3D hướng dẫn chơi; Ưu tiên vinh danh fan tặng quà; 0% Giọng AI an toàn bản quyền; OTA 1-Click & Bảo mật Vòng 7.2)!",
       "updatedAt": "2026-12-18T09:33:28.476Z"
+    },
+    "san-nhay-3d": {
+      "version": "1.0.0",
+      "latestVersion": "1.0.0",
+      "appCode": "san-nhay-3d",
+      "appName": "Sàn Nhảy Tương Tác 3D Pro",
+      "tier": "pro99k",
+      "isPrivateVault": true,
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=san-nhay-3d&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=san-nhay-3d&os=mac",
+      "installerSha256": "3ebc8ac9b84c77cdd9dcd3b3ef8c2cc649a05bd28bd6c03fc501d9c4b8b5994b",
+      "macZipSha256": "f37d9b4296cdd6614c90a7f7dcd6e15929aad4beff369aab16dd64704f9b6659",
+      "patchSha256": "60536a8407859c3288c0a70850e5b6a9fb08d234e9ed3e0bffc5a2059918b31f",
+      "setupSizeMB": 74.54,
+      "macSizeMB": 45.99,
+      "patchSizeMB": 23.41,
+      "releaseNotes": "Sàn Nhảy Tương Tác 3D Pro v1.0.0: 16 bộ nhân vật VRM 3D (8 Nam + 8 Nữ), 24 điệu nhảy mocap, tách riêng Phom Đồ & Màu Tóc qua mã 5 chữ cái, 3 làn Breakdance Finish, Nhảy Đôi, Chụp Ảnh Polaroid, 5 sân khấu 3D, 4 track nhạc EDM sạch bản quyền.",
+      "updatedAt": "2026-12-21T14:13:05.798Z"
     }
   },
   "ai-livestream": {
