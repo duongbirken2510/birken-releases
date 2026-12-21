@@ -4,6 +4,20 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.24] - 2026-12-21
+
+### Added & Improved — Tích hợp nhân quét SĐT B2B **Map-Scaper** trên Ứng dụng Máy Tính (`v1.3.7`) & Chiến dịch tiếp cận **Zalo / WhatsApp** an toàn
+- **Nhân quét SĐT B2B chạy trực tiếp trên máy trạm (`Banana-Chat.exe` / `.dmg` `v1.3.7` — 0% tải Server, chống Captcha IP máy chủ)**:
+  - Đóng gói engine Rust **`lead_scraper.rs`** trực tiếp vào ứng dụng máy tính Banana Chat (tự động nhận diện trình duyệt ẩn Chrome / Edge / Brave / Cốc Cốc trên Windows & macOS, giữ tiến trình chạy nền kể cả khi nhân viên chuyển tab sang trả lời khách).
+  - Hỗ trợ 2 nguồn quét chủ lực trong **`Marketing → Map-Scaper (Quét SĐT)`**: **(1) Quét Google Maps (+ Quét sâu Website địa điểm)** theo từ khóa & khu vực để trích xuất SĐT di động, link `wa.me` / `zalo.me`, Email, Địa chỉ; và **(2) Quét danh sách Website B2B** (tự động dò sâu các trang `/contact`, `/lien-he`, `/about`, `/gioi-thieu` cho cả tên miền Việt Nam & Quốc tế).
+  - Mở quyền truy cập trực tiếp cho toàn bộ nhân sự có quyền vào mục **Marketing**, kèm đối chiếu SĐT thời gian thực với dữ liệu `Contact` CRM (`✨ Khách mới` / `✓ Đã có trong CRM`), xuất file CSV UTF-8 mở chuẩn tiếng Việt trên Excel và lưu 1-Click vào **Tệp khách hàng**.
+- **Hỗ trợ SĐT đa quốc gia & Chiến dịch tiếp cận Zalo + WhatsApp nhỏ giọt an toàn (`list-import-service.ts` + `whatsapp-outreach-service.ts`)**:
+  - Nâng cấp bộ chuẩn hóa `CustomerList` chấp nhận cả SĐT di động Việt Nam (`09...` / `+84...`) lẫn SĐT quốc tế chuẩn E.164 (`+1...`, `+61...`, `+86...`, `+856...`) phục vụ khách hàng xuất khẩu B2B.
+  - Bổ sung mục **`Marketing → Chiến dịch WhatsApp`**: xoay vòng chia tải nhiều SIM WhatsApp (`Round-Robin`), kiểm tra số có đăng ký WhatsApp (`onWhatsApp`) trước khi gửi để không tốn hạn mức số lạ, giới hạn trần số lạ/SIM/ngày, giãn cách tự nhiên `60–150s`, hỗ trợ trộn nội dung **Spintax `{Xin chào|Chào|Hello}`** + biến `{name}`, `{website}`, `{region}`, `{address}` và tự mở luồng hội thoại trực tiếp trên tab **Chat WhatsApp**.
+  - Nâng cấp **`Marketing → Kết bạn Zalo từ tệp`**: cho phép tùy biến lời chào kết bạn hỗ trợ Spintax & biến `{name}` (tối đa 150 ký tự), cấu hình độ trễ an toàn và tự động bỏ qua SĐT quốc tế ngoài `+84`.
+
+---
+
 ## [1.3.23] - 2026-12-18
 
 ### Added & Improved — Nhắc tên thành viên nhóm bằng `@` (`@mention` & `@Tất cả`) trên WhatsApp Chat chuẩn giao thức WhatsApp gốc
