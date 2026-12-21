@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-21T05:49:10.941Z",
+  "updatedAt": "2026-12-21T09:34:11.918Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -533,15 +533,15 @@
       "appCode": "live-tien-len-viet-nam",
       "appName": "Tiến Lên Việt Nam Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.2.3",
-      "releaseDate": "2026-12-15",
+      "latestVersion": "1.2.4",
+      "releaseDate": "2026-12-21",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=mac",
       "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=android",
-      "installerSha256": "2f58761f6b3ac7f42552eedc525b804fa9a53b4279bb02975bf9ea11a9230eef",
+      "installerSha256": "8c3ce28936f1c12449a0b878127533764a832fa2d1178d276495700423ffbb69",
       "requiresFullInstaller": true,
-      "releaseNotes": "Tiến Lên Việt Nam Pro v1.2.3 (Port 3358 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Tích hợp Tiền Kiểm Phòng LIVE chống cháy hạn mức kết nối EulerStream 429 + Lá Chắn Bảo Mật Vòng 7.2 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + CSRF/CSP Strict + Kho phát hành riêng tư Birken Vault) trên nền 7 làn cầu tách hở 3D, 6 thế giới đường đua & 16 biểu tượng quà TikTok 1:1!",
-      "updatedAt": "2026-12-15T16:24:50.294Z"
+      "releaseNotes": "Tiến Lên Việt Nam Pro v1.2.4 (Port 3358 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Tích hợp Tiền Kiểm Phòng LIVE chống cháy hạn mức kết nối EulerStream 429 + Lá Chắn Bảo Mật Vòng 7.2 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + CSRF/CSP Strict + Kho phát hành riêng tư Birken Vault) trên nền 7 làn cầu tách hở 3D, 6 thế giới đường đua & 16 biểu tượng quà TikTok 1:1!",
+      "updatedAt": "2026-12-21T09:34:11.918Z"
     },
     "live-newcity": {
       "appCode": "live-newcity",
@@ -1309,15 +1309,15 @@
     "appCode": "live-tien-len-viet-nam",
     "appName": "Tiến Lên Việt Nam Pro",
     "tier": "PRO_99K",
-    "latestVersion": "1.2.3",
-    "releaseDate": "2026-12-15",
+    "latestVersion": "1.2.4",
+    "releaseDate": "2026-12-21",
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=mac",
     "androidUrl": "https://duongbirken.deta.vn/api/download?app=live-tien-len-viet-nam&os=android",
-    "installerSha256": "2f58761f6b3ac7f42552eedc525b804fa9a53b4279bb02975bf9ea11a9230eef",
+    "installerSha256": "8c3ce28936f1c12449a0b878127533764a832fa2d1178d276495700423ffbb69",
     "requiresFullInstaller": true,
-    "releaseNotes": "Tiến Lên Việt Nam Pro v1.2.3 (Port 3358 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Tích hợp Tiền Kiểm Phòng LIVE chống cháy hạn mức kết nối EulerStream 429 + Lá Chắn Bảo Mật Vòng 7.2 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + CSRF/CSP Strict + Kho phát hành riêng tư Birken Vault) trên nền 7 làn cầu tách hở 3D, 6 thế giới đường đua & 16 biểu tượng quà TikTok 1:1!",
-    "updatedAt": "2026-12-15T16:24:50.294Z"
+    "releaseNotes": "Tiến Lên Việt Nam Pro v1.2.4 (Port 3358 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Tích hợp Tiền Kiểm Phòng LIVE chống cháy hạn mức kết nối EulerStream 429 + Lá Chắn Bảo Mật Vòng 7.2 (Ed25519 KEY2 + Session Lease LEASE2 Nonce 128-bit + CSRF/CSP Strict + Kho phát hành riêng tư Birken Vault) trên nền 7 làn cầu tách hở 3D, 6 thế giới đường đua & 16 biểu tượng quà TikTok 1:1!",
+    "updatedAt": "2026-12-21T09:34:11.918Z"
   },
   "live-dai-hoi-lan-xuan": {
     "appCode": "live-dai-hoi-lan-xuan",
