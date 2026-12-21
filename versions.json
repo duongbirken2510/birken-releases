@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-18T09:33:28.476Z",
+  "updatedAt": "2026-12-21T03:09:29.762Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -775,16 +775,16 @@
       "appCode": "student-desk-war",
       "appName": "Student Desk War Pro — Đại Chiến Bàn Học",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.0",
-      "releaseDate": "2026-12-17",
+      "latestVersion": "1.0.1",
+      "releaseDate": "2026-12-21",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=student-desk-war&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=student-desk-war&os=mac",
-      "installerSha256": "58a172264d71431455d20a0a8b76c2722f6f58af93a1123e1535e503a2c13874",
-      "macZipSha256": "8b1e2df5c3b75d4c4da2358b6c352bfa13e48d0e02da22efc8afc0d9c7626453",
-      "patchSha256": "81667ce2edbe0cc6f2c9b42fe5f316b449f0908019f7c094f49bccea87e38f0b",
+      "installerSha256": "f7f0e5331a72dab9ad4c2c0cbe8444dc0945723b77d2bceaa9d01eb8bca7d252",
+      "macZipSha256": "cb4db842a29eb96572a5756fe2aa55fc3ac0c38f25eabddf34bd7f71ed88dbbd",
+      "patchSha256": "50d19ae09002340e4d4cee0d4442a91251051c96f0d1086ef45261a23ff9f995",
       "requiresFullInstaller": false,
-      "releaseNotes": "Student Desk War Pro — Đại Chiến Bàn Học v1.0.0 (Port 4041 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường kéo co bàn học Nam vs Nữ 9:16 @ 60 FPS (Trượt bàn ngang động + Uốn thân Live2D sắc nét 100% + Nghiêng ghế 2 nấc), 4 Bối cảnh lớp học, 17 quà TikTok & 6 Binh chủng tùy chỉnh, AI Giữ Nhiệt Khi Vắng tự nhường khách thật, Lễ Vinh Danh Ngôi Sao Tiếp Viện Số 1 cuối hiệp và Lá Chắn Bảo Mật Vòng 7.2!",
-      "updatedAt": "2026-12-17T23:13:31.818Z"
+      "releaseNotes": "Student Desk War Pro — Đại Chiến Bàn Học v1.0.1 (Port 4041 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường kéo co bàn học Nam vs Nữ 9:16 @ 60 FPS (Trượt bàn ngang động + Uốn thân Live2D sắc nét 100% + Nghiêng ghế 2 nấc), 4 Bối cảnh lớp học, 17 quà TikTok & 6 Binh chủng tùy chỉnh, AI Giữ Nhiệt Khi Vắng tự nhường khách thật, Lễ Vinh Danh Ngôi Sao Tiếp Viện Số 1 cuối hiệp và Lá Chắn Bảo Mật Vòng 7.2!",
+      "updatedAt": "2026-12-21T03:09:29.762Z"
     },
     "world-marathon": {
       "appCode": "world-marathon",
@@ -1424,16 +1424,16 @@
     "appCode": "student-desk-war",
     "appName": "Student Desk War Pro — Đại Chiến Bàn Học",
     "tier": "PRO_99K",
-    "latestVersion": "1.0.0",
-    "releaseDate": "2026-12-17",
+    "latestVersion": "1.0.1",
+    "releaseDate": "2026-12-21",
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=student-desk-war&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=student-desk-war&os=mac",
-    "installerSha256": "58a172264d71431455d20a0a8b76c2722f6f58af93a1123e1535e503a2c13874",
-    "macZipSha256": "8b1e2df5c3b75d4c4da2358b6c352bfa13e48d0e02da22efc8afc0d9c7626453",
-    "patchSha256": "81667ce2edbe0cc6f2c9b42fe5f316b449f0908019f7c094f49bccea87e38f0b",
+    "installerSha256": "f7f0e5331a72dab9ad4c2c0cbe8444dc0945723b77d2bceaa9d01eb8bca7d252",
+    "macZipSha256": "cb4db842a29eb96572a5756fe2aa55fc3ac0c38f25eabddf34bd7f71ed88dbbd",
+    "patchSha256": "50d19ae09002340e4d4cee0d4442a91251051c96f0d1086ef45261a23ff9f995",
     "requiresFullInstaller": false,
-    "releaseNotes": "Student Desk War Pro — Đại Chiến Bàn Học v1.0.0 (Port 4041 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường kéo co bàn học Nam vs Nữ 9:16 @ 60 FPS (Trượt bàn ngang động + Uốn thân Live2D sắc nét 100% + Nghiêng ghế 2 nấc), 4 Bối cảnh lớp học, 17 quà TikTok & 6 Binh chủng tùy chỉnh, AI Giữ Nhiệt Khi Vắng tự nhường khách thật, Lễ Vinh Danh Ngôi Sao Tiếp Viện Số 1 cuối hiệp và Lá Chắn Bảo Mật Vòng 7.2!",
-    "updatedAt": "2026-12-17T23:13:31.818Z"
+    "releaseNotes": "Student Desk War Pro — Đại Chiến Bàn Học v1.0.1 (Port 4041 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K & Mã Giới Thiệu CTV 30%): Đấu trường kéo co bàn học Nam vs Nữ 9:16 @ 60 FPS (Trượt bàn ngang động + Uốn thân Live2D sắc nét 100% + Nghiêng ghế 2 nấc), 4 Bối cảnh lớp học, 17 quà TikTok & 6 Binh chủng tùy chỉnh, AI Giữ Nhiệt Khi Vắng tự nhường khách thật, Lễ Vinh Danh Ngôi Sao Tiếp Viện Số 1 cuối hiệp và Lá Chắn Bảo Mật Vòng 7.2!",
+    "updatedAt": "2026-12-21T03:09:29.762Z"
   },
   "world-marathon": {
     "appCode": "world-marathon",
