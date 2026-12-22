@@ -4,6 +4,22 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.25] - 2026-12-22
+
+### Fixed & Improved — Trình xem Ảnh & Video toàn màn hình chuẩn Mobile Native (Đóng 1 chạm `✕`, Vuốt xuống & Nút Back điện thoại)
+- **Khắc phục dứt điểm lỗi không tắt được Ảnh / Video khi xem trên điện thoại (`MessageThread.vue`, `ChannelMediaLightbox.vue`, `StagedMediaTray.vue`)**:
+  - Chuyển trình xem Ảnh (Lightbox) và Popup phát Video trên toàn bộ 3 kênh (**Zalo, WhatsApp, Facebook**) cùng Kho Media hội thoại sang chế độ toàn màn hình (`fullscreen`) với thanh điều khiển Top-Bar cố định góc trên (`position: fixed; z-index: 30`, hỗ trợ `safe-area-inset-top` cho tai thỏ / Dynamic Island iPhone).
+  - Bổ sung nút đóng **`✕` kích thước chuẩn `44×44px`** tách biệt hoàn toàn khỏi bề mặt thẻ `<video>` (không xung đột vùng chạm với nút Loa / AirPlay / Toàn màn hình gốc của iOS Safari) và luôn nổi trên ảnh kể cả khi đang phóng to `400%`.
+  - Hỗ trợ đầy đủ chụm 2 ngón thu phóng (Pinch-to-Zoom), chạm đúp phóng to/thu nhỏ và kéo ảnh đồng bộ trên cả Zalo, WhatsApp và Facebook.
+- **Bổ sung cử chỉ Vuốt dọc xuống để đóng (Swipe-Down) & Đồng bộ nút Back điện thoại (`use-media-lightbox-dismiss.ts`)**:
+  - Vuốt nhẹ ảnh (ở tỷ lệ `1x`) hoặc khung video xuống dưới để đóng mượt như ứng dụng gốc; vuốt ngang 1 ngón để chuyển ảnh Trước / Sau trong album.
+  - Tự động đồng bộ `history.pushState` / `popstate` khi mở trình xem media để bấm nút **Back** trên điện thoại Android hoặc trình duyệt di động sẽ đóng ảnh/video thay vì thoát nhầm khỏi cuộc trò chuyện đang mở.
+- **Gỡ lỗi nuốt sự kiện chạm nhanh trong bộ khóa Zoom & Chuẩn hóa `playsinline` (`use-mobile-zoom-lock.ts`)**:
+  - Loại trừ toàn bộ lớp phủ hộp thoại (`.v-overlay`, `.v-overlay__scrim`, `[role="dialog"]`), nút bấm, liên kết và trình phát `<video>` khỏi bộ lọc chặn chạm đúp, đảm bảo mọi thao tác chạm nhanh vào nút `✕` hoặc vùng tối đều phản hồi tức thì.
+  - Bổ sung thuộc tính `playsinline` đồng bộ cho các khung xem trước đính kèm (`StagedMediaTray.vue`, `video-message-bubble.vue`, `MediaReviewDialog.vue`, `MediaDetailPanel.vue`).
+
+---
+
 ## [1.3.24] - 2026-12-21
 
 ### Added & Improved — Tích hợp nhân quét SĐT B2B **Map-Scaper** trên Ứng dụng Máy Tính (`v1.3.7`) & Chiến dịch tiếp cận **Zalo / WhatsApp** an toàn
