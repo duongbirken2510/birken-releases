@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-22T15:12:40.028Z",
+  "updatedAt": "2026-12-22T17:38:26.595Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -886,6 +886,21 @@
       "changelog": "Ra mắt Rubik Ảnh 3D Pro v1.0.0 (Win + macOS + Android): Giải mã khối Rubik 3D Speedcube 3x3 -> 60x60 (60 FPS), hiệu ứng lát cắt phát sáng & âm thanh Speedcube nguyên bản, 6 Sân khấu Video 3D, kệ Bộ Sưu Tập tràn viền 100%, Tab Âm thanh & Giả lập Hoa Hồng, Loa Admin độc lập OBS và giao diện Song ngữ VI/EN.",
       "releasedAt": "2026-12-22T15:12:40.024Z",
       "updatedAt": "2026-12-22T15:12:40.028Z"
+    },
+    "pk-boy-girl": {
+      "appCode": "pk-boy-girl",
+      "appName": "Boy vs Girl PK Arena Pro — Đại Chiến GIRL vs BOY",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-22",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=pk-boy-girl&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=pk-boy-girl&os=mac",
+      "installerSha256": "7a88d53180d740aa233aa601595589ed23f9c4009567139de45000c1343988ab",
+      "macZipSha256": "5a85a23391d456c05f9534d9d0f22b9a0d8f6ff78af743af3af77ce27e559b77",
+      "patchSha256": "673033654cc2e6532b6f9c6829b317a64d7a8124351d294b016337ac4fb36142",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Boy vs Girl PK Arena Pro — Đại Chiến Girl vs Boy Pro v1.0.0 (Port 4046 · PRO 99K VNĐ & $9.99 USD · Dùng thử 12h · Windows .EXE + macOS .ZIP Unix 0755 + 1-Click Hot-Patch OTA): Đấu trường đẩy tay Chibi 3D chia đôi sân vận động Hồng Neon vs Xanh Điện Quang 9:16 @ 60 FPS (uốn thân 22 lát sắc nét 100%), đấu ghi điểm theo lượt, Combo Sao Nổ xN & Feed tự ẩn 6s, AI Đấu Sĩ Tự Động bật ngay khi đang LIVE, 17 quà TikTok × 6 đạo cụ 3D, 4 sân vận động, Song ngữ VI/EN & Bảo mật Vòng 7.2 (KEY2 + LEASE2 + Pure-Node OTA).",
+      "updatedAt": "2026-12-22T17:38:26.595Z"
     }
   },
   "ai-livestream": {
@@ -1565,5 +1580,20 @@
     "requiresFullInstaller": false,
     "releaseNotes": "PASS ROAD 34 — Đua Đèo 34 Tỉnh 3D Pro v1.0.1: Đua đèo 34 tỉnh màn hình đôi 60 FPS (Flycam đạo diễn + Buồng lái P1), 8 đời siêu xe 3D biến hình tích lũy xu, biển số 11–99, Song Ca BLV AI, bảo mật Vòng 7.2 (Ed25519 KEY2 + LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Birken Vault).",
     "updatedAt": "2026-12-22T10:15:51.788Z"
+  },
+  "pk-boy-girl": {
+    "appCode": "pk-boy-girl",
+    "appName": "Boy vs Girl PK Arena Pro — Đại Chiến GIRL vs BOY",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-22",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=pk-boy-girl&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=pk-boy-girl&os=mac",
+    "installerSha256": "7a88d53180d740aa233aa601595589ed23f9c4009567139de45000c1343988ab",
+    "macZipSha256": "5a85a23391d456c05f9534d9d0f22b9a0d8f6ff78af743af3af77ce27e559b77",
+    "patchSha256": "673033654cc2e6532b6f9c6829b317a64d7a8124351d294b016337ac4fb36142",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Boy vs Girl PK Arena Pro — Đại Chiến Girl vs Boy Pro v1.0.0 (Port 4046 · PRO 99K VNĐ & $9.99 USD · Dùng thử 12h · Windows .EXE + macOS .ZIP Unix 0755 + 1-Click Hot-Patch OTA): Đấu trường đẩy tay Chibi 3D chia đôi sân vận động Hồng Neon vs Xanh Điện Quang 9:16 @ 60 FPS (uốn thân 22 lát sắc nét 100%), đấu ghi điểm theo lượt, Combo Sao Nổ xN & Feed tự ẩn 6s, AI Đấu Sĩ Tự Động bật ngay khi đang LIVE, 17 quà TikTok × 6 đạo cụ 3D, 4 sân vận động, Song ngữ VI/EN & Bảo mật Vòng 7.2 (KEY2 + LEASE2 + Pure-Node OTA).",
+    "updatedAt": "2026-12-22T17:38:26.595Z"
   }
 }
