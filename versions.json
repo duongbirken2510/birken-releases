@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-21T13:00:23.794Z",
+  "updatedAt": "2026-12-22T02:04:31.238Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -831,22 +831,19 @@
       "updatedAt": "2026-12-18T09:33:28.476Z"
     },
     "san-nhay-3d": {
-      "version": "1.0.0",
-      "latestVersion": "1.0.0",
       "appCode": "san-nhay-3d",
       "appName": "Sàn Nhảy Tương Tác 3D Pro",
-      "tier": "pro99k",
-      "isPrivateVault": true,
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-22",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=san-nhay-3d&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=san-nhay-3d&os=mac",
-      "installerSha256": "3ebc8ac9b84c77cdd9dcd3b3ef8c2cc649a05bd28bd6c03fc501d9c4b8b5994b",
-      "macZipSha256": "f37d9b4296cdd6614c90a7f7dcd6e15929aad4beff369aab16dd64704f9b6659",
-      "patchSha256": "60536a8407859c3288c0a70850e5b6a9fb08d234e9ed3e0bffc5a2059918b31f",
-      "setupSizeMB": 74.54,
-      "macSizeMB": 45.99,
-      "patchSizeMB": 23.41,
-      "releaseNotes": "Sàn Nhảy Tương Tác 3D Pro v1.0.0: 16 bộ nhân vật VRM 3D (8 Nam + 8 Nữ), 24 điệu nhảy mocap, tách riêng Phom Đồ & Màu Tóc qua mã 5 chữ cái, 3 làn Breakdance Finish, Nhảy Đôi, Chụp Ảnh Polaroid, 5 sân khấu 3D, 4 track nhạc EDM sạch bản quyền.",
-      "updatedAt": "2026-12-21T14:13:05.798Z"
+      "installerSha256": "15b430f8567ad8e855ac7c4cb40d72115f12fd63b613279ef692ec88bae678ad",
+      "macSha256": "459aed17f1f8bba0e2c46f540e66a91f2ffdcffde3f8e7418743191ff7ef8c23",
+      "patchSha256": "aa7cc981c854802727f73f08b8eb62d05982a5e4bdf20cc2416b50a9da9db4d3",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Sàn Nhảy Tương Tác 3D Pro v1.0.0: 16 bộ VRM 3D (8 Nam + 8 Nữ), 24 điệu mocap, tách Phom Đồ & Màu Tóc qua mã 5 chữ cái, 5 sân khấu 3D, bảo mật Vòng 7.2 (Ed25519 KEY2 + LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Birken Vault).",
+      "updatedAt": "2026-12-22T02:04:31.238Z"
     }
   },
   "ai-livestream": {
@@ -1496,5 +1493,20 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Goal Kingdom Pro v1.0.0 (Port 4044 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 199K & Mã Giới Thiệu CTV 30%): Đấu Trường Bóng Đá Đông Nam Á & Quốc Tế TikTok LIVE 9:16 60 FPS (7 làn sân cỏ × 5 chủ đề sân vận động + khán đài sôi động; 21+ Quốc Gia Toàn Cầu; 17 Quà TikTok 3D Nhảy; Cầu thủ tâng bóng nghệ thuật 5 điệu & sút phạt đền 11m tung lưới; Bảng Top 3 lật 3D hướng dẫn chơi; Ưu tiên vinh danh fan tặng quà; 0% Giọng AI an toàn bản quyền; OTA 1-Click & Bảo mật Vòng 7.2)!",
     "updatedAt": "2026-12-18T09:33:28.476Z"
+  },
+  "san-nhay-3d": {
+    "appCode": "san-nhay-3d",
+    "appName": "Sàn Nhảy Tương Tác 3D Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-22",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=san-nhay-3d&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=san-nhay-3d&os=mac",
+    "installerSha256": "15b430f8567ad8e855ac7c4cb40d72115f12fd63b613279ef692ec88bae678ad",
+    "macSha256": "459aed17f1f8bba0e2c46f540e66a91f2ffdcffde3f8e7418743191ff7ef8c23",
+    "patchSha256": "aa7cc981c854802727f73f08b8eb62d05982a5e4bdf20cc2416b50a9da9db4d3",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Sàn Nhảy Tương Tác 3D Pro v1.0.0: 16 bộ VRM 3D (8 Nam + 8 Nữ), 24 điệu mocap, tách Phom Đồ & Màu Tóc qua mã 5 chữ cái, 5 sân khấu 3D, bảo mật Vòng 7.2 (Ed25519 KEY2 + LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Birken Vault).",
+    "updatedAt": "2026-12-22T02:04:31.238Z"
   }
 }
