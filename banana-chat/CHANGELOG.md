@@ -4,6 +4,18 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.26] - 2026-12-22
+
+### Added & Improved — Bộ chọn Địa lý **~200 Quốc gia** & Quét nối tiếp **Đa Tỉnh / Thành phố / Quận** vượt trần 120 kết quả trên **Map-Scaper** (`Desktop v1.3.8`)
+- **Bộ chọn ~200 Quốc gia & Mã SĐT hợp nhất (`world-geo-catalog.ts` + `MapScraperView.vue`)**:
+  - Tích hợp danh mục đầy đủ ~200 quốc gia & vùng lãnh thổ chuẩn ISO kèm ô tìm kiếm nhanh không dấu theo tên Tiếng Việt, Tiếng Anh, mã ISO hoặc mã vùng `+xx`; tự động đồng bộ mã vùng điện thoại và thay cờ emoji bị vỡ trên Windows bằng badge mã quốc gia sắc nét (`VN +84`, `US +1`, `AU +61`...).
+  - Bổ sung chế độ **`[AUTO] Tự nhận diện mọi quốc gia (+xx / 09xx)`** làm mặc định cho tab **🌐 Quét danh sách Website B2B** để dán trộn lẫn website của nhiều nước trong cùng 1 lượt quét.
+- **Chia nhỏ Tỉnh / Bang / Thành phố / Quận & Quét nối tiếp tự động (`Multi-City Batch` trong `lead_scraper.rs` `v1.3.8`)**:
+  - Hỗ trợ tích chọn cùng lúc nhiều Tỉnh/Thành phố (63 tỉnh thành Việt Nam + gói **Tách nhanh 19 Quận/Huyện TP.HCM, 12 Quận Hà Nội, 6 Quận Đà Nẵng** + danh sách Bang/Thành phố thương mại lớn của hơn 35 thị trường xuất khẩu chủ lực như Mỹ, Úc, Canada, Anh, Đức, Pháp, Nhật, Hàn, Sing, Thái, UAE... kèm ô gõ tự do mọi thành phố trên thế giới).
+  - Nhân quét Desktop `v1.3.8` chạy nối tiếp toàn bộ danh sách khu vực trên **cùng 1 phiên trình duyệt ẩn**, tự tối ưu cú pháp tìm kiếm bản địa (`"... tại ..."` cho Việt Nam, `"... in City, Country"` cho Quốc tế) và lọc trùng SĐT xuyên suốt các quận/thành phố để thu thập hàng trăm – hàng nghìn SĐT vượt qua giới hạn ~120 địa điểm/lần tìm của Google Maps (đồng thời hỗ trợ chạy tương thích ngược ngay trên bản `v1.3.7`).
+
+---
+
 ## [1.3.25] - 2026-12-22
 
 ### Fixed & Improved — Trình xem Ảnh & Video toàn màn hình chuẩn Mobile Native (Đóng 1 chạm `✕`, Vuốt xuống & Nút Back điện thoại)
