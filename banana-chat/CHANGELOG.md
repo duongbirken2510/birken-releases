@@ -4,6 +4,20 @@ Các thay đổi đáng chú ý của **Banana Chat**. Theo [Semantic Versioning
 
 ---
 
+## [1.3.27] - 2026-12-22
+
+### Added & Improved — Nút tiếp cận nhanh **Zalo & WhatsApp 1–1** ngay trên từng dòng **Map-Scaper**, Bộ đổi **`+N số phụ`** & Khởi chạy Chiến dịch **1-Click**
+- **Tiếp cận nhanh 1–1 (`💙 Zalo` & `💚 WA`) trực tiếp trên từng dòng kết quả quét (`MapScraperView.vue`, `contact-routes.ts`, `whatsapp-routes.ts`)**:
+  - **`💙 Zalo` (SĐT di động Việt Nam)**: Mở hộp thoại **Tiếp cận nhanh Zalo 1–1** tự tra cứu tài khoản Zalo thật theo SĐT (`Avatar`, `Tên Zalo`, `UID`), hỗ trợ bấm đổi nhanh giữa các SĐT phụ của cửa hàng nếu số chính chưa mở tìm kiếm Zalo, điền sẵn lời chào B2B cá nhân hóa kèm tên miền website và cho phép chọn **👋 Gửi kết bạn ngay** (đánh dấu `✓ Đã KB` ngay trên dòng) hoặc **💬 Mở khung Chat Zalo →** (tự khởi tạo hồ sơ `Contact` đầy đủ Tên cửa hàng, SĐT, Website, Email, Địa chỉ).
+  - **`💚 WA` (SĐT di động Việt Nam & Quốc tế)**: Mở thẳng vào khung **Chat WhatsApp 1–1** chỉ với **1 cú nhấp chuột** (hoặc hiện hộp chọn SIM nhanh kèm hạn mức số lạ trong ngày nếu doanh nghiệp đang online từ 2 SIM WhatsApp trở lên) và tự đồng bộ thông tin Website, Email, Địa chỉ vào hồ sơ khách hàng.
+- **Mở rộng tương tác **`+N số phụ ▾`** & Tự động lọc bỏ số bàn cố định (`lead-scraper-utils.ts`, `use-lead-scraper.ts`)**:
+  - Bấm vào huy hiệu **`+N số phụ ▾`** (hoặc **`📱 Chọn SĐT phụ`** trên các dòng có SĐT chính là số cố định `028...` / `024...`) để xổ danh sách toàn bộ SĐT phụ thu thập từ Website cửa hàng, hỗ trợ **`⇄ Đặt chính`** hoặc bấm nhắn **`Zalo` / `WA`** riêng cho từng số phụ.
+  - Tự động không tích chọn các dòng `⚠️ Số bàn / Sai chuẩn` (`028...`, `024...`, `1800/1900...`) khi quét hoặc chọn hàng loạt, đồng thời bổ sung bộ lọc nhanh **`📱 Di động hợp lệ`**.
+- **Tách cụm nút Khởi chạy Chiến dịch 1-Click trên thanh công cụ**:
+  - Tách riêng 3 nút hành động rõ ràng: **`💾 Lưu Tệp (N)`**, **`💙 Kết bạn Zalo (N)`** (tự động lưu các SĐT di động VN hợp lệ vào Tệp mới và chuyển thẳng sang cấu hình Chiến dịch Kết bạn Zalo) và **`💚 Chiến dịch WA (N)`** (tự động tạo Tệp và chuyển thẳng sang Chiến dịch Nhắn tin WhatsApp an toàn).
+
+---
+
 ## [1.3.26] - 2026-12-22
 
 ### Added & Improved — Bộ chọn Địa lý **~200 Quốc gia** & Quét nối tiếp **Đa Tỉnh / Thành phố / Quận** vượt trần 120 kết quả trên **Map-Scaper** (`Desktop v1.3.8`)
