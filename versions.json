@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-22T13:35:57.337Z",
+  "updatedAt": "2026-12-22T15:12:40.028Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -859,6 +859,33 @@
       "requiresFullInstaller": false,
       "releaseNotes": "PASS ROAD 34 — Đua Đèo 34 Tỉnh 3D Pro v1.0.1: Đua đèo 34 tỉnh màn hình đôi 60 FPS (Flycam đạo diễn + Buồng lái P1), 8 đời siêu xe 3D biến hình tích lũy xu, biển số 11–99, Song Ca BLV AI, bảo mật Vòng 7.2 (Ed25519 KEY2 + LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Birken Vault).",
       "updatedAt": "2026-12-22T10:15:51.788Z"
+    },
+    "rubik-anh-3d": {
+      "appCode": "rubik-anh-3d",
+      "name": "Rubik Ảnh 3D Pro",
+      "tier": "PRO_99K",
+      "version": "1.0.0",
+      "latestVersion": "1.0.0",
+      "minSecurityVersion": "1.0.0",
+      "releaseTag": "rubik-anh-3d-v1.0.0",
+      "tag": "rubik-anh-3d-v1.0.0",
+      "privateVault": true,
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=rubik-anh-3d&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=rubik-anh-3d&os=mac",
+      "androidUrl": "https://duongbirken.deta.vn/api/download?app=rubik-anh-3d&os=android",
+      "winAssetName": "Rubik-Anh-3D-Pro-Setup-v1.0.0.exe",
+      "winSizeBytes": 51869818,
+      "macAssetName": "Rubik-Anh-3D-Pro-v1.0.0-macOS.zip",
+      "macSizeBytes": 13987569,
+      "androidAssetName": "Rubik-Anh-3D-Pro-Android-v1.0.0.apk",
+      "androidSizeBytes": 9488083,
+      "patchAssetName": "rubik-anh-3d-patch-v1.0.0.zip",
+      "patchSizeBytes": 8707924,
+      "patchSha256": "aefe6f984ed0b54abbb0ff83b7f949732721c9207af330a6b6bbc51d48a9938c",
+      "notes": "Ra mắt Rubik Ảnh 3D Pro v1.0.0 (Win + macOS + Android): Giải mã khối Rubik 3D Speedcube 3x3 -> 60x60 (60 FPS), hiệu ứng lát cắt phát sáng & âm thanh Speedcube nguyên bản, 6 Sân khấu Video 3D, kệ Bộ Sưu Tập tràn viền 100%, Tab Âm thanh & Giả lập Hoa Hồng, Loa Admin độc lập OBS và giao diện Song ngữ VI/EN.",
+      "changelog": "Ra mắt Rubik Ảnh 3D Pro v1.0.0 (Win + macOS + Android): Giải mã khối Rubik 3D Speedcube 3x3 -> 60x60 (60 FPS), hiệu ứng lát cắt phát sáng & âm thanh Speedcube nguyên bản, 6 Sân khấu Video 3D, kệ Bộ Sưu Tập tràn viền 100%, Tab Âm thanh & Giả lập Hoa Hồng, Loa Admin độc lập OBS và giao diện Song ngữ VI/EN.",
+      "releasedAt": "2026-12-22T15:12:40.024Z",
+      "updatedAt": "2026-12-22T15:12:40.028Z"
     }
   },
   "ai-livestream": {
