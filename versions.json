@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-22T02:04:31.238Z",
+  "updatedAt": "2026-12-22T10:05:02.444Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -844,6 +844,21 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Sàn Nhảy Tương Tác 3D Pro v1.0.0: 16 bộ VRM 3D (8 Nam + 8 Nữ), 24 điệu mocap, tách Phom Đồ & Màu Tóc qua mã 5 chữ cái, 5 sân khấu 3D, bảo mật Vòng 7.2 (Ed25519 KEY2 + LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Birken Vault).",
       "updatedAt": "2026-12-22T02:04:31.238Z"
+    },
+    "pass-road-34": {
+      "appCode": "pass-road-34",
+      "appName": "PASS ROAD 34 — Đua Đèo 34 Tỉnh 3D Pro",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-22",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=pass-road-34&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=pass-road-34&os=mac",
+      "installerSha256": "36aa9ab9a29ce8aa3026219d49bd604dd469905facf31514d53a0c4465c636b8",
+      "macSha256": "508e6437f74e1844741bb97b05d2506aeefcbfeac0d533807629fd9400db5029",
+      "patchSha256": "055cc77039d0a3733eb00191bb880cc595f8dbc0883b45be34a8b1a8013eb500",
+      "requiresFullInstaller": false,
+      "releaseNotes": "PASS ROAD 34 — Đua Đèo 34 Tỉnh 3D Pro v1.0.0: Đua đèo 34 tỉnh màn hình đôi 60 FPS (Flycam đạo diễn + Buồng lái P1), 8 đời siêu xe 3D biến hình tích lũy xu, biển số 11–99, Song Ca BLV AI, bảo mật Vòng 7.2 (Ed25519 KEY2 + LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Birken Vault).",
+      "updatedAt": "2026-12-22T10:05:02.444Z"
     }
   },
   "ai-livestream": {
@@ -1508,5 +1523,20 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Sàn Nhảy Tương Tác 3D Pro v1.0.0: 16 bộ VRM 3D (8 Nam + 8 Nữ), 24 điệu mocap, tách Phom Đồ & Màu Tóc qua mã 5 chữ cái, 5 sân khấu 3D, bảo mật Vòng 7.2 (Ed25519 KEY2 + LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Birken Vault).",
     "updatedAt": "2026-12-22T02:04:31.238Z"
+  },
+  "pass-road-34": {
+    "appCode": "pass-road-34",
+    "appName": "PASS ROAD 34 — Đua Đèo 34 Tỉnh 3D Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-22",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=pass-road-34&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=pass-road-34&os=mac",
+    "installerSha256": "36aa9ab9a29ce8aa3026219d49bd604dd469905facf31514d53a0c4465c636b8",
+    "macSha256": "508e6437f74e1844741bb97b05d2506aeefcbfeac0d533807629fd9400db5029",
+    "patchSha256": "055cc77039d0a3733eb00191bb880cc595f8dbc0883b45be34a8b1a8013eb500",
+    "requiresFullInstaller": false,
+    "releaseNotes": "PASS ROAD 34 — Đua Đèo 34 Tỉnh 3D Pro v1.0.0: Đua đèo 34 tỉnh màn hình đôi 60 FPS (Flycam đạo diễn + Buồng lái P1), 8 đời siêu xe 3D biến hình tích lũy xu, biển số 11–99, Song Ca BLV AI, bảo mật Vòng 7.2 (Ed25519 KEY2 + LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Birken Vault).",
+    "updatedAt": "2026-12-22T10:05:02.444Z"
   }
 }
