@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-23T05:47:44.746Z",
+  "updatedAt": "2026-12-23T07:18:15.063Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -916,6 +916,21 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v2.2.0 (Port 4050 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 6 Đại Cảnh Pháo Hoa Tạo Hình Kép 2 Nhịp (Hình Quà -> Điêu Khắc Bầu Trời), 6 Video Nền Đêm 9:16 (Đà Nẵng, Sài Gòn, Hà Nội, Hội An, Quốc Tế) + Tải MP4 Riêng, Xe Tuần Lộc 3D Alpha, Đồng Hồ Đếm Ngược 68px Tối Giản & Bảo Mật Vòng 7.2!",
       "updatedAt": "2026-12-23T05:47:44.746Z"
+    },
+    "word-rush": {
+      "appCode": "word-rush",
+      "appName": "Word Rush Arena Pro — Đấu Trường Từ Vựng & Tư Duy 24/7",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-23",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=word-rush&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=word-rush&os=mac",
+      "installerSha256": "3530fe84c577f289de47d01c51b6b36e8f47c1694cf43b61dda5a2714e1052a0",
+      "macZipSha256": "1b3a78d2720e55c5fd9ea333633354e26321cce5226cc00de2bac5a5f7ddbe3f",
+      "patchSha256": "de0cde00b224577240b72eb5d9a461103fc3ae932ed5cd9efb94b51e66321099",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Word Rush Arena Pro — Đấu Trường Từ Vựng & Tư Duy 24/7 v1.0.0 (Port 4047 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 4 Game Tương Tác Trong 1 (Word Rush Brains vs Brawn, Top 5 Survey, Word Vault 5-Letter Wordle, This or That), 6.440+ Từ Vựng Đa Ngôn Ngữ EN/VI/ES/ID (Live 6–12 Tiếng Không Trùng), Pháo Hoa Vinh Danh Avatar 3 Tầng, Bù Trễ Đường Truyền 4 Lớp, 4 Video Nền 9:16 (Hoàng Gia, Đấu Trường, Giáng Sinh, Năm Mới), Admin Song Ngữ EN/VN & Bảo Mật Vòng 7.2!",
+      "updatedAt": "2026-12-23T07:18:15.063Z"
     }
   },
   "ai-livestream": {
@@ -1625,5 +1640,20 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v2.2.0 (Port 4050 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 6 Đại Cảnh Pháo Hoa Tạo Hình Kép 2 Nhịp (Hình Quà -> Điêu Khắc Bầu Trời), 6 Video Nền Đêm 9:16 (Đà Nẵng, Sài Gòn, Hà Nội, Hội An, Quốc Tế) + Tải MP4 Riêng, Xe Tuần Lộc 3D Alpha, Đồng Hồ Đếm Ngược 68px Tối Giản & Bảo Mật Vòng 7.2!",
     "updatedAt": "2026-12-23T05:47:44.746Z"
+  },
+  "word-rush": {
+    "appCode": "word-rush",
+    "appName": "Word Rush Arena Pro — Đấu Trường Từ Vựng & Tư Duy 24/7",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-23",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=word-rush&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=word-rush&os=mac",
+    "installerSha256": "3530fe84c577f289de47d01c51b6b36e8f47c1694cf43b61dda5a2714e1052a0",
+    "macZipSha256": "1b3a78d2720e55c5fd9ea333633354e26321cce5226cc00de2bac5a5f7ddbe3f",
+    "patchSha256": "de0cde00b224577240b72eb5d9a461103fc3ae932ed5cd9efb94b51e66321099",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Word Rush Arena Pro — Đấu Trường Từ Vựng & Tư Duy 24/7 v1.0.0 (Port 4047 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 4 Game Tương Tác Trong 1 (Word Rush Brains vs Brawn, Top 5 Survey, Word Vault 5-Letter Wordle, This or That), 6.440+ Từ Vựng Đa Ngôn Ngữ EN/VI/ES/ID (Live 6–12 Tiếng Không Trùng), Pháo Hoa Vinh Danh Avatar 3 Tầng, Bù Trễ Đường Truyền 4 Lớp, 4 Video Nền 9:16 (Hoàng Gia, Đấu Trường, Giáng Sinh, Năm Mới), Admin Song Ngữ EN/VN & Bảo Mật Vòng 7.2!",
+    "updatedAt": "2026-12-23T07:18:15.063Z"
   }
 }
