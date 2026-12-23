@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-22T17:38:26.595Z",
+  "updatedAt": "2026-12-23T05:11:15.299Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -901,6 +901,21 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Boy vs Girl PK Arena Pro — Đại Chiến Girl vs Boy Pro v1.0.0 (Port 4046 · PRO 99K VNĐ & $9.99 USD · Dùng thử 12h · Windows .EXE + macOS .ZIP Unix 0755 + 1-Click Hot-Patch OTA): Đấu trường đẩy tay Chibi 3D chia đôi sân vận động Hồng Neon vs Xanh Điện Quang 9:16 @ 60 FPS (uốn thân 22 lát sắc nét 100%), đấu ghi điểm theo lượt, Combo Sao Nổ xN & Feed tự ẩn 6s, AI Đấu Sĩ Tự Động bật ngay khi đang LIVE, 17 quà TikTok × 6 đạo cụ 3D, 4 sân vận động, Song ngữ VI/EN & Bảo mật Vòng 7.2 (KEY2 + LEASE2 + Pure-Node OTA).",
       "updatedAt": "2026-12-22T17:38:26.595Z"
+    },
+    "fireworks-sky": {
+      "appCode": "fireworks-sky",
+      "appName": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7",
+      "tier": "PRO_99K",
+      "latestVersion": "2.0.0",
+      "releaseDate": "2026-12-23",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=mac",
+      "installerSha256": "f930fe5b3b0a48c5be2b14dd818b82e6efc87ece68b4ddad68079cfc61bd63b4",
+      "macZipSha256": "f7e585d3d52e0013a3991622877762e5360abcb92e31ed635bdb7a1c05e1498d",
+      "patchSha256": "c37e46854092a9d24299dd8b62acd9982a20399782db194227e130036ed1e768",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v2.0.0 (Port 4050 · PRO 99K VNĐ & .99 USD · Dùng thử 12h · Windows .EXE + macOS .ZIP Unix 0755 + 1-Click Hot-Patch OTA): 6 Đại Cảnh Pháo Hoa Tạo Hình Kép 2 Nhịp, 6 Video Nền Đêm 9:16 + Tải MP4 Riêng, Đồng Hồ Đếm Ngược Lễ Hội 68px 5 Chế Độ, Xe Tuần Lộc 3D Alpha, Âm Thanh ASMR & MC AI VI/EN, Bảo Mật Vòng 7.2.",
+      "updatedAt": "2026-12-23T05:11:15.299Z"
     }
   },
   "ai-livestream": {
@@ -1595,5 +1610,20 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Boy vs Girl PK Arena Pro — Đại Chiến Girl vs Boy Pro v1.0.0 (Port 4046 · PRO 99K VNĐ & $9.99 USD · Dùng thử 12h · Windows .EXE + macOS .ZIP Unix 0755 + 1-Click Hot-Patch OTA): Đấu trường đẩy tay Chibi 3D chia đôi sân vận động Hồng Neon vs Xanh Điện Quang 9:16 @ 60 FPS (uốn thân 22 lát sắc nét 100%), đấu ghi điểm theo lượt, Combo Sao Nổ xN & Feed tự ẩn 6s, AI Đấu Sĩ Tự Động bật ngay khi đang LIVE, 17 quà TikTok × 6 đạo cụ 3D, 4 sân vận động, Song ngữ VI/EN & Bảo mật Vòng 7.2 (KEY2 + LEASE2 + Pure-Node OTA).",
     "updatedAt": "2026-12-22T17:38:26.595Z"
+  },
+  "fireworks-sky": {
+    "appCode": "fireworks-sky",
+    "appName": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7",
+    "tier": "PRO_99K",
+    "latestVersion": "2.0.0",
+    "releaseDate": "2026-12-23",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=mac",
+    "installerSha256": "f930fe5b3b0a48c5be2b14dd818b82e6efc87ece68b4ddad68079cfc61bd63b4",
+    "macZipSha256": "f7e585d3d52e0013a3991622877762e5360abcb92e31ed635bdb7a1c05e1498d",
+    "patchSha256": "c37e46854092a9d24299dd8b62acd9982a20399782db194227e130036ed1e768",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v2.0.0 (Port 4050 · PRO 99K VNĐ & .99 USD · Dùng thử 12h · Windows .EXE + macOS .ZIP Unix 0755 + 1-Click Hot-Patch OTA): 6 Đại Cảnh Pháo Hoa Tạo Hình Kép 2 Nhịp, 6 Video Nền Đêm 9:16 + Tải MP4 Riêng, Đồng Hồ Đếm Ngược Lễ Hội 68px 5 Chế Độ, Xe Tuần Lộc 3D Alpha, Âm Thanh ASMR & MC AI VI/EN, Bảo Mật Vòng 7.2.",
+    "updatedAt": "2026-12-23T05:11:15.299Z"
   }
 }
