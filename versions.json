@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-23T05:37:49.193Z",
+  "updatedAt": "2026-12-23T05:47:44.746Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -906,16 +906,16 @@
       "appCode": "fireworks-sky",
       "appName": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7",
       "tier": "PRO_99K",
-      "latestVersion": "2.1.0",
+      "latestVersion": "2.2.0",
       "releaseDate": "2026-12-23",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=mac",
-      "installerSha256": "235ad84339626457ae4540709f30f7e9216cb5e7f3a440fb84167ee671fe14c1",
-      "macZipSha256": "b79b32e82e50262f390848746655c9347a3242e39d999b3c1218e630ce250891",
-      "patchSha256": "08ce99820906839eb94e82cdb5c0c3ff948b1011c8549c132a42001c19f1c148",
+      "installerSha256": "4f694fb5a9d9fdaec3aca53b43d3ad38f081d30b1bb584c87cb1a8138b89ca3e",
+      "macZipSha256": "430cdd9724be3f6a4cc4649f45b6d3b91038f9b5cad9e55476d16997aac9d461",
+      "patchSha256": "2402f75fb14fc919e508d04715539874502f8d1103bd39e15d068bd57be1dedb",
       "requiresFullInstaller": false,
-      "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v2.1.0 (Port 4050 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 6 Đại Cảnh Pháo Hoa Tạo Hình Kép 2 Nhịp (Hình Quà -> Điêu Khắc Bầu Trời), 6 Video Nền Đêm 9:16 (Đà Nẵng, Sài Gòn, Hà Nội, Hội An, Quốc Tế) + Tải MP4 Riêng, Xe Tuần Lộc 3D Alpha, Đồng Hồ Đếm Ngược 68px Tối Giản & Bảo Mật Vòng 7.2!",
-      "updatedAt": "2026-12-23T05:37:49.193Z"
+      "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v2.2.0 (Port 4050 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 6 Đại Cảnh Pháo Hoa Tạo Hình Kép 2 Nhịp (Hình Quà -> Điêu Khắc Bầu Trời), 6 Video Nền Đêm 9:16 (Đà Nẵng, Sài Gòn, Hà Nội, Hội An, Quốc Tế) + Tải MP4 Riêng, Xe Tuần Lộc 3D Alpha, Đồng Hồ Đếm Ngược 68px Tối Giản & Bảo Mật Vòng 7.2!",
+      "updatedAt": "2026-12-23T05:47:44.746Z"
     }
   },
   "ai-livestream": {
@@ -1615,15 +1615,15 @@
     "appCode": "fireworks-sky",
     "appName": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7",
     "tier": "PRO_99K",
-    "latestVersion": "2.1.0",
+    "latestVersion": "2.2.0",
     "releaseDate": "2026-12-23",
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=mac",
-    "installerSha256": "235ad84339626457ae4540709f30f7e9216cb5e7f3a440fb84167ee671fe14c1",
-    "macZipSha256": "b79b32e82e50262f390848746655c9347a3242e39d999b3c1218e630ce250891",
-    "patchSha256": "08ce99820906839eb94e82cdb5c0c3ff948b1011c8549c132a42001c19f1c148",
+    "installerSha256": "4f694fb5a9d9fdaec3aca53b43d3ad38f081d30b1bb584c87cb1a8138b89ca3e",
+    "macZipSha256": "430cdd9724be3f6a4cc4649f45b6d3b91038f9b5cad9e55476d16997aac9d461",
+    "patchSha256": "2402f75fb14fc919e508d04715539874502f8d1103bd39e15d068bd57be1dedb",
     "requiresFullInstaller": false,
-    "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v2.1.0 (Port 4050 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 6 Đại Cảnh Pháo Hoa Tạo Hình Kép 2 Nhịp (Hình Quà -> Điêu Khắc Bầu Trời), 6 Video Nền Đêm 9:16 (Đà Nẵng, Sài Gòn, Hà Nội, Hội An, Quốc Tế) + Tải MP4 Riêng, Xe Tuần Lộc 3D Alpha, Đồng Hồ Đếm Ngược 68px Tối Giản & Bảo Mật Vòng 7.2!",
-    "updatedAt": "2026-12-23T05:37:49.193Z"
+    "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v2.2.0 (Port 4050 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 6 Đại Cảnh Pháo Hoa Tạo Hình Kép 2 Nhịp (Hình Quà -> Điêu Khắc Bầu Trời), 6 Video Nền Đêm 9:16 (Đà Nẵng, Sài Gòn, Hà Nội, Hội An, Quốc Tế) + Tải MP4 Riêng, Xe Tuần Lộc 3D Alpha, Đồng Hồ Đếm Ngược 68px Tối Giản & Bảo Mật Vòng 7.2!",
+    "updatedAt": "2026-12-23T05:47:44.746Z"
   }
 }
