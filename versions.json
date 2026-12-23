@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-23T05:11:15.299Z",
+  "updatedAt": "2026-12-23T05:37:49.193Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -906,16 +906,16 @@
       "appCode": "fireworks-sky",
       "appName": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7",
       "tier": "PRO_99K",
-      "latestVersion": "2.0.0",
+      "latestVersion": "2.1.0",
       "releaseDate": "2026-12-23",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=mac",
-      "installerSha256": "f930fe5b3b0a48c5be2b14dd818b82e6efc87ece68b4ddad68079cfc61bd63b4",
-      "macZipSha256": "f7e585d3d52e0013a3991622877762e5360abcb92e31ed635bdb7a1c05e1498d",
-      "patchSha256": "c37e46854092a9d24299dd8b62acd9982a20399782db194227e130036ed1e768",
+      "installerSha256": "235ad84339626457ae4540709f30f7e9216cb5e7f3a440fb84167ee671fe14c1",
+      "macZipSha256": "b79b32e82e50262f390848746655c9347a3242e39d999b3c1218e630ce250891",
+      "patchSha256": "08ce99820906839eb94e82cdb5c0c3ff948b1011c8549c132a42001c19f1c148",
       "requiresFullInstaller": false,
-      "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v2.0.0 (Port 4050 · PRO 99K VNĐ & .99 USD · Dùng thử 12h · Windows .EXE + macOS .ZIP Unix 0755 + 1-Click Hot-Patch OTA): 6 Đại Cảnh Pháo Hoa Tạo Hình Kép 2 Nhịp, 6 Video Nền Đêm 9:16 + Tải MP4 Riêng, Đồng Hồ Đếm Ngược Lễ Hội 68px 5 Chế Độ, Xe Tuần Lộc 3D Alpha, Âm Thanh ASMR & MC AI VI/EN, Bảo Mật Vòng 7.2.",
-      "updatedAt": "2026-12-23T05:11:15.299Z"
+      "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v2.1.0 (Port 4050 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 6 Đại Cảnh Pháo Hoa Tạo Hình Kép 2 Nhịp (Hình Quà -> Điêu Khắc Bầu Trời), 6 Video Nền Đêm 9:16 (Đà Nẵng, Sài Gòn, Hà Nội, Hội An, Quốc Tế) + Tải MP4 Riêng, Xe Tuần Lộc 3D Alpha, Đồng Hồ Đếm Ngược 68px Tối Giản & Bảo Mật Vòng 7.2!",
+      "updatedAt": "2026-12-23T05:37:49.193Z"
     }
   },
   "ai-livestream": {
@@ -1615,15 +1615,15 @@
     "appCode": "fireworks-sky",
     "appName": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7",
     "tier": "PRO_99K",
-    "latestVersion": "2.0.0",
+    "latestVersion": "2.1.0",
     "releaseDate": "2026-12-23",
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=mac",
-    "installerSha256": "f930fe5b3b0a48c5be2b14dd818b82e6efc87ece68b4ddad68079cfc61bd63b4",
-    "macZipSha256": "f7e585d3d52e0013a3991622877762e5360abcb92e31ed635bdb7a1c05e1498d",
-    "patchSha256": "c37e46854092a9d24299dd8b62acd9982a20399782db194227e130036ed1e768",
+    "installerSha256": "235ad84339626457ae4540709f30f7e9216cb5e7f3a440fb84167ee671fe14c1",
+    "macZipSha256": "b79b32e82e50262f390848746655c9347a3242e39d999b3c1218e630ce250891",
+    "patchSha256": "08ce99820906839eb94e82cdb5c0c3ff948b1011c8549c132a42001c19f1c148",
     "requiresFullInstaller": false,
-    "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v2.0.0 (Port 4050 · PRO 99K VNĐ & .99 USD · Dùng thử 12h · Windows .EXE + macOS .ZIP Unix 0755 + 1-Click Hot-Patch OTA): 6 Đại Cảnh Pháo Hoa Tạo Hình Kép 2 Nhịp, 6 Video Nền Đêm 9:16 + Tải MP4 Riêng, Đồng Hồ Đếm Ngược Lễ Hội 68px 5 Chế Độ, Xe Tuần Lộc 3D Alpha, Âm Thanh ASMR & MC AI VI/EN, Bảo Mật Vòng 7.2.",
-    "updatedAt": "2026-12-23T05:11:15.299Z"
+    "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v2.1.0 (Port 4050 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 6 Đại Cảnh Pháo Hoa Tạo Hình Kép 2 Nhịp (Hình Quà -> Điêu Khắc Bầu Trời), 6 Video Nền Đêm 9:16 (Đà Nẵng, Sài Gòn, Hà Nội, Hội An, Quốc Tế) + Tải MP4 Riêng, Xe Tuần Lộc 3D Alpha, Đồng Hồ Đếm Ngược 68px Tối Giản & Bảo Mật Vòng 7.2!",
+    "updatedAt": "2026-12-23T05:37:49.193Z"
   }
 }
