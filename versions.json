@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-24T03:17:48.916Z",
+  "updatedAt": "2026-12-24T04:34:29.003Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -906,16 +906,16 @@
       "appCode": "fireworks-sky",
       "appName": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7",
       "tier": "PRO_99K",
-      "latestVersion": "3.0.0",
+      "latestVersion": "3.0.1",
       "releaseDate": "2026-12-24",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=mac",
-      "installerSha256": "97fcca5f1b63912299695c1aed6cc434bf243ce8bedcdf3174f395f7e1f064a2",
-      "macZipSha256": "3fbbba5cbee1e33077524b974a5d1293dc7c7fa593c34f28a00b10bd5fc88b36",
-      "patchSha256": "a6805c3674ffa8cb874150ad7eddfbf6d314271b17fdde19ae7ed28c3d17f636",
+      "installerSha256": "1643738306aeea49927707b2399ec32cecd4ab2b0afd77d2728f63e01b79aca4",
+      "macZipSha256": "d73c5b6a136bef281bd5632a546be6e15058ab82c95edaa71e8fc3f1932123ba",
+      "patchSha256": "3fbd404a518ff1f84f34aacee6759dfb9c2e7bc5d20bbd7d5cdc056d6dad20b7",
       "requiresFullInstaller": false,
-      "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v3.0.0 (Port 4050 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 6 Đại Cảnh Pháo Hoa Tạo Hình Kép 2 Nhịp (Hình Quà -> Điêu Khắc Bầu Trời), 6 Video Nền Đêm 9:16 (Đà Nẵng, Sài Gòn, Hà Nội, Hội An, Quốc Tế) + Tải MP4 Riêng, Xe Tuần Lộc 3D Alpha, Đồng Hồ Đếm Ngược 68px Tối Giản & Bảo Mật Vòng 7.2!",
-      "updatedAt": "2026-12-24T03:17:48.916Z"
+      "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v3.0.1 (Port 4050 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Bổ sung 4 chế độ mật độ pháo hoa nền tự động không avatar (Đại Hội Hoành Tráng mặc định: mở màn 4 quả + đài phun quạt 7 tia, mỗi 950ms bắn 3–4 quả đa làn kèm liễu vàng kamuro_willow, hình hoa/tim/ngôi sao mỗi ~3s, đài phun quạt mặt sông mỗi ~6s, trần 2.650 hạt 60 FPS & tiếng rít phóng nền dịu nhẹ), an toàn 100% chính sách TikTok LIVE & Bảo mật Vòng 7.2!",
+      "updatedAt": "2026-12-24T04:34:29.003Z"
     },
     "word-rush": {
       "appCode": "word-rush",
@@ -1630,16 +1630,16 @@
     "appCode": "fireworks-sky",
     "appName": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7",
     "tier": "PRO_99K",
-    "latestVersion": "3.0.0",
+    "latestVersion": "3.0.1",
     "releaseDate": "2026-12-24",
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=fireworks-sky&os=mac",
-    "installerSha256": "97fcca5f1b63912299695c1aed6cc434bf243ce8bedcdf3174f395f7e1f064a2",
-    "macZipSha256": "3fbbba5cbee1e33077524b974a5d1293dc7c7fa593c34f28a00b10bd5fc88b36",
-    "patchSha256": "a6805c3674ffa8cb874150ad7eddfbf6d314271b17fdde19ae7ed28c3d17f636",
+    "installerSha256": "1643738306aeea49927707b2399ec32cecd4ab2b0afd77d2728f63e01b79aca4",
+    "macZipSha256": "d73c5b6a136bef281bd5632a546be6e15058ab82c95edaa71e8fc3f1932123ba",
+    "patchSha256": "3fbd404a518ff1f84f34aacee6759dfb9c2e7bc5d20bbd7d5cdc056d6dad20b7",
     "requiresFullInstaller": false,
-    "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v3.0.0 (Port 4050 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 6 Đại Cảnh Pháo Hoa Tạo Hình Kép 2 Nhịp (Hình Quà -> Điêu Khắc Bầu Trời), 6 Video Nền Đêm 9:16 (Đà Nẵng, Sài Gòn, Hà Nội, Hội An, Quốc Tế) + Tải MP4 Riêng, Xe Tuần Lộc 3D Alpha, Đồng Hồ Đếm Ngược 68px Tối Giản & Bảo Mật Vòng 7.2!",
-    "updatedAt": "2026-12-24T03:17:48.916Z"
+    "releaseNotes": "Fireworks Sky Gala Pro — Đại Tiệc Pháo Hoa Lễ Hội 24/7 v3.0.1 (Port 4050 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Bổ sung 4 chế độ mật độ pháo hoa nền tự động không avatar (Đại Hội Hoành Tráng mặc định: mở màn 4 quả + đài phun quạt 7 tia, mỗi 950ms bắn 3–4 quả đa làn kèm liễu vàng kamuro_willow, hình hoa/tim/ngôi sao mỗi ~3s, đài phun quạt mặt sông mỗi ~6s, trần 2.650 hạt 60 FPS & tiếng rít phóng nền dịu nhẹ), an toàn 100% chính sách TikTok LIVE & Bảo mật Vòng 7.2!",
+    "updatedAt": "2026-12-24T04:34:29.003Z"
   },
   "word-rush": {
     "appCode": "word-rush",
