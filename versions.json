@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-25T04:09:15.053Z",
+  "updatedAt": "2026-12-25T04:17:29.537Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -936,16 +936,16 @@
       "appCode": "rubik-speedsolve",
       "appName": "Rubik SpeedSolve Pro — Siêu Tốc Rubik 3D Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.2.0",
+      "latestVersion": "1.3.0",
       "releaseDate": "2026-12-25",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=rubik-speedsolve&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=rubik-speedsolve&os=mac",
-      "installerSha256": "7c751b6fe5b9c592e124d3565595cd37878402d6628a8810b095fdb2ad479691",
-      "macZipSha256": "fc833429747194e607656c4694d1688cf50e96230672bbae8ef79ae5e41e5fcb",
-      "patchSha256": "93f4e2fc8df280f6c6194041b9629ab3af3440e1233446c0789ba53fd3489f1e",
+      "installerSha256": "f6d7169eeaa8ada7c6ad91a6c372a803ce8508d2d3307f5358269b9e72c3031d",
+      "macZipSha256": "4665945df701d49c3f511a8f5014607517032e3e8dbc67eb148faea54391e0cc",
+      "patchSha256": "86ab0a9a93396a0cc3077ad5e8368c518edfdddf082604cf6c3a2494bbda63f2",
       "requiresFullInstaller": false,
-      "releaseNotes": "Rubik SpeedSolve Pro — Siêu Tốc Rubik 3D Pro v1.2.0 (Port 3895 — Windows .EXE + macOS .ZIP 0755 + 1-Click OTA — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Nâng cấp 6 Hậu Cảnh Video Phòng Thu 3D Hybrid (Thư Phòng Nắng Vàng, Cyber Neon, Cung Điện Hoàng Kim, Lò Sưởi Tuyết Rơi, Pha Lê Hồng, Đài Cầu Vồng + Tải Video .MP4/.WebM riêng), Bình luận viên MC AI Giải đấu Song ngữ VI/EN (0ms SSD Cache + Sóng âm phụ đề + Auto-Ducking), 5 Skin Bàn Đấu & Vỏ Khối 3D, Vệt Sáng Xoay Lát Cắt VFX & Đo tốc độ TPS 60 FPS, Bảo mật Vòng 7.2 (KEY2 + LEASE2)!",
-      "updatedAt": "2026-12-25T04:09:15.053Z"
+      "releaseNotes": "Rubik SpeedSolve Pro — Siêu Tốc Rubik 3D Pro v1.3.0 (Port 3895 — Windows .EXE + macOS .ZIP 0755 + 1-Click OTA — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Bổ sung Giao diện Giáng Sinh 3D (Áo đỏ Santa cổ trắng, Thảm thông Candy Cane, Vỏ khối Sứ Ngọc Trai, Tuyết rơi 3D & Bảng LED Lễ hội), 6 Hậu Cảnh Video Phòng Thu 3D Hybrid + Tải .MP4 riêng, MC AI Giải đấu Song ngữ VI/EN (0ms SSD Cache + Auto-Ducking), 6 Skin 3D + Slice Trail VFX & Đo TPS 60 FPS, Bảo mật Vòng 7.2 (KEY2 + LEASE2)!",
+      "updatedAt": "2026-12-25T04:17:29.537Z"
     }
   },
   "ai-livestream": {
@@ -1675,15 +1675,15 @@
     "appCode": "rubik-speedsolve",
     "appName": "Rubik SpeedSolve Pro — Siêu Tốc Rubik 3D Pro",
     "tier": "PRO_99K",
-    "latestVersion": "1.2.0",
+    "latestVersion": "1.3.0",
     "releaseDate": "2026-12-25",
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=rubik-speedsolve&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=rubik-speedsolve&os=mac",
-    "installerSha256": "7c751b6fe5b9c592e124d3565595cd37878402d6628a8810b095fdb2ad479691",
-    "macZipSha256": "fc833429747194e607656c4694d1688cf50e96230672bbae8ef79ae5e41e5fcb",
-    "patchSha256": "93f4e2fc8df280f6c6194041b9629ab3af3440e1233446c0789ba53fd3489f1e",
+    "installerSha256": "f6d7169eeaa8ada7c6ad91a6c372a803ce8508d2d3307f5358269b9e72c3031d",
+    "macZipSha256": "4665945df701d49c3f511a8f5014607517032e3e8dbc67eb148faea54391e0cc",
+    "patchSha256": "86ab0a9a93396a0cc3077ad5e8368c518edfdddf082604cf6c3a2494bbda63f2",
     "requiresFullInstaller": false,
-    "releaseNotes": "Rubik SpeedSolve Pro — Siêu Tốc Rubik 3D Pro v1.2.0 (Port 3895 — Windows .EXE + macOS .ZIP 0755 + 1-Click OTA — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Nâng cấp 6 Hậu Cảnh Video Phòng Thu 3D Hybrid (Thư Phòng Nắng Vàng, Cyber Neon, Cung Điện Hoàng Kim, Lò Sưởi Tuyết Rơi, Pha Lê Hồng, Đài Cầu Vồng + Tải Video .MP4/.WebM riêng), Bình luận viên MC AI Giải đấu Song ngữ VI/EN (0ms SSD Cache + Sóng âm phụ đề + Auto-Ducking), 5 Skin Bàn Đấu & Vỏ Khối 3D, Vệt Sáng Xoay Lát Cắt VFX & Đo tốc độ TPS 60 FPS, Bảo mật Vòng 7.2 (KEY2 + LEASE2)!",
-    "updatedAt": "2026-12-25T04:09:15.053Z"
+    "releaseNotes": "Rubik SpeedSolve Pro — Siêu Tốc Rubik 3D Pro v1.3.0 (Port 3895 — Windows .EXE + macOS .ZIP 0755 + 1-Click OTA — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Bổ sung Giao diện Giáng Sinh 3D (Áo đỏ Santa cổ trắng, Thảm thông Candy Cane, Vỏ khối Sứ Ngọc Trai, Tuyết rơi 3D & Bảng LED Lễ hội), 6 Hậu Cảnh Video Phòng Thu 3D Hybrid + Tải .MP4 riêng, MC AI Giải đấu Song ngữ VI/EN (0ms SSD Cache + Auto-Ducking), 6 Skin 3D + Slice Trail VFX & Đo TPS 60 FPS, Bảo mật Vòng 7.2 (KEY2 + LEASE2)!",
+    "updatedAt": "2026-12-25T04:17:29.537Z"
   }
 }
