@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-24T04:34:29.003Z",
+  "updatedAt": "2026-12-25T03:09:15.682Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -931,6 +931,21 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Word Rush Arena Pro v1.0.0 (Port 4047 · PRO 99K VNĐ & .99 USD · Dùng thử 12h · Windows .EXE + macOS .ZIP Unix 0755 + 1-Click Hot-Patch OTA): 4 Game Đố Từ Xoay Vòng 24/7, 6.440+ Từ EN/VI/ES/ID (Nhận Không Dấu), Pháo Hoa Avatar 60 FPS, 4 Video Nền 9:16 & Bù Trễ 4 Lớp (+5s).",
       "updatedAt": "2026-12-23T08:42:17.627Z"
+    },
+    "rubik-speedsolve": {
+      "appCode": "rubik-speedsolve",
+      "appName": "Rubik SpeedSolve Pro — Siêu Tốc Rubik 3D Pro",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-25",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=rubik-speedsolve&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=rubik-speedsolve&os=mac",
+      "installerSha256": "f8f8ca75321bd5325051c8e11febfe125626d66c68117a97724f7f74fa60654b",
+      "macZipSha256": "dfefd077a3f155fce781610bd0ddf2fd8b745a0d69e620ad3eb2e9e3dc5eb42a",
+      "patchSha256": "4db95b64ae03bdbc7673ccf2a696ab9f774087cc6b277464adf6e642b830bd2d",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Rubik SpeedSolve Pro — Siêu Tốc Rubik 3D Pro v1.0.0 (Port 3895 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Đôi tay 3D PBR giải khối Rubik Avatar thật từ 3x3 đến 7x7 trên thảm đấu SpeedStacks 60 FPS, Xếp Kim Tự Tháp 10 khối, 4 Bệ Vinh Danh VIP Neon (4x4–7x7), Đồng hồ LED phá kỷ lục BEST, Âm thanh ASMR Speedcube 0ms, Song ngữ VI/EN & Bảo mật Vòng 7.2 (KEY2 + LEASE2)!",
+      "updatedAt": "2026-12-25T03:09:15.682Z"
     }
   },
   "ai-livestream": {
@@ -1655,5 +1670,20 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Word Rush Arena Pro v1.0.0 (Port 4047 · PRO 99K VNĐ & .99 USD · Dùng thử 12h · Windows .EXE + macOS .ZIP Unix 0755 + 1-Click Hot-Patch OTA): 4 Game Đố Từ Xoay Vòng 24/7, 6.440+ Từ EN/VI/ES/ID (Nhận Không Dấu), Pháo Hoa Avatar 60 FPS, 4 Video Nền 9:16 & Bù Trễ 4 Lớp (+5s).",
     "updatedAt": "2026-12-23T08:42:17.627Z"
+  },
+  "rubik-speedsolve": {
+    "appCode": "rubik-speedsolve",
+    "appName": "Rubik SpeedSolve Pro — Siêu Tốc Rubik 3D Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-25",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=rubik-speedsolve&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=rubik-speedsolve&os=mac",
+    "installerSha256": "f8f8ca75321bd5325051c8e11febfe125626d66c68117a97724f7f74fa60654b",
+    "macZipSha256": "dfefd077a3f155fce781610bd0ddf2fd8b745a0d69e620ad3eb2e9e3dc5eb42a",
+    "patchSha256": "4db95b64ae03bdbc7673ccf2a696ab9f774087cc6b277464adf6e642b830bd2d",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Rubik SpeedSolve Pro — Siêu Tốc Rubik 3D Pro v1.0.0 (Port 3895 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Đôi tay 3D PBR giải khối Rubik Avatar thật từ 3x3 đến 7x7 trên thảm đấu SpeedStacks 60 FPS, Xếp Kim Tự Tháp 10 khối, 4 Bệ Vinh Danh VIP Neon (4x4–7x7), Đồng hồ LED phá kỷ lục BEST, Âm thanh ASMR Speedcube 0ms, Song ngữ VI/EN & Bảo mật Vòng 7.2 (KEY2 + LEASE2)!",
+    "updatedAt": "2026-12-25T03:09:15.682Z"
   }
 }
