@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-26T07:07:13.689Z",
+  "updatedAt": "2026-12-26T07:14:02.283Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -961,6 +961,21 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Đại Tiệc Cưới Hỏi 3D Pro — Sân Khấu Đám Cưới 3D 12 Nghi Lễ Tương Tác 24/7 v1.0.0 (Port 4051 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 12 Nghi Lễ Cưới Hỏi Truyền Thống & Hiện Đại Tự Động Luân Phiên, Drama Cướp Dâu / Cướp Rể / Giải Cứu Cặp Đôi, 894 Quà Tặng Tương Tác Trực Tiếp Lên Sân Khấu 3D, Chụp Ảnh Polaroid Kỷ Niệm, MC AI Song Ngữ VI/EN & Bảo Mật Vòng 7.2!",
       "updatedAt": "2026-12-26T03:11:48.554Z"
+    },
+    "dragon-fly": {
+      "appCode": "dragon-fly",
+      "appName": "Dragon Fly Pro — Đại Chiến Rồng Bay 7 Quốc Gia 3D",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-26",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=dragon-fly&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=dragon-fly&os=mac",
+      "installerSha256": "a0d6ad3dcc66c022378fd85b732eab3c436ef29771209b5fd57cc49b78e248f4",
+      "macZipSha256": "a04d66cc4ee199b34fdee2f1d4552a75dff74f6cf71fcda4f335774cdd3d6557",
+      "patchSha256": "f1187b43adf78c2e5b5ba0cfa221a1a0d5c013a2cedf73cc3900260ea52bd7fe",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Dragon Fly Pro — Đại Chiến Rồng Bay 7 Quốc Gia 3D v1.0.0 (Port 3897 — Windows .EXE + macOS .ZIP 0755 + 1-Click OTA — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Đường đua 7 Rồng Quốc Gia (VN, KH, LA, TH, MM, MY, ID) xuyên qua 20 vùng đất 3D WebGL & 2.5D chuyển cảnh mượt 60 FPS, đa ngôn ngữ VI/EN/AR, Full 9:16 & Khung gọn 6:7 đáy trong suốt, Tiết kiệm 0% GPU Eco & Bảo mật Vòng 7.2 (KEY2 + LEASE2)!",
+      "updatedAt": "2026-12-26T07:14:02.283Z"
     }
   },
   "ai-livestream": {
@@ -1715,5 +1730,20 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Đại Tiệc Cưới Hỏi 3D Pro — Sân Khấu Đám Cưới 3D 12 Nghi Lễ Tương Tác 24/7 v1.0.0 (Port 4051 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 12 Nghi Lễ Cưới Hỏi Truyền Thống & Hiện Đại Tự Động Luân Phiên, Drama Cướp Dâu / Cướp Rể / Giải Cứu Cặp Đôi, 894 Quà Tặng Tương Tác Trực Tiếp Lên Sân Khấu 3D, Chụp Ảnh Polaroid Kỷ Niệm, MC AI Song Ngữ VI/EN & Bảo Mật Vòng 7.2!",
     "updatedAt": "2026-12-26T03:11:48.554Z"
+  },
+  "dragon-fly": {
+    "appCode": "dragon-fly",
+    "appName": "Dragon Fly Pro — Đại Chiến Rồng Bay 7 Quốc Gia 3D",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-26",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=dragon-fly&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=dragon-fly&os=mac",
+    "installerSha256": "a0d6ad3dcc66c022378fd85b732eab3c436ef29771209b5fd57cc49b78e248f4",
+    "macZipSha256": "a04d66cc4ee199b34fdee2f1d4552a75dff74f6cf71fcda4f335774cdd3d6557",
+    "patchSha256": "f1187b43adf78c2e5b5ba0cfa221a1a0d5c013a2cedf73cc3900260ea52bd7fe",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Dragon Fly Pro — Đại Chiến Rồng Bay 7 Quốc Gia 3D v1.0.0 (Port 3897 — Windows .EXE + macOS .ZIP 0755 + 1-Click OTA — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Đường đua 7 Rồng Quốc Gia (VN, KH, LA, TH, MM, MY, ID) xuyên qua 20 vùng đất 3D WebGL & 2.5D chuyển cảnh mượt 60 FPS, đa ngôn ngữ VI/EN/AR, Full 9:16 & Khung gọn 6:7 đáy trong suốt, Tiết kiệm 0% GPU Eco & Bảo mật Vòng 7.2 (KEY2 + LEASE2)!",
+    "updatedAt": "2026-12-26T07:14:02.283Z"
   }
 }
