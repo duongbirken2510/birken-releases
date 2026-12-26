@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-25T09:09:13.370Z",
+  "updatedAt": "2026-12-26T03:11:48.554Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -946,6 +946,21 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Rubik SpeedSolve Pro — Siêu Tốc Rubik 3D Pro v1.4.0 (Port 3895 — Windows .EXE + macOS .ZIP 0755 + 1-Click OTA — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Bổ sung Chế độ Tự động xoay Rubik 3x3 ghép Avatar & MC AI đọc tên chào khách mới lướt vào xem LIVE (không cần bình luận, tự ưu tiên nhường lượt khi có Comment/Quà), Chuẩn hóa co giãn 100vh sân khấu 9:16 (?view=stage) & Global EN 100%, Giao diện Giáng Sinh 3D + 6 Hậu Cảnh Video Phòng Thu 3D Hybrid + Tải .MP4 riêng, Bảo mật Vòng 7.2!",
       "updatedAt": "2026-12-25T09:09:13.370Z"
+    },
+    "dai-tiec-cuoi-3d": {
+      "appCode": "dai-tiec-cuoi-3d",
+      "appName": "Đại Tiệc Cưới Hỏi 3D Pro — Sân Khấu Đám Cưới 3D 12 Nghi Lễ Tương Tác 24/7",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-26",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=dai-tiec-cuoi-3d&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=dai-tiec-cuoi-3d&os=mac",
+      "installerSha256": "1bd1691a7a1332cd692e00fe91756ca6eff4d673f6f6e9fac47fa0d230009853",
+      "macZipSha256": "b313536de71fe71cae1b3dbc3f3a4bfeb717c170a4bd81be8300b55af9b3dc46",
+      "patchSha256": "afa676ae43263a36592ed3f65a10dfeeae65e5fa0edbb072907abed3673a43af",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Đại Tiệc Cưới Hỏi 3D Pro — Sân Khấu Đám Cưới 3D 12 Nghi Lễ Tương Tác 24/7 v1.0.0 (Port 4051 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 12 Nghi Lễ Cưới Hỏi Truyền Thống & Hiện Đại Tự Động Luân Phiên, Drama Cướp Dâu / Cướp Rể / Giải Cứu Cặp Đôi, 894 Quà Tặng Tương Tác Trực Tiếp Lên Sân Khấu 3D, Chụp Ảnh Polaroid Kỷ Niệm, MC AI Song Ngữ VI/EN & Bảo Mật Vòng 7.2!",
+      "updatedAt": "2026-12-26T03:11:48.554Z"
     }
   },
   "ai-livestream": {
@@ -1685,5 +1700,20 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Rubik SpeedSolve Pro — Siêu Tốc Rubik 3D Pro v1.4.0 (Port 3895 — Windows .EXE + macOS .ZIP 0755 + 1-Click OTA — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Bổ sung Chế độ Tự động xoay Rubik 3x3 ghép Avatar & MC AI đọc tên chào khách mới lướt vào xem LIVE (không cần bình luận, tự ưu tiên nhường lượt khi có Comment/Quà), Chuẩn hóa co giãn 100vh sân khấu 9:16 (?view=stage) & Global EN 100%, Giao diện Giáng Sinh 3D + 6 Hậu Cảnh Video Phòng Thu 3D Hybrid + Tải .MP4 riêng, Bảo mật Vòng 7.2!",
     "updatedAt": "2026-12-25T09:09:13.370Z"
+  },
+  "dai-tiec-cuoi-3d": {
+    "appCode": "dai-tiec-cuoi-3d",
+    "appName": "Đại Tiệc Cưới Hỏi 3D Pro — Sân Khấu Đám Cưới 3D 12 Nghi Lễ Tương Tác 24/7",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-26",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=dai-tiec-cuoi-3d&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=dai-tiec-cuoi-3d&os=mac",
+    "installerSha256": "1bd1691a7a1332cd692e00fe91756ca6eff4d673f6f6e9fac47fa0d230009853",
+    "macZipSha256": "b313536de71fe71cae1b3dbc3f3a4bfeb717c170a4bd81be8300b55af9b3dc46",
+    "patchSha256": "afa676ae43263a36592ed3f65a10dfeeae65e5fa0edbb072907abed3673a43af",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Đại Tiệc Cưới Hỏi 3D Pro — Sân Khấu Đám Cưới 3D 12 Nghi Lễ Tương Tác 24/7 v1.0.0 (Port 4051 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 12 Nghi Lễ Cưới Hỏi Truyền Thống & Hiện Đại Tự Động Luân Phiên, Drama Cướp Dâu / Cướp Rể / Giải Cứu Cặp Đôi, 894 Quà Tặng Tương Tác Trực Tiếp Lên Sân Khấu 3D, Chụp Ảnh Polaroid Kỷ Niệm, MC AI Song Ngữ VI/EN & Bảo Mật Vòng 7.2!",
+    "updatedAt": "2026-12-26T03:11:48.554Z"
   }
 }
