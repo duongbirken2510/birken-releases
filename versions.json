@@ -1745,5 +1745,21 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Dragon Fly Pro — Đại Chiến Rồng Bay 7 Quốc Gia 3D v1.0.0 (Port 3897 — Windows .EXE + macOS .ZIP 0755 + 1-Click OTA — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Đường đua 7 Rồng Quốc Gia (VN, KH, LA, TH, MM, MY, ID) xuyên qua 20 vùng đất 3D WebGL & 2.5D chuyển cảnh mượt 60 FPS, đa ngôn ngữ VI/EN/AR, Full 9:16 & Khung gọn 6:7 đáy trong suốt, Tiết kiệm 0% GPU Eco & Bảo mật Vòng 7.2 (KEY2 + LEASE2)!",
     "updatedAt": "2026-12-26T07:14:02.283Z"
+  },
+  "ngokhong-thinh-kinh": {
+    "appCode": "ngokhong-thinh-kinh",
+    "appName": "Ngộ Không Thỉnh Kinh Pro",
+    "tier": "PRO_199K",
+    "latestVersion": "1.0.0",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=ngokhong-thinh-kinh&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=ngokhong-thinh-kinh&os=mac",
+    "installerSizeBytes": 153089988,
+    "macSizeBytes": 61008831,
+    "patchSizeBytes": 55842827,
+    "installerSha256": "fb6627c0503a30c1067bdd92e5ae704a18c8f389d377b307cf9bc8525b126a67",
+    "macSha256": "4e9b8d93760ff2a24320c1ad5f43f381513b95a3e1703e636074cc3cce24452c",
+    "patchSha256": "b0f3e814b8f6e66eb96dd0e2f664d049d404367047779abba9e17ea24ead054b",
+    "releaseNotes": "Ngộ Không Thỉnh Kinh Pro — Đường Thỉnh Kinh 2 Phe (Hộ Tống vs Cản Đường) v1.0.0 (Port 4052 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 199K VNĐ & $9.99 USD): 25 Kỹ Năng Đại Tướng & Pháp Bảo, Video Banner 3D Google Flow, 8 Rương Biến Hình, 132 Bố Cục OBS & Không Nền, 28 Bảng Quà, 1.236 Quà TikTok, 70 SFX WebAudio, WAL Chống Mất Quà & Bảo Mật Vòng 7.2!",
+    "updatedAt": "2026-12-26T15:38:29.738Z"
   }
 }
