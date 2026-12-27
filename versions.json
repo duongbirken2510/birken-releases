@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-27T14:53:17.105Z",
+  "updatedAt": "2026-12-27T15:19:08.418Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -134,17 +134,15 @@
       "appCode": "hoa-si-duong-pho",
       "appName": "Hoạ Sĩ Đường Phố Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.6",
-      "releaseDate": "2026-12-15",
+      "latestVersion": "1.0.7",
+      "releaseDate": "2026-12-27",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=hoa-si-duong-pho&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=hoa-si-duong-pho&os=mac",
       "androidUrl": "https://duongbirken.deta.vn/api/download?app=hoa-si-duong-pho&os=android",
-      "installerSha256": "9c46f8dc9fd291f43e1cab3836dc3eb9987260753c66ce8cb209855510c652fa",
+      "installerSha256": "a49b59db80dfc28c06e766f542b0605e045989fabc3e1da81c5d6252b2bbfbec",
       "requiresFullInstaller": true,
-      "releaseNotes": "Hoạ Sĩ Đường Phố Pro v1.0.6 (Port 4026 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7.2 (Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng, vé phiên LEASE2 Nonce 128-bit chống Server ảo, khóa 3 chiều phiên LIVE, Strict CSP + CSRF Guard, Shortcut UTF-16 IShellLinkW & kho phát hành riêng tư Birken Vault)!",
-      "updatedAt": "2026-12-15T09:23:38.194Z",
-      "vaultProtected": true,
-      "patchUrl": ""
+      "releaseNotes": "Hoạ Sĩ Đường Phố Pro v1.0.7 (Port 4026 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7.2 (Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng, vé phiên LEASE2 Nonce 128-bit chống Server ảo, khóa 3 chiều phiên LIVE, Strict CSP + CSRF Guard, Shortcut UTF-16 IShellLinkW & kho phát hành riêng tư Birken Vault)!",
+      "updatedAt": "2026-12-27T15:19:08.418Z"
     },
     "dai-hoi-cau-ca-3d": {
       "appCode": "dai-hoi-cau-ca-3d",
@@ -1348,15 +1346,15 @@
     "appCode": "hoa-si-duong-pho",
     "appName": "Hoạ Sĩ Đường Phố Pro",
     "tier": "PRO_99K",
-    "latestVersion": "1.0.6",
-    "releaseDate": "2026-12-15",
+    "latestVersion": "1.0.7",
+    "releaseDate": "2026-12-27",
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=hoa-si-duong-pho&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=hoa-si-duong-pho&os=mac",
     "androidUrl": "https://duongbirken.deta.vn/api/download?app=hoa-si-duong-pho&os=android",
-    "installerSha256": "9c46f8dc9fd291f43e1cab3836dc3eb9987260753c66ce8cb209855510c652fa",
+    "installerSha256": "a49b59db80dfc28c06e766f542b0605e045989fabc3e1da81c5d6252b2bbfbec",
     "requiresFullInstaller": true,
-    "releaseNotes": "Hoạ Sĩ Đường Phố Pro v1.0.6 (Port 4026 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7.2 (Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng, vé phiên LEASE2 Nonce 128-bit chống Server ảo, khóa 3 chiều phiên LIVE, Strict CSP + CSRF Guard, Shortcut UTF-16 IShellLinkW & kho phát hành riêng tư Birken Vault)!",
-    "updatedAt": "2026-12-15T09:23:38.194Z"
+    "releaseNotes": "Hoạ Sĩ Đường Phố Pro v1.0.7 (Port 4026 - Windows .EXE + macOS .ZIP 0755 + Android .APK - Dùng thử 12h & Trọn đời 99K): Nâng cấp Lá Chắn Bảo Mật Vòng 7.2 (Vé bản quyền ký số Ed25519 KEY2 khóa cứng mã game + đa thuộc tính phần cứng, vé phiên LEASE2 Nonce 128-bit chống Server ảo, khóa 3 chiều phiên LIVE, Strict CSP + CSRF Guard, Shortcut UTF-16 IShellLinkW & kho phát hành riêng tư Birken Vault)!",
+    "updatedAt": "2026-12-27T15:19:08.418Z"
   },
   "live-boat-racing": {
     "appCode": "live-boat-racing",
