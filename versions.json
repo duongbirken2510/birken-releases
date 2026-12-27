@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-27T14:11:39.718Z",
+  "updatedAt": "2026-12-27T14:53:17.105Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -996,16 +996,16 @@
       "appCode": "chuctet-loc-xuan-3d",
       "appName": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro — Sân Khấu Hỏi Xoáy Lộc Xuân 200 Cặp Tự Động 24/7",
       "tier": "PRO_99K",
-      "latestVersion": "1.4.0",
+      "latestVersion": "1.5.0",
       "releaseDate": "2026-12-27",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=chuctet-loc-xuan-3d&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=chuctet-loc-xuan-3d&os=mac",
-      "installerSha256": "819db37b57045e1bbce5f303cc209136cf716f49b8cfecd7c77a9a57458e6e91",
-      "macZipSha256": "d4e1c3e324a92d867ca562b530ac766f6e12657e990d1b216e24961b6c8b13d2",
-      "patchSha256": "066737c0614b31e8dfdb74b9b7d00ad82963ae09ae3b838fbca89a20640ae0d2",
+      "installerSha256": "45599f6398de866fb63d379eea8653ef419688d4058e0f302018e510584da331",
+      "macZipSha256": "d0c6ee1bb99d3e65820855b7207c8b0355f320d71457d48f7d8aec250b530006",
+      "patchSha256": "2d7f0b8602932f3dd2635d297ee4617ebcef461fa8d2dc991bab8794971e7a26",
       "requiresFullInstaller": false,
-      "releaseNotes": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro v1.4.0 (Port 4052 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 200 Cặp Hỏi Xoáy Đáp Xoay Bà Cô · Ông Bác · Bà Nội 3D Studio, Khách Chúc Tết Áo Dài Truyền Thống, Cảnh Nền Video Tết Cổ Truyền 1080x1920, Thả Tim Vào Làn Xếp Hàng & 5 Bậc Quà Chen Hàng Phản Đòn, Song Ngữ VI/EN & Bảo Mật Vòng 7.2!",
-      "updatedAt": "2026-12-27T14:11:39.718Z"
+      "releaseNotes": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro v1.5.0 (Port 4052 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 200 Cặp Hỏi Xoáy Đáp Xoay Bà Cô · Ông Bác · Bà Nội 3D Studio, Khách Chúc Tết Áo Dài Truyền Thống, Cảnh Nền Video Tết Cổ Truyền 1080x1920, Thả Tim Vào Làn Xếp Hàng & 5 Bậc Quà Chen Hàng Phản Đòn, Song Ngữ VI/EN & Bảo Mật Vòng 7.2!",
+      "updatedAt": "2026-12-27T14:53:17.105Z"
     }
   },
   "ai-livestream": {
@@ -1796,15 +1796,15 @@
     "appCode": "chuctet-loc-xuan-3d",
     "appName": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro — Sân Khấu Hỏi Xoáy Lộc Xuân 200 Cặp Tự Động 24/7",
     "tier": "PRO_99K",
-    "latestVersion": "1.4.0",
+    "latestVersion": "1.5.0",
     "releaseDate": "2026-12-27",
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=chuctet-loc-xuan-3d&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=chuctet-loc-xuan-3d&os=mac",
-    "installerSha256": "819db37b57045e1bbce5f303cc209136cf716f49b8cfecd7c77a9a57458e6e91",
-    "macZipSha256": "d4e1c3e324a92d867ca562b530ac766f6e12657e990d1b216e24961b6c8b13d2",
-    "patchSha256": "066737c0614b31e8dfdb74b9b7d00ad82963ae09ae3b838fbca89a20640ae0d2",
+    "installerSha256": "45599f6398de866fb63d379eea8653ef419688d4058e0f302018e510584da331",
+    "macZipSha256": "d0c6ee1bb99d3e65820855b7207c8b0355f320d71457d48f7d8aec250b530006",
+    "patchSha256": "2d7f0b8602932f3dd2635d297ee4617ebcef461fa8d2dc991bab8794971e7a26",
     "requiresFullInstaller": false,
-    "releaseNotes": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro v1.4.0 (Port 4052 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 200 Cặp Hỏi Xoáy Đáp Xoay Bà Cô · Ông Bác · Bà Nội 3D Studio, Khách Chúc Tết Áo Dài Truyền Thống, Cảnh Nền Video Tết Cổ Truyền 1080x1920, Thả Tim Vào Làn Xếp Hàng & 5 Bậc Quà Chen Hàng Phản Đòn, Song Ngữ VI/EN & Bảo Mật Vòng 7.2!",
-    "updatedAt": "2026-12-27T14:11:39.718Z"
+    "releaseNotes": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro v1.5.0 (Port 4052 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 200 Cặp Hỏi Xoáy Đáp Xoay Bà Cô · Ông Bác · Bà Nội 3D Studio, Khách Chúc Tết Áo Dài Truyền Thống, Cảnh Nền Video Tết Cổ Truyền 1080x1920, Thả Tim Vào Làn Xếp Hàng & 5 Bậc Quà Chen Hàng Phản Đòn, Song Ngữ VI/EN & Bảo Mật Vòng 7.2!",
+    "updatedAt": "2026-12-27T14:53:17.105Z"
   }
 }
