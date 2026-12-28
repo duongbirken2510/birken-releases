@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-28T07:03:31.594Z",
+  "updatedAt": "2026-12-28T11:18:37.247Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -1019,6 +1019,21 @@
       "requiresFullInstaller": true,
       "releaseNotes": "TikApp Studio Cleaner v1.5.2 (Free $0 / 0đ · 258 KB Native Win32 .NET 4.8 · Instant EN/VI UI): Fixed background Auto-End LIVE scheduler with Win32 ForegroundLock bypass, self-minimize unobstructed capture, instant typed NumericUpDown commit, display wake, and 1-click SHA-256 Auto-Update OTA.",
       "updatedAt": "2026-12-28T07:03:31.594Z"
+    },
+    "xin-que-dau-nam-3d": {
+      "appCode": "xin-que-dau-nam-3d",
+      "appName": "Xin Quẻ Đầu Năm 3D Pro — Ông Đồ Xóc Xăm 100 Quẻ Thơ & Giải Quẻ, 316 Giọng VieNeu MP3 & 3 Cảnh Video Thuyền Hoa Chùa Xuân 24/7",
+      "tier": "PRO_99K",
+      "latestVersion": "1.0.0",
+      "releaseDate": "2026-12-28",
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=xin-que-dau-nam-3d&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=xin-que-dau-nam-3d&os=mac",
+      "installerSha256": "c51b5aa54d3f38c6cda9ec19053c90099d313f5343bbefbe0fc87fdd7bbba3cb",
+      "macZipSha256": "1c77da833f1f75e512c2ed2caa6840fb9cd01226dfa59025a50c44d2f057b08c",
+      "patchSha256": "9ff521afedcbc16dde0659b0b7fec8d8c6a9f11622d1f84dce0375f366e7eb88",
+      "requiresFullInstaller": false,
+      "releaseNotes": "Xin Quẻ Đầu Năm 3D Pro v1.0.0 (Port 4053 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Ông Đồ & Thầy Chùa Xóc Ống Xăm 3D + Vật Lý Rơi Thẻ Tre, 100 Thẻ Xăm Thơ Tứ Tuyệt & Giải Quẻ Tỷ Lệ Vàng (20 Thượng Thượng · 35 Thượng Cát · 25 Trung Cát · 20 Trung Bình), 316 File MP3 Giọng Ông Đồ Phạm Tuyên Phát 0ms + MC Xuân Xướng Tên Khách Thật, 3 Cảnh Nền Video Động Khóa Khung Hình (Sân Chùa Cổ, Bến Nước Thuyền Hoa, Phố Ông Đồ)!",
+      "updatedAt": "2026-12-28T11:18:37.247Z"
     }
   },
   "ai-livestream": {
@@ -1834,5 +1849,20 @@
     "requiresFullInstaller": true,
     "releaseNotes": "TikApp Studio Cleaner v1.5.2 (Free $0 / 0đ · 258 KB Native Win32 .NET 4.8 · Instant EN/VI UI): Fixed background Auto-End LIVE scheduler with Win32 ForegroundLock bypass, self-minimize unobstructed capture, instant typed NumericUpDown commit, display wake, and 1-click SHA-256 Auto-Update OTA.",
     "updatedAt": "2026-12-28T07:03:31.594Z"
+  },
+  "xin-que-dau-nam-3d": {
+    "appCode": "xin-que-dau-nam-3d",
+    "appName": "Xin Quẻ Đầu Năm 3D Pro — Ông Đồ Xóc Xăm 100 Quẻ Thơ & Giải Quẻ, 316 Giọng VieNeu MP3 & 3 Cảnh Video Thuyền Hoa Chùa Xuân 24/7",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "releaseDate": "2026-12-28",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=xin-que-dau-nam-3d&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=xin-que-dau-nam-3d&os=mac",
+    "installerSha256": "c51b5aa54d3f38c6cda9ec19053c90099d313f5343bbefbe0fc87fdd7bbba3cb",
+    "macZipSha256": "1c77da833f1f75e512c2ed2caa6840fb9cd01226dfa59025a50c44d2f057b08c",
+    "patchSha256": "9ff521afedcbc16dde0659b0b7fec8d8c6a9f11622d1f84dce0375f366e7eb88",
+    "requiresFullInstaller": false,
+    "releaseNotes": "Xin Quẻ Đầu Năm 3D Pro v1.0.0 (Port 4053 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Ông Đồ & Thầy Chùa Xóc Ống Xăm 3D + Vật Lý Rơi Thẻ Tre, 100 Thẻ Xăm Thơ Tứ Tuyệt & Giải Quẻ Tỷ Lệ Vàng (20 Thượng Thượng · 35 Thượng Cát · 25 Trung Cát · 20 Trung Bình), 316 File MP3 Giọng Ông Đồ Phạm Tuyên Phát 0ms + MC Xuân Xướng Tên Khách Thật, 3 Cảnh Nền Video Động Khóa Khung Hình (Sân Chùa Cổ, Bến Nước Thuyền Hoa, Phố Ông Đồ)!",
+    "updatedAt": "2026-12-28T11:18:37.247Z"
   }
 }
