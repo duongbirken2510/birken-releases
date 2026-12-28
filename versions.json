@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-28T05:35:24.098Z",
+  "updatedAt": "2026-12-28T05:53:42.611Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -1007,15 +1007,18 @@
     },
     "tikapp-cleaner": {
       "appCode": "tikapp-cleaner",
-      "appName": "TikApp Studio Cleaner — 240 KB Native TikTok LIVE Studio & OBS Optimizer",
+      "appName": "TikApp Studio Cleaner — 255 KB Native TikTok LIVE Studio & OBS Optimizer",
       "tier": "FREE_0D",
-      "latestVersion": "1.4.0",
+      "latestVersion": "1.5.0",
       "releaseDate": "2026-12-28",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.4.0/TikApp-Studio-Cleaner-v1.4.exe",
-      "installerSha256": "2d694b5caa3efbf11407f7abb0de4a75fb221f456007225bec014ba4ae194650",
+      "tag": "tikapp-cleaner-v1.5.0",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.5.0/TikApp-Studio-Cleaner-v1.5.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.5.0/TikApp-Studio-Cleaner-v1.5.exe",
+      "installerSha256": "c1998f59a2900a252e70c4e7b34a586f4b0565376ee53976c9a4704491f1ae7f",
+      "installerSizeBytes": 261120,
       "requiresFullInstaller": true,
-      "releaseNotes": "TikApp Studio Cleaner v1.4.0 (Free 0đ · 240 KB Native Win32 .NET 4.8 · Instant EN/VI UI): 100% Scene-safe deep cache cleaner + 1-click .ZIP scene backup, anti-429 pure Smart DNS & Wi-Fi MAC spoofer, 1080x1920 bitrate advisor + lvh.me unblocker, and graceful 24/7 Auto-End LIVE scheduler.",
-      "updatedAt": "2026-12-28T05:35:24.098Z"
+      "releaseNotes": "TikApp Studio Cleaner v1.5.0 (Free $0 / 0đ · 255 KB Native Win32 .NET 4.8 · Instant EN/VI UI): Added 1-click SHA-256 & MZ verified self-swapping Auto-Update OTA, graceful 24/7 Auto-End LIVE scheduler, 100% Scene-safe deep cache cleaner + .ZIP scene backup, anti-429 Smart DNS, Wi-Fi MAC spoofer, and lvh.me unblocker.",
+      "updatedAt": "2026-12-28T05:53:42.611Z"
     }
   },
   "ai-livestream": {
@@ -1819,14 +1822,17 @@
   },
   "tikapp-cleaner": {
     "appCode": "tikapp-cleaner",
-    "appName": "TikApp Studio Cleaner — 240 KB Native TikTok LIVE Studio & OBS Optimizer",
+    "appName": "TikApp Studio Cleaner — 255 KB Native TikTok LIVE Studio & OBS Optimizer",
     "tier": "FREE_0D",
-    "latestVersion": "1.4.0",
+    "latestVersion": "1.5.0",
     "releaseDate": "2026-12-28",
-    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.4.0/TikApp-Studio-Cleaner-v1.4.exe",
-    "installerSha256": "2d694b5caa3efbf11407f7abb0de4a75fb221f456007225bec014ba4ae194650",
+    "tag": "tikapp-cleaner-v1.5.0",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.5.0/TikApp-Studio-Cleaner-v1.5.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.5.0/TikApp-Studio-Cleaner-v1.5.exe",
+    "installerSha256": "c1998f59a2900a252e70c4e7b34a586f4b0565376ee53976c9a4704491f1ae7f",
+    "installerSizeBytes": 261120,
     "requiresFullInstaller": true,
-    "releaseNotes": "TikApp Studio Cleaner v1.4.0 (Free 0đ · 240 KB Native Win32 .NET 4.8 · Instant EN/VI UI): 100% Scene-safe deep cache cleaner + 1-click .ZIP scene backup, anti-429 pure Smart DNS & Wi-Fi MAC spoofer, 1080x1920 bitrate advisor + lvh.me unblocker, and graceful 24/7 Auto-End LIVE scheduler.",
-    "updatedAt": "2026-12-28T05:35:24.098Z"
+    "releaseNotes": "TikApp Studio Cleaner v1.5.0 (Free $0 / 0đ · 255 KB Native Win32 .NET 4.8 · Instant EN/VI UI): Added 1-click SHA-256 & MZ verified self-swapping Auto-Update OTA, graceful 24/7 Auto-End LIVE scheduler, 100% Scene-safe deep cache cleaner + .ZIP scene backup, anti-429 Smart DNS, Wi-Fi MAC spoofer, and lvh.me unblocker.",
+    "updatedAt": "2026-12-28T05:53:42.611Z"
   }
 }
