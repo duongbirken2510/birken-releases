@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-28T05:14:49.604Z",
+  "updatedAt": "2026-12-28T05:35:24.098Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -1004,6 +1004,18 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro v1.7.0 (Port 4052 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 420 Cặp Hỏi Xoáy Đáp Xoay & 110 Phản Đòn Quà 5 Bậc Sạch 100% Từ Khóa PII, 1.067 Giọng Ông/Bà VieNeu MP3 Nhấn Nhá Thán Từ + Chế Độ TTS Biến Âm 2 Thế Hệ, 7 Cảnh Tết & Làng Quê Ngoài Trời, 29 Nhân Vật Pixar 3D (+3 Nữ Sexy), Cột VIP Tự Động & 5 Video Quà 3D Google Flow Trong Suốt!",
       "updatedAt": "2026-12-28T05:14:49.604Z"
+    },
+    "tikapp-cleaner": {
+      "appCode": "tikapp-cleaner",
+      "appName": "TikApp Studio Cleaner — 240 KB Native TikTok LIVE Studio & OBS Optimizer",
+      "tier": "FREE_0D",
+      "latestVersion": "1.4.0",
+      "releaseDate": "2026-12-28",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.4.0/TikApp-Studio-Cleaner-v1.4.exe",
+      "installerSha256": "2d694b5caa3efbf11407f7abb0de4a75fb221f456007225bec014ba4ae194650",
+      "requiresFullInstaller": true,
+      "releaseNotes": "TikApp Studio Cleaner v1.4.0 (Free 0đ · 240 KB Native Win32 .NET 4.8 · Instant EN/VI UI): 100% Scene-safe deep cache cleaner + 1-click .ZIP scene backup, anti-429 pure Smart DNS & Wi-Fi MAC spoofer, 1080x1920 bitrate advisor + lvh.me unblocker, and graceful 24/7 Auto-End LIVE scheduler.",
+      "updatedAt": "2026-12-28T05:35:24.098Z"
     }
   },
   "ai-livestream": {
@@ -1804,5 +1816,17 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro v1.7.0 (Port 4052 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 420 Cặp Hỏi Xoáy Đáp Xoay & 110 Phản Đòn Quà 5 Bậc Sạch 100% Từ Khóa PII, 1.067 Giọng Ông/Bà VieNeu MP3 Nhấn Nhá Thán Từ + Chế Độ TTS Biến Âm 2 Thế Hệ, 7 Cảnh Tết & Làng Quê Ngoài Trời, 29 Nhân Vật Pixar 3D (+3 Nữ Sexy), Cột VIP Tự Động & 5 Video Quà 3D Google Flow Trong Suốt!",
     "updatedAt": "2026-12-28T05:14:49.604Z"
+  },
+  "tikapp-cleaner": {
+    "appCode": "tikapp-cleaner",
+    "appName": "TikApp Studio Cleaner — 240 KB Native TikTok LIVE Studio & OBS Optimizer",
+    "tier": "FREE_0D",
+    "latestVersion": "1.4.0",
+    "releaseDate": "2026-12-28",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.4.0/TikApp-Studio-Cleaner-v1.4.exe",
+    "installerSha256": "2d694b5caa3efbf11407f7abb0de4a75fb221f456007225bec014ba4ae194650",
+    "requiresFullInstaller": true,
+    "releaseNotes": "TikApp Studio Cleaner v1.4.0 (Free 0đ · 240 KB Native Win32 .NET 4.8 · Instant EN/VI UI): 100% Scene-safe deep cache cleaner + 1-click .ZIP scene backup, anti-429 pure Smart DNS & Wi-Fi MAC spoofer, 1080x1920 bitrate advisor + lvh.me unblocker, and graceful 24/7 Auto-End LIVE scheduler.",
+    "updatedAt": "2026-12-28T05:35:24.098Z"
   }
 }
