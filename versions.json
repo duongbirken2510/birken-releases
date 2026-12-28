@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-28T06:39:40.242Z",
+  "updatedAt": "2026-12-28T07:03:31.594Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -1009,16 +1009,16 @@
       "appCode": "tikapp-cleaner",
       "appName": "TikApp Studio Cleaner — 255 KB Native TikTok LIVE Studio & OBS Optimizer",
       "tier": "FREE_0D",
-      "latestVersion": "1.5.1",
+      "latestVersion": "1.5.2",
       "releaseDate": "2026-12-28",
-      "tag": "tikapp-cleaner-v1.5.1",
-      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.5.1/TikApp-Studio-Cleaner-v1.5.1.exe",
-      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.5.1/TikApp-Studio-Cleaner-v1.5.1.exe",
-      "installerSha256": "a62d9c9378c00ec7c75f1a358a5f8cb5c03f815c5faac1329b20c33268432c00",
-      "installerSizeBytes": 262144,
+      "tag": "tikapp-cleaner-v1.5.2",
+      "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.5.2/TikApp-Studio-Cleaner-v1.5.2.exe",
+      "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.5.2/TikApp-Studio-Cleaner-v1.5.2.exe",
+      "installerSha256": "f58ef6f7d571a4b68cfcb2fe381c86926453508152506e0fe86663092da64dc0",
+      "installerSizeBytes": 265728,
       "requiresFullInstaller": true,
-      "releaseNotes": "TikApp Studio Cleaner v1.5.1 (Free $0 / 0đ · 256 KB Native Win32 .NET 4.8 · Instant EN/VI UI): Upgraded Graceful End LIVE to full 3-step sequence (Duration Timer -> Popover End LIVE -> Confirmation Modal), plus 1-click SHA-256 Auto-Update OTA.",
-      "updatedAt": "2026-12-28T06:39:40.242Z"
+      "releaseNotes": "TikApp Studio Cleaner v1.5.2 (Free $0 / 0đ · 258 KB Native Win32 .NET 4.8 · Instant EN/VI UI): Fixed background Auto-End LIVE scheduler with Win32 ForegroundLock bypass, self-minimize unobstructed capture, instant typed NumericUpDown commit, display wake, and 1-click SHA-256 Auto-Update OTA.",
+      "updatedAt": "2026-12-28T07:03:31.594Z"
     }
   },
   "ai-livestream": {
@@ -1824,15 +1824,15 @@
     "appCode": "tikapp-cleaner",
     "appName": "TikApp Studio Cleaner — 255 KB Native TikTok LIVE Studio & OBS Optimizer",
     "tier": "FREE_0D",
-    "latestVersion": "1.5.1",
+    "latestVersion": "1.5.2",
     "releaseDate": "2026-12-28",
-    "tag": "tikapp-cleaner-v1.5.1",
-    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.5.1/TikApp-Studio-Cleaner-v1.5.1.exe",
-    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.5.1/TikApp-Studio-Cleaner-v1.5.1.exe",
-    "installerSha256": "a62d9c9378c00ec7c75f1a358a5f8cb5c03f815c5faac1329b20c33268432c00",
-    "installerSizeBytes": 262144,
+    "tag": "tikapp-cleaner-v1.5.2",
+    "downloadUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.5.2/TikApp-Studio-Cleaner-v1.5.2.exe",
+    "winUrl": "https://github.com/duongbirken2510/birken-releases/releases/download/tikapp-cleaner-v1.5.2/TikApp-Studio-Cleaner-v1.5.2.exe",
+    "installerSha256": "f58ef6f7d571a4b68cfcb2fe381c86926453508152506e0fe86663092da64dc0",
+    "installerSizeBytes": 265728,
     "requiresFullInstaller": true,
-    "releaseNotes": "TikApp Studio Cleaner v1.5.1 (Free $0 / 0đ · 256 KB Native Win32 .NET 4.8 · Instant EN/VI UI): Upgraded Graceful End LIVE to full 3-step sequence (Duration Timer -> Popover End LIVE -> Confirmation Modal), plus 1-click SHA-256 Auto-Update OTA.",
-    "updatedAt": "2026-12-28T06:39:40.242Z"
+    "releaseNotes": "TikApp Studio Cleaner v1.5.2 (Free $0 / 0đ · 258 KB Native Win32 .NET 4.8 · Instant EN/VI UI): Fixed background Auto-End LIVE scheduler with Win32 ForegroundLock bypass, self-minimize unobstructed capture, instant typed NumericUpDown commit, display wake, and 1-click SHA-256 Auto-Update OTA.",
+    "updatedAt": "2026-12-28T07:03:31.594Z"
   }
 }
