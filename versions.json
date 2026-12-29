@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-29T06:40:13.081Z",
+  "updatedAt": "2026-12-29T07:54:04.448Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -1049,6 +1049,39 @@
       "requiresFullInstaller": false,
       "releaseNotes": "Thưởng Tết Cuối Năm 3D Pro v1.0.0 (Port 4054 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 46 Mô Hình Nhân Vật 3D Rigged (.GLB Humanoid + Nhép Miệng ARKit: 34 Nhân Viên Công Sở/Gen Z/Dạ Hội + 8 Nhân Viên Phật Tử & Thiên Chúa Giáo Trang Phục Riêng + 2 Tổng Giám Đốc + 2 Hoàng Đế Long Bào), 273+ Kịch Bản Đối Đáp Xéo Xắt & 5 Bậc Quà Đấu Khẩu Nhiều Hiệp + Lên Ngôi Sếp Đương Nhiệm 15 Phút!",
       "updatedAt": "2026-12-29T06:40:13.081Z"
+    },
+    "di-day-tren-may": {
+      "appCode": "di-day-tren-may",
+      "name": "Đi Dây Trên Mây Pro",
+      "appName": "Đi Dây Trên Mây Pro",
+      "tier": "PRO_99K",
+      "version": "1.0.0",
+      "latestVersion": "1.0.0",
+      "minSecurityVersion": "1.0.0",
+      "releaseTag": "di-day-tren-may-v1.0.0",
+      "tag": "di-day-tren-may-v1.0.0",
+      "privateVault": true,
+      "downloadUrl": "https://duongbirken.deta.vn/api/download?app=di-day-tren-may&os=win",
+      "macUrl": "https://duongbirken.deta.vn/api/download?app=di-day-tren-may&os=mac",
+      "androidUrl": "https://duongbirken.deta.vn/api/download?app=di-day-tren-may&os=android",
+      "winAssetName": "Di-Day-Tren-May-Pro-Setup-v1.0.0.exe",
+      "winSizeBytes": 70259439,
+      "installerSizeBytes": 70259439,
+      "macAssetName": "Di-Day-Tren-May-Pro-v1.0.0-macOS.zip",
+      "macSizeBytes": 36591173,
+      "androidAssetName": "Di-Day-Tren-May-Pro-Android-v1.0.0.apk",
+      "androidSizeBytes": 34346560,
+      "apkSizeBytes": 34346560,
+      "patchAssetName": "di-day-tren-may-patch-v1.0.0.zip",
+      "patchSizeBytes": 32039644,
+      "installerSha256": "81397be77fefbdf5087b5b0f6bfff5c2bed5a1dd8af417090758e42dda4637c9",
+      "macSha256": "21c548bb67e1a4fc4dc3a711041146dc128d6375bdaa39cf554993bc7a405cf9",
+      "apkSha256": "cdd5ef08367ed60dd8d0b494eb49e1df867230f6be6c87d7501b8d1452e1a4cb",
+      "patchSha256": "73de48643d1d45b2144f368e3bda08a4f089c9d32c00541dafc9c4b89ff46ec6",
+      "notes": "Đi Dây Trên Mây Pro v1.0.0 (Port 4055 — Windows .EXE + macOS .ZIP 0755 + Android .APK Độc Lập — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 9 Thế Giới Đi Dây 3D Vật Lý 90Hz, 8 Nhân Vật 3D, 90 Bố Cục LIVE & Camera, Tự Đi Dây AI Treo LIVE 24/7, 1.200+ Quà TikTok, 60 SFX Nổi, Bàn Điều Khiển Chuẩn 3 Cột 0% GPU Eco & Bảo Mật Vòng 7.2!",
+      "changelog": "Đi Dây Trên Mây Pro v1.0.0 (Port 4055 — Windows .EXE + macOS .ZIP 0755 + Android .APK Độc Lập — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 9 Thế Giới Đi Dây 3D Vật Lý 90Hz, 8 Nhân Vật 3D, 90 Bố Cục LIVE & Camera, Tự Đi Dây AI Treo LIVE 24/7, 1.200+ Quà TikTok, 60 SFX Nổi, Bàn Điều Khiển Chuẩn 3 Cột 0% GPU Eco & Bảo Mật Vòng 7.2!",
+      "releaseNotes": "Đi Dây Trên Mây Pro v1.0.0 (Port 4055 — Windows .EXE + macOS .ZIP 0755 + Android .APK Độc Lập — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 9 Thế Giới Đi Dây 3D Vật Lý 90Hz, 8 Nhân Vật 3D, 90 Bố Cục LIVE & Camera, Tự Đi Dây AI Treo LIVE 24/7, 1.200+ Quà TikTok, 60 SFX Nổi, Bàn Điều Khiển Chuẩn 3 Cột 0% GPU Eco & Bảo Mật Vòng 7.2!",
+      "updatedAt": "2026-12-29T07:54:04.448Z"
     }
   },
   "ai-livestream": {
