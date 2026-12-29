@@ -1864,5 +1864,21 @@
     "requiresFullInstaller": false,
     "releaseNotes": "Xin Quẻ Đầu Năm 3D Pro v1.0.0 (Port 4053 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Ông Đồ & Thầy Chùa Xóc Ống Xăm 3D + Vật Lý Rơi Thẻ Tre, 100 Thẻ Xăm Thơ Tứ Tuyệt & Giải Quẻ Tỷ Lệ Vàng (20 Thượng Thượng · 35 Thượng Cát · 25 Trung Cát · 20 Trung Bình), 316 File MP3 Giọng Ông Đồ Phạm Tuyên Phát 0ms + MC Xuân Xướng Tên Khách Thật, 3 Cảnh Nền Video Động Khóa Khung Hình (Sân Chùa Cổ, Bến Nước Thuyền Hoa, Phố Ông Đồ)!",
     "updatedAt": "2026-12-28T11:18:37.247Z"
+  },
+  "di-day-tren-may": {
+    "appCode": "di-day-tren-may",
+    "appName": "Đi Dây Trên Mây Pro",
+    "tier": "PRO_99K",
+    "latestVersion": "1.0.0",
+    "downloadUrl": "https://duongbirken.deta.vn/api/download?app=di-day-tren-may&os=win",
+    "macUrl": "https://duongbirken.deta.vn/api/download?app=di-day-tren-may&os=mac",
+    "installerSizeBytes": 70259439,
+    "macSizeBytes": 36591173,
+    "patchSizeBytes": 32039644,
+    "installerSha256": "81397be77fefbdf5087b5b0f6bfff5c2bed5a1dd8af417090758e42dda4637c9",
+    "macSha256": "21c548bb67e1a4fc4dc3a711041146dc128d6375bdaa39cf554993bc7a405cf9",
+    "patchSha256": "73de48643d1d45b2144f368e3bda08a4f089c9d32c00541dafc9c4b89ff46ec6",
+    "releaseNotes": "Đi Dây Trên Mây Pro v1.0.0 (Port 4055 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 9 Thế Giới Đi Dây 3D Vật Lý 90Hz, 8 Nhân Vật 3D, 90 Bố Cục LIVE & Camera, Tự Đi Dây AI Treo LIVE 24/7, 1.200+ Quà TikTok, 60 SFX Nổi, Bàn Điều Khiển Chuẩn 3 Cột 0% GPU Eco & Bảo Mật Vòng 7.2!",
+    "updatedAt": "2026-12-29T05:23:44.843Z"
   }
 }
