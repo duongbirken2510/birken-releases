@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-29T17:17:19.233Z",
+  "updatedAt": "2026-12-29T17:32:34.702Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -1039,16 +1039,16 @@
       "appCode": "thuong-tet-cuoi-nam-3d",
       "appName": "Thưởng Tết Cuối Năm 3D Pro — Tổng Giám Đốc Xét Duyệt Phiếu Lương, 46 Nhân Vật 3D Công Sở/Gen Z/Tôn Giáo & Làm Sếp 15 Phút Long Bào",
       "tier": "PRO_99K",
-      "latestVersion": "1.1.0",
+      "latestVersion": "1.1.1",
       "releaseDate": "2026-12-29",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=thuong-tet-cuoi-nam-3d&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=thuong-tet-cuoi-nam-3d&os=mac",
-      "installerSha256": "64fd35a2318ab608cfe98d9a7a8dcc0adc151afa7555edc3dadfdf61d023fdd0",
-      "macZipSha256": "7d00261ad8a2a96c09edc4a097c38db447f72b3d689598f9a18caefee5d94109",
-      "patchSha256": "359ea540f2982ad95617a160d8c0d23d3d280077ac36811329d8d4b5f97cdd80",
+      "installerSha256": "f5d54b16246dbc116dfe6bfda967de9662f6f8313a61cc1899f6cf953904f0c8",
+      "macZipSha256": "f548afee159d20c019ced9fbb74517a17f29af668595d94d1f655ad52a57a22f",
+      "patchSha256": "bb3ade5d0fdd783d764e592a6f568c280f29bf294a07850dd92263efed0f8d8f",
       "requiresFullInstaller": false,
-      "releaseNotes": "Thưởng Tết Cuối Năm 3D Pro v1.1.0 (Port 4054 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 46 Mô Hình Nhân Vật 3D Rigged (.GLB Humanoid + Nhép Miệng ARKit: 34 Nhân Viên Công Sở/Gen Z/Dạ Hội + 8 Nhân Viên Phật Tử & Thiên Chúa Giáo Trang Phục Riêng + 2 Tổng Giám Đốc + 2 Hoàng Đế Long Bào), 273+ Kịch Bản Đối Đáp Xéo Xắt & 5 Bậc Quà Đấu Khẩu Nhiều Hiệp + Lên Ngôi Sếp Đương Nhiệm 15 Phút!",
-      "updatedAt": "2026-12-29T17:17:19.233Z"
+      "releaseNotes": "Thưởng Tết Cuối Năm 3D Pro v1.1.1 (Port 4054 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 46 Mô Hình Nhân Vật 3D Rigged (.GLB Humanoid + Nhép Miệng ARKit: 34 Nhân Viên Công Sở/Gen Z/Dạ Hội + 8 Nhân Viên Phật Tử & Thiên Chúa Giáo Trang Phục Riêng + 2 Tổng Giám Đốc + 2 Hoàng Đế Long Bào), 273+ Kịch Bản Đối Đáp Xéo Xắt & 5 Bậc Quà Đấu Khẩu Nhiều Hiệp + Lên Ngôi Sếp Đương Nhiệm 15 Phút!",
+      "updatedAt": "2026-12-29T17:32:34.702Z"
     },
     "di-day-tren-may": {
       "appCode": "di-day-tren-may",
@@ -1933,15 +1933,15 @@
     "appCode": "thuong-tet-cuoi-nam-3d",
     "appName": "Thưởng Tết Cuối Năm 3D Pro — Tổng Giám Đốc Xét Duyệt Phiếu Lương, 46 Nhân Vật 3D Công Sở/Gen Z/Tôn Giáo & Làm Sếp 15 Phút Long Bào",
     "tier": "PRO_99K",
-    "latestVersion": "1.1.0",
+    "latestVersion": "1.1.1",
     "releaseDate": "2026-12-29",
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=thuong-tet-cuoi-nam-3d&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=thuong-tet-cuoi-nam-3d&os=mac",
-    "installerSha256": "64fd35a2318ab608cfe98d9a7a8dcc0adc151afa7555edc3dadfdf61d023fdd0",
-    "macZipSha256": "7d00261ad8a2a96c09edc4a097c38db447f72b3d689598f9a18caefee5d94109",
-    "patchSha256": "359ea540f2982ad95617a160d8c0d23d3d280077ac36811329d8d4b5f97cdd80",
+    "installerSha256": "f5d54b16246dbc116dfe6bfda967de9662f6f8313a61cc1899f6cf953904f0c8",
+    "macZipSha256": "f548afee159d20c019ced9fbb74517a17f29af668595d94d1f655ad52a57a22f",
+    "patchSha256": "bb3ade5d0fdd783d764e592a6f568c280f29bf294a07850dd92263efed0f8d8f",
     "requiresFullInstaller": false,
-    "releaseNotes": "Thưởng Tết Cuối Năm 3D Pro v1.1.0 (Port 4054 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 46 Mô Hình Nhân Vật 3D Rigged (.GLB Humanoid + Nhép Miệng ARKit: 34 Nhân Viên Công Sở/Gen Z/Dạ Hội + 8 Nhân Viên Phật Tử & Thiên Chúa Giáo Trang Phục Riêng + 2 Tổng Giám Đốc + 2 Hoàng Đế Long Bào), 273+ Kịch Bản Đối Đáp Xéo Xắt & 5 Bậc Quà Đấu Khẩu Nhiều Hiệp + Lên Ngôi Sếp Đương Nhiệm 15 Phút!",
-    "updatedAt": "2026-12-29T17:17:19.233Z"
+    "releaseNotes": "Thưởng Tết Cuối Năm 3D Pro v1.1.1 (Port 4054 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 46 Mô Hình Nhân Vật 3D Rigged (.GLB Humanoid + Nhép Miệng ARKit: 34 Nhân Viên Công Sở/Gen Z/Dạ Hội + 8 Nhân Viên Phật Tử & Thiên Chúa Giáo Trang Phục Riêng + 2 Tổng Giám Đốc + 2 Hoàng Đế Long Bào), 273+ Kịch Bản Đối Đáp Xéo Xắt & 5 Bậc Quà Đấu Khẩu Nhiều Hiệp + Lên Ngôi Sếp Đương Nhiệm 15 Phút!",
+    "updatedAt": "2026-12-29T17:32:34.702Z"
   }
 }
