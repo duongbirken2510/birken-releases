@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-30T09:27:25.380Z",
+  "updatedAt": "2026-12-31T16:09:17.591Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -832,16 +832,16 @@
       "appCode": "san-nhay-3d",
       "appName": "Sàn Nhảy Tương Tác 3D Pro",
       "tier": "PRO_99K",
-      "latestVersion": "1.0.0",
-      "releaseDate": "2026-12-22",
+      "latestVersion": "2.0.0",
+      "releaseDate": "2026-12-31",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=san-nhay-3d&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=san-nhay-3d&os=mac",
-      "installerSha256": "15b430f8567ad8e855ac7c4cb40d72115f12fd63b613279ef692ec88bae678ad",
-      "macSha256": "459aed17f1f8bba0e2c46f540e66a91f2ffdcffde3f8e7418743191ff7ef8c23",
-      "patchSha256": "aa7cc981c854802727f73f08b8eb62d05982a5e4bdf20cc2416b50a9da9db4d3",
+      "installerSha256": "f70d442c3c60c9c925f62bb1c30f5fac8393cbb9ab0a133b1ff962de50b4c0bd",
+      "macSha256": "dcb23f34811f196a259c04ebe922e22fe4298133212558421405ce0b7c2bf191",
+      "patchSha256": "15fc7a65c9e1da412b6de3bc965226845b27c0e104cff118a7a748d817ef36bb",
       "requiresFullInstaller": false,
-      "releaseNotes": "Sàn Nhảy Tương Tác 3D Pro v1.0.0: 16 bộ VRM 3D (8 Nam + 8 Nữ), 24 điệu mocap, tách Phom Đồ & Màu Tóc qua mã 5 chữ cái, 5 sân khấu 3D, bảo mật Vòng 7.2 (Ed25519 KEY2 + LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Birken Vault).",
-      "updatedAt": "2026-12-22T02:04:31.238Z"
+      "releaseNotes": "Sàn Nhảy Tương Tác 3D Pro v2.0.0: TikApp Admin Shell v1.2 (Dark/Light, 7 tab), VieNeu-TTS-Rust v0.2.8 (33 giọng 48kHz tự tải ngầm), kho 50 VFX Alpha birken-tiktok-gifts + 34 quà VN & 5 kiểu bảng quà, 10 sân khấu 3D (Happy New Year 2027, Phố Anh Đào, Tokyo Neon, Ngân Hà Vũ Trụ, Hoàng Gia 24K, Pool Party), 5 mẫu tiêu đề, góc camera Toàn Cảnh Xa, 2 cột đèn Sky-Beam Nhảy Đôi, ẩn tên/avatar AI nền & Pure Node.js PKZIP OTA.",
+      "updatedAt": "2026-12-31T16:09:17.591Z"
     },
     "pass-road-34": {
       "appCode": "pass-road-34",
@@ -1736,16 +1736,16 @@
     "appCode": "san-nhay-3d",
     "appName": "Sàn Nhảy Tương Tác 3D Pro",
     "tier": "PRO_99K",
-    "latestVersion": "1.0.0",
-    "releaseDate": "2026-12-22",
+    "latestVersion": "2.0.0",
+    "releaseDate": "2026-12-31",
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=san-nhay-3d&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=san-nhay-3d&os=mac",
-    "installerSha256": "15b430f8567ad8e855ac7c4cb40d72115f12fd63b613279ef692ec88bae678ad",
-    "macSha256": "459aed17f1f8bba0e2c46f540e66a91f2ffdcffde3f8e7418743191ff7ef8c23",
-    "patchSha256": "aa7cc981c854802727f73f08b8eb62d05982a5e4bdf20cc2416b50a9da9db4d3",
+    "installerSha256": "f70d442c3c60c9c925f62bb1c30f5fac8393cbb9ab0a133b1ff962de50b4c0bd",
+    "macSha256": "dcb23f34811f196a259c04ebe922e22fe4298133212558421405ce0b7c2bf191",
+    "patchSha256": "15fc7a65c9e1da412b6de3bc965226845b27c0e104cff118a7a748d817ef36bb",
     "requiresFullInstaller": false,
-    "releaseNotes": "Sàn Nhảy Tương Tác 3D Pro v1.0.0: 16 bộ VRM 3D (8 Nam + 8 Nữ), 24 điệu mocap, tách Phom Đồ & Màu Tóc qua mã 5 chữ cái, 5 sân khấu 3D, bảo mật Vòng 7.2 (Ed25519 KEY2 + LEASE2 Nonce 128-bit + SHA-256 Runtime Launcher + Birken Vault).",
-    "updatedAt": "2026-12-22T02:04:31.238Z"
+    "releaseNotes": "Sàn Nhảy Tương Tác 3D Pro v2.0.0: TikApp Admin Shell v1.2 (Dark/Light, 7 tab), VieNeu-TTS-Rust v0.2.8 (33 giọng 48kHz tự tải ngầm), kho 50 VFX Alpha birken-tiktok-gifts + 34 quà VN & 5 kiểu bảng quà, 10 sân khấu 3D (Happy New Year 2027, Phố Anh Đào, Tokyo Neon, Ngân Hà Vũ Trụ, Hoàng Gia 24K, Pool Party), 5 mẫu tiêu đề, góc camera Toàn Cảnh Xa, 2 cột đèn Sky-Beam Nhảy Đôi, ẩn tên/avatar AI nền & Pure Node.js PKZIP OTA.",
+    "updatedAt": "2026-12-31T16:09:17.591Z"
   },
   "pass-road-34": {
     "appCode": "pass-road-34",
