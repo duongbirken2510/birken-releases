@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2026-12-31T16:09:17.591Z",
+  "updatedAt": "2027-01-01T16:15:50.017Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -992,18 +992,18 @@
     },
     "chuctet-loc-xuan-3d": {
       "appCode": "chuctet-loc-xuan-3d",
-      "appName": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro — 420 Cặp Hỏi Xoáy Lộc Xuân, 7 Cảnh Làng Quê & Giọng Ông Bà VieNeu 24/7",
+      "appName": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro v2.0 — 420 Cặp Hỏi Xoáy, 33 Giọng VieNeu-Rust 48kHz, 55 VFX Quà & 5 Bảng Hoành Phi 24/7",
       "tier": "PRO_99K",
-      "latestVersion": "1.7.0",
-      "releaseDate": "2026-12-28",
+      "latestVersion": "2.0.0",
+      "releaseDate": "2027-01-01",
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=chuctet-loc-xuan-3d&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=chuctet-loc-xuan-3d&os=mac",
-      "installerSha256": "76bf99f82c072fbcc3a4c1ea7e255a1e199bfcf33cfca5d35e58adb1e1ad8ba0",
-      "macZipSha256": "5227c30ccfd45b303076f38a7a6f52255282c897a855ae1f212993482755fe33",
-      "patchSha256": "9a13079d4bbac408e50738067d8f36c805d738374408f61c0f5135cf7612bacc",
+      "installerSha256": "6a1e1b56b8b4ff472f0ab046a887d36f923be2d1167b30b5380a7a0eaf15198a",
+      "macZipSha256": "85d0e75177e7b00f1234785665681acfc5fd9a7ad082e31749b9dde14e2f7860",
+      "patchSha256": "6ac98b7ed3c8134813adced0df1043c5f4de9061b13fc2412a99452165a2ede5",
       "requiresFullInstaller": false,
-      "releaseNotes": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro v1.7.0 (Port 4052 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 420 Cặp Hỏi Xoáy Đáp Xoay & 110 Phản Đòn Quà 5 Bậc Sạch 100% Từ Khóa PII, 1.067 Giọng Ông/Bà VieNeu MP3 Nhấn Nhá Thán Từ + Chế Độ TTS Biến Âm 2 Thế Hệ, 7 Cảnh Tết & Làng Quê Ngoài Trời, 29 Nhân Vật Pixar 3D (+3 Nữ Sexy), Cột VIP Tự Động & 5 Video Quà 3D Google Flow Trong Suốt!",
-      "updatedAt": "2026-12-28T05:14:49.604Z"
+      "releaseNotes": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro v2.0.0 (Port 4052 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Bàn điều khiển Studio 3 cột TikApp Admin Shell v1.2 (Dark/Light, Đè Cam, Sóng Sạch), 33 Giọng VieNeu-TTS-Rust 48kHz Offline + 1.067 Giọng Ông/Bà MP3 0ms, Cài đặt 34 Quà TikTok + 6 Kiểu Bảng Quà + 55 Hiệu ứng VFX Alpha, 5 Mẫu Bảng Hoành Phi SVG Tự Nhường Chỗ × 7 Bối Cảnh (35+ Tổ Hợp), 420 Cặp Hỏi Xoáy Sạch 100% PII & 29 Nhân Vật Pixar 3D!",
+      "updatedAt": "2027-01-01T16:15:50.017Z"
     },
     "tikapp-cleaner": {
       "appCode": "tikapp-cleaner",
@@ -1870,18 +1870,18 @@
   },
   "chuctet-loc-xuan-3d": {
     "appCode": "chuctet-loc-xuan-3d",
-    "appName": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro — 420 Cặp Hỏi Xoáy Lộc Xuân, 7 Cảnh Làng Quê & Giọng Ông Bà VieNeu 24/7",
+    "appName": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro v2.0 — 420 Cặp Hỏi Xoáy, 33 Giọng VieNeu-Rust 48kHz, 55 VFX Quà & 5 Bảng Hoành Phi 24/7",
     "tier": "PRO_99K",
-    "latestVersion": "1.7.0",
-    "releaseDate": "2026-12-28",
+    "latestVersion": "2.0.0",
+    "releaseDate": "2027-01-01",
     "downloadUrl": "https://duongbirken.deta.vn/api/download?app=chuctet-loc-xuan-3d&os=win",
     "macUrl": "https://duongbirken.deta.vn/api/download?app=chuctet-loc-xuan-3d&os=mac",
-    "installerSha256": "76bf99f82c072fbcc3a4c1ea7e255a1e199bfcf33cfca5d35e58adb1e1ad8ba0",
-    "macZipSha256": "5227c30ccfd45b303076f38a7a6f52255282c897a855ae1f212993482755fe33",
-    "patchSha256": "9a13079d4bbac408e50738067d8f36c805d738374408f61c0f5135cf7612bacc",
+    "installerSha256": "6a1e1b56b8b4ff472f0ab046a887d36f923be2d1167b30b5380a7a0eaf15198a",
+    "macZipSha256": "85d0e75177e7b00f1234785665681acfc5fd9a7ad082e31749b9dde14e2f7860",
+    "patchSha256": "6ac98b7ed3c8134813adced0df1043c5f4de9061b13fc2412a99452165a2ede5",
     "requiresFullInstaller": false,
-    "releaseNotes": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro v1.7.0 (Port 4052 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): 420 Cặp Hỏi Xoáy Đáp Xoay & 110 Phản Đòn Quà 5 Bậc Sạch 100% Từ Khóa PII, 1.067 Giọng Ông/Bà VieNeu MP3 Nhấn Nhá Thán Từ + Chế Độ TTS Biến Âm 2 Thế Hệ, 7 Cảnh Tết & Làng Quê Ngoài Trời, 29 Nhân Vật Pixar 3D (+3 Nữ Sexy), Cột VIP Tự Động & 5 Video Quà 3D Google Flow Trong Suốt!",
-    "updatedAt": "2026-12-28T05:14:49.604Z"
+    "releaseNotes": "Chúc Tết & Đối Đáp Họ Hàng 3D Pro v2.0.0 (Port 4052 — Windows .EXE + macOS .ZIP 0755 — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Bàn điều khiển Studio 3 cột TikApp Admin Shell v1.2 (Dark/Light, Đè Cam, Sóng Sạch), 33 Giọng VieNeu-TTS-Rust 48kHz Offline + 1.067 Giọng Ông/Bà MP3 0ms, Cài đặt 34 Quà TikTok + 6 Kiểu Bảng Quà + 55 Hiệu ứng VFX Alpha, 5 Mẫu Bảng Hoành Phi SVG Tự Nhường Chỗ × 7 Bối Cảnh (35+ Tổ Hợp), 420 Cặp Hỏi Xoáy Sạch 100% PII & 29 Nhân Vật Pixar 3D!",
+    "updatedAt": "2027-01-01T16:15:50.017Z"
   },
   "tikapp-cleaner": {
     "appCode": "tikapp-cleaner",
