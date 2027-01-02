@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/duongbirken2510/birken-releases",
-  "updatedAt": "2027-01-02T06:07:32.121Z",
+  "updatedAt": "2027-01-02T06:27:59.379Z",
   "apps": {
     "ai-livestream": {
       "appCode": "ai-livestream",
@@ -1097,19 +1097,19 @@
       "downloadUrl": "https://duongbirken.deta.vn/api/download?app=dua-xe-may-3d&os=win",
       "macUrl": "https://duongbirken.deta.vn/api/download?app=dua-xe-may-3d&os=mac",
       "winAssetName": "Dua-Xe-May-3D-Pro-Setup-v1.0.0.exe",
-      "winSizeBytes": 65321290,
-      "installerSizeBytes": 65321290,
+      "winSizeBytes": 65327754,
+      "installerSizeBytes": 65327754,
       "macAssetName": "Dua-Xe-May-3D-Pro-v1.0.0-macOS.zip",
-      "macSizeBytes": 32036325,
+      "macSizeBytes": 32035855,
       "patchAssetName": "dua-xe-may-3d-patch-v1.0.0.zip",
-      "patchSizeBytes": 24505299,
-      "installerSha256": "6cdde62af1ec50ac01e15a342740e50729c368124b829ccd3c1c4ad14b47da18",
-      "macSha256": "59ad08559f9bf0d1fb2ab805c6c05e99e416d5d663733163d2eff8f40dec5011",
-      "patchSha256": "20cef9526480c39b6cbf974137ea120510c81c807f1ac16a10c9f68c336f6aac",
+      "patchSizeBytes": 24513301,
+      "installerSha256": "a7e93287e50efbd62d8c59234e99dd1ca872841a53a3560859d5b37c6f52fdcb",
+      "macSha256": "13f6ee43cec66e890168a7ab96ff27de4b8f98f16edc42f76d219b16951755d5",
+      "patchSha256": "5c47516d488497ec6dfee1acc8b7edc5cefaa23d7334b96889858cec960e08dc",
       "notes": "Đua Xe Máy 3D Pro v1.0.0 (Port 4058 — Windows .EXE + macOS .ZIP 0755 + 1-Click OTA — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Đường Đua Biển Đảo 3D 120 Xe 60 FPS, 14 Kỹ Năng Biến Hình & 5 Combo, Song Ngữ VI/EN Quốc Tế, 5 Thời Tiết × 5 Bảng Tiêu Đề Anti-pHash, 42 Bố Cục LIVE, BLV AI Neural + Offline & Bảo Mật Vòng 7.2!",
       "changelog": "Đua Xe Máy 3D Pro v1.0.0 (Port 4058 — Windows .EXE + macOS .ZIP 0755 + 1-Click OTA — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Đường Đua Biển Đảo 3D 120 Xe 60 FPS, 14 Kỹ Năng Biến Hình & 5 Combo, Song Ngữ VI/EN Quốc Tế, 5 Thời Tiết × 5 Bảng Tiêu Đề Anti-pHash, 42 Bố Cục LIVE, BLV AI Neural + Offline & Bảo Mật Vòng 7.2!",
       "releaseNotes": "Đua Xe Máy 3D Pro v1.0.0 (Port 4058 — Windows .EXE + macOS .ZIP 0755 + 1-Click OTA — Dùng thử 12h, Trọn đời 99K VNĐ & $9.99 USD): Đường Đua Biển Đảo 3D 120 Xe 60 FPS, 14 Kỹ Năng Biến Hình & 5 Combo, Song Ngữ VI/EN Quốc Tế, 5 Thời Tiết × 5 Bảng Tiêu Đề Anti-pHash, 42 Bố Cục LIVE, BLV AI Neural + Offline & Bảo Mật Vòng 7.2!",
-      "updatedAt": "2027-01-02T06:07:32.121Z"
+      "updatedAt": "2027-01-02T06:27:59.379Z"
     }
   },
   "ai-livestream": {
